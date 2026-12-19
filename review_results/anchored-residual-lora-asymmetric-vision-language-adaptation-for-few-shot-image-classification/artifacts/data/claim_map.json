@@ -1,0 +1,45 @@
+{
+  "headline_claims": [
+    "To address these bottlenecks, we propose an asymmetric adaptation framework, Anchored Residual LoRA (), grounded in the principle that few-shot domain shifts are predominantly visual whereas the textual branch requires only bounded feature-space calibration. applies rank- updates exclusively to the query, key, and value projections of the vision transformer while keeping the text transformer entirely frozen and excluded from the backward pass."
+  ],
+  "closure_targets": [],
+  "section_claims": {
+    "abstract": [
+      "To address these bottlenecks, we propose an asymmetric adaptation framework, Anchored Residual LoRA (), grounded in the principle that few-shot domain shifts are predominantly visual whereas the textual branch requires only bounded feature-space calibration. applies rank- updates exclusively to the query, key, and value projections of the vision transformer while keeping the text transformer entirely frozen and excluded from the backward pass."
+    ]
+  },
+  "claim_candidates": [
+    {
+      "id": "abstract:1",
+      "section_key": "abstract",
+      "claim": "To address these bottlenecks, we propose an asymmetric adaptation framework, Anchored Residual LoRA (), grounded in the principle that few-shot domain shifts are predominantly visual whereas the textual branch requires only bounded feature-space calibration. applies rank- updates exclusively to the query, key, and value projections of the vision transformer while keeping the text transformer entirely frozen and excluded from the backward pass.",
+      "evidence_anchor": [],
+      "claim_strength": "unsupported",
+      "missing_evidence": [
+        "add an evidence anchor or soften the claim boundary"
+      ],
+      "allowed_wording": "To address these bottlenecks, we propose an asymmetric adaptation framework, Anchored Residual LoRA (), grounded in the principle that few-shot domain shifts are predominantly visual whereas the textual branch requires only bounded feature-space calibration. applies rank- updates exclusively to the query, key, and value projections of the vision transformer while keeping the text transformer entirely frozen and excluded from the backward pass.",
+      "forbidden_wording": [
+        "unqualified conclusion without visible evidence"
+      ]
+    }
+  ],
+  "section_claim_candidates": {
+    "abstract": [
+      {
+        "id": "abstract:1",
+        "section_key": "abstract",
+        "claim": "To address these bottlenecks, we propose an asymmetric adaptation framework, Anchored Residual LoRA (), grounded in the principle that few-shot domain shifts are predominantly visual whereas the textual branch requires only bounded feature-space calibration. applies rank- updates exclusively to the query, key, and value projections of the vision transformer while keeping the text transformer entirely frozen and excluded from the backward pass.",
+        "evidence_anchor": [],
+        "claim_strength": "unsupported",
+        "missing_evidence": [
+          "add an evidence anchor or soften the claim boundary"
+        ],
+        "allowed_wording": "To address these bottlenecks, we propose an asymmetric adaptation framework, Anchored Residual LoRA (), grounded in the principle that few-shot domain shifts are predominantly visual whereas the textual branch requires only bounded feature-space calibration. applies rank- updates exclusively to the query, key, and value projections of the vision transformer while keeping the text transformer entirely frozen and excluded from the backward pass.",
+        "forbidden_wording": [
+          "unqualified conclusion without visible evidence"
+        ]
+      }
+    ]
+  }
+}

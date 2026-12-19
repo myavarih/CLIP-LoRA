@@ -1,0 +1,3857 @@
+{
+    "train": [
+        [
+            "test/maghz/0001.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0002.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0003.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0004.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0005.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0006.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0007.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0008.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0009.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0010.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0011.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0012.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0013.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0014.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0015.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0016.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0017.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0018.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0019.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0020.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0021.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0022.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0023.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0024.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0025.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0026.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0027.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0028.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0029.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0030.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0031.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0032.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0033.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0034.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0035.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0036.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0037.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0038.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0039.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0040.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0041.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0042.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0043.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0044.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0045.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0046.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0047.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0048.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0049.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0050.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0051.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0052.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0053.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0054.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0055.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0056.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0057.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0058.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0059.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0060.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0061.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0062.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0063.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0064.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0065.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0066.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0067.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0068.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0069.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0070.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0071.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0072.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0073.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0074.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0075.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0076.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0077.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0078.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0079.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0080.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0081.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0082.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0083.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0084.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0085.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0086.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0087.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0088.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0089.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0090.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0091.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0092.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0093.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0094.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0095.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0096.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0097.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0098.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0099.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0100.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0101.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0102.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0103.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0104.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0105.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0106.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/nime shekan/0001.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0002.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0003.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0004.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0005.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0006.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0007.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0008.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0009.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0010.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0011.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0012.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0013.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0014.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0015.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0016.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0017.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0018.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0019.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0020.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0021.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0022.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0023.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0024.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0025.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0026.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0027.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0028.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0029.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0030.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0031.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0032.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0033.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0034.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0035.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0036.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0037.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0038.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0039.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0040.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0041.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0042.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0043.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0044.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0045.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0046.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0047.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0048.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0049.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0050.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0051.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0052.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0053.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0054.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0055.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0056.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0057.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0058.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0059.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0060.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0061.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0062.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0063.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0064.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0065.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0066.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0067.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0068.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0069.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0070.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0071.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0072.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0073.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0074.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0075.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0076.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0077.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0078.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0079.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0080.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0081.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0082.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0083.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0084.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0085.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0086.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0087.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0088.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0089.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0090.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0091.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0092.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0093.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0094.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0095.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0096.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0097.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/poost/0001.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0002.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0003.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0004.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0005.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0006.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0007.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0008.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0009.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0010.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0011.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0012.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0013.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0014.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0015.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0016.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0017.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0018.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0019.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0020.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0021.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0022.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0023.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0024.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0025.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0026.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0027.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0028.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0029.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0030.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0031.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0032.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0033.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0034.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0035.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0036.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0037.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0038.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0039.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0040.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0041.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0042.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0043.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0044.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0045.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0046.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0047.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0048.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0049.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0050.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0051.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0052.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0053.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0054.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0055.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0056.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0057.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0058.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0059.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0060.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0061.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0062.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0063.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0064.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0065.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0066.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0067.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0068.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0069.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0070.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0071.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0072.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0073.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0074.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0075.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0076.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0077.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0078.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0079.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0080.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0081.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0082.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0083.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0084.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0085.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0086.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0087.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0088.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0089.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0090.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0091.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0092.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0093.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0094.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0095.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0096.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0097.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0098.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0099.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0100.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0101.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0102.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0103.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0104.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0105.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0106.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0107.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0108.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0109.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0110.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0111.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0112.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0113.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0114.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0115.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0116.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0117.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0118.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0119.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0120.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0121.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0122.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0123.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0124.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0125.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0126.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0127.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0128.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0129.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0130.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0131.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0132.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0133.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0134.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0135.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0136.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0137.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0138.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0139.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0140.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0141.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0142.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0143.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0144.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0145.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0146.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0147.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0148.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0149.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0150.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0151.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0152.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0153.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0154.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0155.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0156.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0157.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0158.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0159.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0160.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0161.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0162.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0163.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0164.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0165.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0166.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0167.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0168.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0169.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0170.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0171.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0172.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0173.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0174.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0175.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0176.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0177.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0178.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0179.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0180.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0181.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0182.bmp",
+            2,
+            "empty outer shell"
+        ]
+    ],
+    "val": [],
+    "test": [
+        [
+            "test/maghz/0001.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0002.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0003.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0004.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0005.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0006.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0007.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0008.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0009.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0010.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0011.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0012.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0013.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0014.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0015.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0016.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0017.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0018.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0019.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0020.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0021.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0022.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0023.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0024.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0025.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0026.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0027.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0028.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0029.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0030.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0031.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0032.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0033.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0034.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0035.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0036.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0037.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0038.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0039.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0040.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0041.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0042.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0043.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0044.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0045.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0046.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0047.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0048.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0049.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0050.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0051.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0052.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0053.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0054.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0055.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0056.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0057.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0058.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0059.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0060.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0061.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0062.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0063.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0064.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0065.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0066.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0067.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0068.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0069.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0070.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0071.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0072.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0073.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0074.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0075.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0076.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0077.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0078.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0079.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0080.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0081.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0082.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0083.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0084.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0085.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0086.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0087.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0088.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0089.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0090.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0091.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0092.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0093.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0094.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0095.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0096.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0097.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0098.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0099.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0100.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0101.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0102.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0103.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0104.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0105.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/maghz/0106.bmp",
+            0,
+            "shelled kernel"
+        ],
+        [
+            "test/nime shekan/0001.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0002.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0003.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0004.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0005.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0006.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0007.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0008.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0009.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0010.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0011.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0012.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0013.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0014.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0015.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0016.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0017.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0018.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0019.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0020.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0021.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0022.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0023.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0024.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0025.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0026.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0027.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0028.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0029.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0030.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0031.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0032.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0033.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0034.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0035.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0036.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0037.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0038.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0039.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0040.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0041.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0042.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0043.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0044.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0045.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0046.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0047.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0048.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0049.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0050.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0051.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0052.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0053.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0054.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0055.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0056.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0057.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0058.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0059.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0060.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0061.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0062.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0063.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0064.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0065.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0066.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0067.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0068.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0069.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0070.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0071.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0072.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0073.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0074.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0075.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0076.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0077.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0078.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0079.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0080.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0081.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0082.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0083.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0084.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0085.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0086.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0087.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0088.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0089.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0090.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0091.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0092.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0093.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0094.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0095.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0096.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/nime shekan/0097.bmp",
+            1,
+            "semi-cracked in shell"
+        ],
+        [
+            "test/poost/0001.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0002.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0003.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0004.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0005.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0006.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0007.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0008.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0009.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0010.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0011.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0012.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0013.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0014.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0015.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0016.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0017.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0018.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0019.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0020.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0021.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0022.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0023.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0024.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0025.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0026.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0027.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0028.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0029.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0030.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0031.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0032.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0033.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0034.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0035.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0036.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0037.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0038.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0039.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0040.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0041.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0042.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0043.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0044.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0045.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0046.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0047.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0048.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0049.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0050.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0051.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0052.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0053.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0054.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0055.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0056.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0057.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0058.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0059.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0060.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0061.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0062.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0063.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0064.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0065.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0066.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0067.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0068.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0069.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0070.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0071.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0072.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0073.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0074.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0075.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0076.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0077.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0078.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0079.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0080.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0081.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0082.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0083.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0084.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0085.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0086.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0087.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0088.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0089.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0090.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0091.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0092.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0093.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0094.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0095.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0096.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0097.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0098.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0099.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0100.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0101.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0102.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0103.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0104.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0105.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0106.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0107.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0108.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0109.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0110.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0111.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0112.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0113.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0114.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0115.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0116.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0117.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0118.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0119.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0120.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0121.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0122.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0123.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0124.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0125.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0126.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0127.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0128.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0129.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0130.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0131.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0132.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0133.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0134.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0135.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0136.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0137.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0138.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0139.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0140.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0141.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0142.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0143.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0144.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0145.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0146.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0147.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0148.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0149.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0150.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0151.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0152.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0153.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0154.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0155.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0156.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0157.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0158.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0159.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0160.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0161.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0162.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0163.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0164.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0165.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0166.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0167.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0168.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0169.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0170.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0171.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0172.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0173.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0174.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0175.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0176.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0177.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0178.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0179.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0180.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0181.bmp",
+            2,
+            "empty outer shell"
+        ],
+        [
+            "test/poost/0182.bmp",
+            2,
+            "empty outer shell"
+        ]
+    ]
+}

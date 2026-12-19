@@ -1,0 +1,5 @@
+Asymmetric CLIP adaptation eliminates all text-encoder backpropagation.
+Analytic profiling removes 5.0% to 84.1% of per-step MACs across class counts.
+Rank-2 vision LoRA and anchored residuals reach 83.99% mean 16-shot accuracy.
+Adapter state takes 216 KiB plus 1 KiB per class (fp16) with zero test cost.
+Achieves #1 mean Friedman rank (1.45) across 11 benchmarks at 4-shot (p=0.002).

@@ -1,0 +1,30 @@
+\section{Practical Implications for Intelligent Visual Systems}
+\label{sec:eswa_practical}
+
+Beyond few-shot accuracy on standard benchmarks, deploying vision--language adaptation in real-world intelligent systems depends on training-compute budgets, multi-task adapter footprint, inference latency, and label-set maintainability. \method{}'s asymmetric design carries four direct engineering properties for applied deployments:
+
+\begin{enumerate}
+    \item \textbf{Substantial Training Compute Reduction on Large Vocabularies:} Because the reference CLIP-LoRA training loop re-encodes all $K$ class prompts through the 12-layer text transformer at every optimization step, text-tower compute quickly overtakes image-batch compute as vocabulary size grows (\Cref{tab:efficiency}). By caching frozen zero-shot embeddings once offline, \method{} eliminates $5.0\%$ ($K=10$), $34.6\%$--$35.1\%$ ($K\approx 100$), $67.8\%$ ($K=397$), and $84.1\%$ ($K=1{,}000$) of per-step transformer MACs, enabling adaptation over large industrial, retail, or ecological taxonomies without backpropagating through the language tower.
+    \item \textbf{Compact Per-Task Storage ($\text{216 KiB} + \text{1 KiB/Class}$):} In half precision (fp16, $2$ bytes/parameter), a converged \method{} checkpoint stores $110{,}592 \times 2 = 221{,}184\text{ bytes}$ ($216.0\text{ KiB}$) for the vision LoRA weights $\{A_p^{(l)}, B_p^{(l)}\}$ plus $512K \times 2 = 1{,}024K\text{ bytes}$ ($1.0\text{ KiB}$ per class) for the residual matrix $\Delta\mathbf{F}$. Total task-specific adapter storage therefore ranges from $226.0\text{ KiB}$ for EuroSAT ($K=10$) and $316.0\text{ KiB}$ for $100$-class benchmarks up to $1.19\text{ MiB}$ for ImageNet-1k ($K=1{,}000$). Hundreds of domain-specific adapters can thus be hosted alongside a single shared frozen CLIP ViT-B/16 backbone.
+    \item \textbf{Zero Inference Latency Overhead:} Following training, the vision LoRA branch updates $\frac{\alpha}{\sqrt{r}} B_p^{(l)} A_p^{(l)}$ are folded directly into the base projection matrices $W_p^{(l)}$ and the normalized class prototypes $\{\mathbf{w}_k\}_{k=1}^{K}$ are stored as a single static $K \times 512$ linear head. Test-time execution is algebraically and computationally identical to zero-shot CLIP.
+    \item \textbf{Modular Label-Set Expansion (Structural Property):} When an operational taxonomy gains a new category $c_{K+1}$ after deployment, a system can compute $\mathbf{f}_{K+1}^{(0)}$ in a single offline forward pass of the frozen text encoder and initialize $\Delta\mathbf{f}_{K+1}=\mathbf{0}$ without disturbing existing prototypes $\{\mathbf{w}_k\}_{k=1}^{K}$ or backpropagating through the text tower. We note this as a direct architectural consequence of the additive parameterization in \Cref{eq:residual_prototype}, rather than an empirically benchmarked incremental-learning protocol.
+\end{enumerate}
+
+\begin{table}[h!]
+\centering
+\caption{\textbf{Practitioner configuration guideline for the cosine anchor weight $\lambda_{\mathrm{kg}}$} inferred from the four development benchmarks (\Cref{tab:ablation_lambda}) and observed low-shot Food-101 behavior.}
+\label{tab:eswa_guideline}
+\small
+\resizebox{\textwidth}{!}{
+\begin{tabular}{llp{7.8cm}}
+\toprule
+\textbf{Operating Regime} & \textbf{Recommended $\lambda_{\mathrm{kg}}$} & \textbf{Observed Empirical Basis \& Rationale} \\
+\midrule
+General-purpose default (no tuning) & $\lambda_{\mathrm{kg}} = 10.0$ & Balanced 11-benchmark profile; achieves rank $1.45$--$2.36$ across $1$--$16$ shots without per-dataset tuning. \\
+Extreme low-shot ($N \le 2$) or strong ZS prior & $\lambda_{\mathrm{kg}} \in [10.0, 15.0]$ & Restrains angular drift from zero-shot semantics (e.g., $+1.45$ pp on 2-shot EuroSAT at $\lambda_{\mathrm{kg}}=15$ vs.\ $\lambda_{\mathrm{kg}}=0$; stabilizes Food-101). \\
+Well-separated domains with $N \ge 8$ shots & $\lambda_{\mathrm{kg}} \in [0.0, 2.0]$ & Maximizes classifier plasticity once support variance decreases ($+0.89$ pp on 16-shot Flowers and $+1.71$ pp on 16-shot DTD over $\lambda_{\mathrm{kg}}=10$). \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\Cref{tab:eswa_guideline} synthesizes our $\lambda_{\mathrm{kg}}$ sensitivity sweep (\Cref{tab:ablation_lambda}) into a practical configuration heuristic for system engineers. While $\lambda_{\mathrm{kg}}=10$ provides a reliable tuning-free default, tasks with ample shots and well-separated visual categories benefit from relaxing the anchor toward $\lambda_{\mathrm{kg}} \in [0, 2]$.

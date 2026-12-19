@@ -1,0 +1,80 @@
+\section{Method}
+\label{sec:method}
+
+We now present \textbf{Anchored Residual LoRA (\method{})}. As illustrated in \Cref{fig:architecture}, \method{} does not introduce new neural building blocks; rather, it formulates a computationally asymmetric division of labor between CLIP's two modalities for few-shot transfer.
+
+\subsection{Preliminaries: Zero-Shot CLIP}
+\label{sec:prelim}
+
+Let $f_\theta: \mathcal{X} \to \mathbb{R}^D$ and $g_\phi: \mathcal{T} \to \mathbb{R}^D$ denote the pretrained vision and text encoders of CLIP \citep{radford2021learning}, mapping images and tokenized text sequences into a shared $D$-dimensional embedding space ($D=512$ for ViT-B/16). Consider a downstream $K$-way classification task with class names $\{c_1, c_2, \dots, c_K\}$ and a few-shot support set $\mathcal{D}_{\mathrm{train}} = \{(\mathbf{x}_i, y_i)\}_{i=1}^{N K}$ containing $N$ labeled images per class.
+
+For zero-shot transfer, each class $k \in \{1, \dots, K\}$ is described by one or more hand-crafted prompt templates $\{t_m(c_k)\}_{m=1}^{M_k}$ (e.g., \texttt{``a photo of a \{class\}, a type of aircraft.''}). Passing each formatted template through the frozen text encoder $g_\phi$, $\ell_2$-normalizing each resulting embedding, averaging over the $M_k$ templates, and re-normalizing yields the frozen zero-shot class prototype $\mathbf{f}_k^{(0)} \in \mathbb{R}^D$:
+\begin{equation}
+    \tilde{\mathbf{f}}_k^{(0)} = \frac{1}{M_k} \sum_{m=1}^{M_k} \frac{g_\phi(t_m(c_k))}{\|g_\phi(t_m(c_k))\|_2}, \qquad
+    \mathbf{f}_k^{(0)} = \frac{\tilde{\mathbf{f}}_k^{(0)}}{\|\tilde{\mathbf{f}}_k^{(0)}\|_2}.
+    \label{eq:zs_prototype}
+\end{equation}
+Given a test image $\mathbf{x}$ with normalized visual feature $\mathbf{v} = f_\theta(\mathbf{x}) / \|f_\theta(\mathbf{x})\|_2$, the zero-shot prediction probability for class $k$ is given by $p(y = k \mid \mathbf{x}) = \frac{\exp(\tau \, \mathbf{v}^\top \mathbf{f}_k^{(0)})}{\sum_{j=1}^K \exp(\tau \, \mathbf{v}^\top \mathbf{f}_j^{(0)})}$, where $\tau = \exp(\text{logit\_scale})$ is CLIP's learned temperature parameter (fixed to $\tau = 100$ during adaptation following \citet{zanella2024low}).
+
+\subsection{Vision-Only Low-Rank Adaptation}
+\label{sec:vision_lora}
+
+In standard CLIP-LoRA~\citep{zanella2024low}, low-rank adapters are injected into the multi-head self-attention (MHSA) blocks of both $f_\theta$ and $g_\phi$. In \method{}, we restrict LoRA exclusively to the vision transformer $f_\theta$ and keep the text transformer $g_\phi$ completely frozen. Specifically, across all $L = 12$ transformer blocks of the ViT-B/16 vision encoder, we freeze the pretrained query, key, and value projection matrices $W_p^{(l)} \in \mathbb{R}^{d_v \times d_v}$ ($p \in \{q, k, v\}$, $d_v = 768$) and add a low-rank residual branch~\citep{hu2022lora, zanella2024low}:
+\begin{equation}
+    h_p^{(l)}(\mathbf{z}) = W_p^{(l)} \mathbf{z} + \frac{\alpha}{\sqrt{r}} B_p^{(l)} A_p^{(l)} \operatorname{Dropout}(\mathbf{z}), \qquad p \in \{q, k, v\}, \; l \in \{1, \dots, L\},
+    \label{eq:vision_lora}
+\end{equation}
+where $A_p^{(l)} \in \mathbb{R}^{r \times d_v}$ is initialized from a Kaiming uniform distribution, $B_p^{(l)} \in \mathbb{R}^{d_v \times r}$ is initialized to zero so that the vision encoder exactly matches pretrained CLIP at iteration $0$, $r = 2$ is the rank, $\alpha = 1.0$ is the scaling constant, and dropout with rate $p_{\mathrm{drop}} = 0.25$ is applied to the input activations $\mathbf{z}$ before the low-rank projection during training. Upon completion of training, $\frac{\alpha}{\sqrt{r}} B_p^{(l)} A_p^{(l)}$ can be merged directly into $W_p^{(l)}$, incurring zero inference overhead.
+
+\subsection{Anchored Feature-Space Residual Classifier}
+\label{sec:residual_classifier}
+
+Because $g_\phi$ remains frozen throughout training, the zero-shot prototypes $\{\mathbf{f}_k^{(0)}\}_{k=1}^K$ in \Cref{eq:zs_prototype} are computed once prior to the training loop and cached on the GPU, after which the text transformer is discarded from the computation graph. To allow the text classifier to adjust to task-specific visual representations without backpropagating through $g_\phi$, we adopt a feature-space residual parameterization following TaskRes~\citep{yu2023task}. We introduce a trainable residual matrix $\Delta\mathbf{F} = [\Delta\mathbf{f}_1, \dots, \Delta\mathbf{f}_K]^\top \in \mathbb{R}^{K \times D}$ initialized to zero ($\Delta\mathbf{f}_k = \mathbf{0}$), and form the adapted unit-norm class prototypes $\mathbf{w}_k \in \mathbb{R}^D$ via:
+\begin{equation}
+    \mathbf{w}_k = \frac{\mathbf{f}_k^{(0)} + \Delta\mathbf{f}_k}{\|\mathbf{f}_k^{(0)} + \Delta\mathbf{f}_k\|_2}, \qquad k \in \{1, \dots, K\},
+    \label{eq:residual_prototype}
+\end{equation}
+where $\|\cdot\|_2$ denotes the Euclidean norm in $\mathbb{R}^D$. Because both the LoRA matrices $B_p^{(l)}$ and the feature residuals $\Delta\mathbf{f}_k$ are initialized to zero, the model begins optimization at the exact zero-shot CLIP decision boundary ($\mathbf{w}_k = \mathbf{f}_k^{(0)}$), avoiding cold-start gradient instability.
+
+\subsection{Training Objective: Cosine Anchoring Regularization}
+\label{sec:objective}
+
+When $N$ is small (e.g., 1 to 4 shots), optimizing $\Delta\mathbf{f}_k$ alongside the vision LoRA weights under standard cross-entropy permits the classifier vectors $\mathbf{w}_k$ to move far from $\mathbf{f}_k^{(0)}$ when fitting noisy support samples. To penalize large angular deviations, we incorporate a soft cosine anchoring regularizer inspired by KgCoOp~\citep{yao2023visual}:
+\begin{equation}
+    \mathcal{L}_{\mathrm{kg}}(\Delta\mathbf{F}) = \frac{1}{K} \sum_{k=1}^K \left( 1 - \cos(\mathbf{w}_k, \mathbf{f}_k^{(0)}) \right) = \frac{1}{K} \sum_{k=1}^K \left( 1 - \mathbf{w}_k^\top \mathbf{f}_k^{(0)} \right),
+    \label{eq:kg_loss}
+\end{equation}
+where $\cos(\mathbf{w}_k, \mathbf{f}_k^{(0)}) = \mathbf{w}_k^\top \mathbf{f}_k^{(0)}$ measures the cosine similarity between the adapted and zero-shot unit prototypes for class $k$. Given a mini-batch $\mathcal{B} = \{(\mathbf{x}_b, y_b)\}_{b=1}^{B}$ with LoRA-adapted unit visual embeddings $\mathbf{v}_b = f_{\theta, \mathrm{LoRA}}(\mathbf{x}_b) / \|f_{\theta, \mathrm{LoRA}}(\mathbf{x}_b)\|_2$, the total training objective is:
+\begin{equation}
+    \mathcal{L}_{\mathrm{total}} = \mathcal{L}_{\mathrm{CE}} + \lambda_{\mathrm{kg}} \mathcal{L}_{\mathrm{kg}} = -\frac{1}{B} \sum_{b=1}^B \log \frac{\exp(\tau \, \mathbf{v}_b^\top \mathbf{w}_{y_b})}{\sum_{j=1}^K \exp(\tau \, \mathbf{v}_b^\top \mathbf{w}_j)} + \frac{\lambda_{\mathrm{kg}}}{K} \sum_{k=1}^K \left( 1 - \mathbf{w}_k^\top \mathbf{f}_k^{(0)} \right),
+    \label{eq:total_loss}
+\end{equation}
+where $\lambda_{\mathrm{kg}} \ge 0$ controls the regularization strength. Notice that $\lambda_{\mathrm{kg}}\mathcal{L}_{\mathrm{kg}}$ is a soft penalty rather than an enforced constraint on prototype movement. Differentiating \Cref{eq:kg_loss} with respect to the unnormalized prototype $\tilde{\mathbf{w}}_k = \mathbf{f}_k^{(0)} + \Delta\mathbf{f}_k$ yields a gradient term $-\frac{1}{\|\tilde{\mathbf{w}}_k\|_2}(\mathbf{I} - \mathbf{w}_k \mathbf{w}_k^\top)\mathbf{f}_k^{(0)}$ that pulls $\mathbf{w}_k$ toward $\mathbf{f}_k^{(0)}$ along the unit hypersphere. Consequently, $\lambda_{\mathrm{kg}}$ mediates a tunable stability--plasticity trade-off between preserving zero-shot class geometry and fitting task-specific support features. Algorithm~1 summarizes the complete two-phase workflow.
+
+\begin{tcolorbox}[float=t, colback=gray!4, colframe=arlblue!80!black, boxrule=0.8pt, arc=2pt, left=6pt, right=6pt, top=4pt, bottom=4pt, title={\small\textbf{Algorithm 1:} Anchored Residual LoRA (\method{}) Training and Inference Merging}]
+\small
+\textbf{Input:} Pretrained CLIP $(f_\theta, g_\phi)$, $N$-shot training set $\mathcal{D}_{\mathrm{train}}$, class templates $\{t_m(c_k)\}$, anchor weight $\lambda_{\mathrm{kg}}$, iterations $T=250N$.\\
+\textbf{Phase 1 -- Offline Text Precomputation (once before training):}
+\begin{enumerate}\setlength\itemsep{1pt}\setlength\parskip{0pt}
+    \item Compute frozen unit class prototypes $\mathbf{f}_k^{(0)} \in \mathbb{R}^{D}$ ($k=1,\dots,K$) via \Cref{eq:zs_prototype} and cache $\mathbf{F}^{(0)} = [\mathbf{f}_1^{(0)}, \dots, \mathbf{f}_K^{(0)}]^\top$ on GPU.
+    \item Discard text transformer $g_\phi$ from the training computation graph (\textbf{0 text forward/backward passes thereafter}).
+    \item Inject trainable rank-$r$ vision LoRA $\{A_p^{(l)}, B_p^{(l)}\}$ ($p\in\{q,k,v\}$) into $f_\theta$ with $B_p^{(l)} \leftarrow \mathbf{0}$, and initialize $\Delta\mathbf{F} \leftarrow \mathbf{0} \in \mathbb{R}^{K\times D}$.
+\end{enumerate}
+\textbf{Phase 2 -- Asymmetric Optimization Loop ($t = 1, \dots, T$):}
+\begin{enumerate}\setlength\itemsep{1pt}\setlength\parskip{0pt}
+    \item Sample augmented mini-batch $\mathcal{B} = \{(\mathbf{x}_b, y_b)\}_{b=1}^{B}$ and encode normalized visual features $\mathbf{v}_b = \frac{f_{\theta,\mathrm{LoRA}}(\mathbf{x}_b)}{\|f_{\theta,\mathrm{LoRA}}(\mathbf{x}_b)\|_2}$.
+    \item Form adapted classifier prototypes in feature space: $\mathbf{w}_k = \frac{\mathbf{f}_k^{(0)} + \Delta\mathbf{f}_k}{\|\mathbf{f}_k^{(0)} + \Delta\mathbf{f}_k\|_2}$ ($k=1,\dots,K$).
+    \item Compute $\mathcal{L}_{\mathrm{total}} = \mathcal{L}_{\mathrm{CE}}(\{\tau\mathbf{v}_b^\top \mathbf{w}_k\}, \{y_b\}) + \frac{\lambda_{\mathrm{kg}}}{K}\sum_{k=1}^{K}(1 - \mathbf{w}_k^\top \mathbf{f}_k^{(0)})$ (\Cref{eq:total_loss}).
+    \item Update $\{A_p^{(l)}, B_p^{(l)}, \Delta\mathbf{F}\}$ with AdamW and cosine learning-rate decay ($\eta_0=2\times 10^{-4} \to 10^{-6}$).
+\end{enumerate}
+\textbf{Phase 3 -- Deployment:} Merge $\frac{\alpha}{\sqrt{r}} B_p^{(l)} A_p^{(l)}$ into $W_p^{(l)}$ and cache final prototypes $\{\mathbf{w}_k\}$ (zero test-time overhead).
+\end{tcolorbox}
+
+\subsection{Computational Structure, Analytic FLOPs, and Parameter Scaling}
+\label{sec:cost}
+
+In CLIP-LoRA \citep{zanella2024low} on ViT-B/16 ($L=12$), adapting $Q, K, V$ with rank $r=2$ adds $12 \times 3 \times (2 \times r \times 768) = 110{,}592$ trainable parameters in the vision encoder ($d_v = 768$) and $12 \times 3 \times (2 \times r \times 512) = 73{,}728$ parameters in the text encoder ($d_t = 512$), totaling $184{,}320$ parameters across both towers regardless of $K$. Because text-encoder LoRA weights update at every iteration, the reference CLIP-LoRA training loop re-tokenizes all $K$ class prompts and executes a forward and backward pass through all 12 text blocks inside every mini-batch step.
+
+Analytically counting the exact ViT-B/16 transformer multiply--accumulate operations (MACs; excluding $<0.25\%$ LoRA branch, LayerNorm, and Softmax ops) highlights the resulting asymmetry: one image forward pass through the $197$-token, $d_v=768$ vision backbone requires $17.56\text{ GMACs}$ ($562.0\text{ GMACs}$ for batch size $B=32$), whereas one $77$-token, $d_t=512$ text-prompt pass requires $2.98\text{ GMACs}$ ($2.98K\text{ GMACs}$ across $K$ classes). Because the backward pass scales proportionally to the forward pass in both transformer stacks, re-encoding all $K$ prompts exceeds the vision batch compute whenever $K \ge 189$, accounting for $5.0\%$ of per-step transformer MACs on EuroSAT ($K=10$, $0.05\times$ vision), $34.6\%$ at $K=100$ ($0.53\times$), $67.8\%$ on SUN397 ($K=397$, $2.11\times$), and $84.1\%$ on ImageNet-1k ($K=1{,}000$, $5.30\times$; see \Cref{tab:efficiency}).
+
+\method{} removes this entire $2.98K\text{ GMAC}$ forward/backward term from every step via Phase~1 precomputation, replacing the $73{,}728$ text LoRA weights with $512K$ feature-space residual parameters ($\mathcal{O}(K \cdot D)$ vector normalization per step). Consequently, \method{} does \emph{not} provide universal parameter savings: it reduces trainable parameters relative to CLIP-LoRA only when $K < 144$ (8 of the 11 benchmarks, from $115.7\text{K}$ on EuroSAT [$K=10$] to $162.8\text{K}$ on Flowers102 [$K=102$]), whereas for larger vocabularies such as Stanford Cars ($K=196$, $210.9\text{K}$), SUN397 ($K=397$, $313.9\text{K}$), and ImageNet-1k ($K=1{,}000$, $622.6\text{K}$), \method{} trains more parameters than CLIP-LoRA (up to $3.38\times$ on ImageNet-1k) while still avoiding $51.0\%$--$84.1\%$ of per-step model MACs. (Because we did not benchmark matched CLIP-LoRA wall-clock runtime or GPU memory in our environment, we report this as an analytic compute-complexity reduction rather than a measured hardware speedup.)

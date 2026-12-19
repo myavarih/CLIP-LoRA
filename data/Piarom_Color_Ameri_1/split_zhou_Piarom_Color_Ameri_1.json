@@ -1,0 +1,2037 @@
+{
+    "train": [
+        [
+            "test/black/0001.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0002.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0003.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0004.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0005.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0006.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0007.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0008.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0009.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0010.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0011.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0012.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0013.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0014.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0015.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0016.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0017.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0018.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0019.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0020.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0021.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0022.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0023.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0024.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0025.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0026.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0027.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0028.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0029.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0030.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0031.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0032.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0033.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0034.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0035.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0036.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0037.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0038.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0039.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0040.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0041.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0042.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0043.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0044.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0045.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0046.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0047.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0048.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0049.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0050.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0051.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0052.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0053.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0054.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0055.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0056.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0057.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0058.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0059.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0060.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0061.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0062.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0063.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0064.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0065.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0066.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0067.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0068.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0069.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0070.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0071.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0072.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0073.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0074.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0075.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0076.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0077.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0078.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0079.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0080.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0081.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0082.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0083.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0084.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0085.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0086.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0087.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0088.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0089.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0090.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0091.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0092.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0093.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0094.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0095.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0096.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0097.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0098.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0099.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0100.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0101.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0102.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0103.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0104.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/brown/0001.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0002.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0003.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0004.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0005.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0006.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0007.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0008.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0009.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0010.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0011.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0012.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0013.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0014.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0015.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0016.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0017.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0018.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0019.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0020.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0021.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0022.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0023.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0024.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0025.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0026.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0027.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0028.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0029.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0030.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0031.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0032.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0033.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0034.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0035.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0036.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0037.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0038.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0039.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0040.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0041.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0042.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0043.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0044.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0045.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0046.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0047.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0048.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0049.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0050.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0051.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0052.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0053.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0054.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0055.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0056.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0057.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0058.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0059.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0060.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0061.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0062.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0063.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0064.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0065.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0066.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0067.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0068.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0069.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0070.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0071.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0072.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0073.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0074.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0075.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0076.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0077.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0078.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0079.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0080.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0081.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0082.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0083.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0084.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0085.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0086.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0087.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0088.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0089.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0090.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0091.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0092.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0093.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0094.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0095.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0096.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0097.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0098.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0099.bmp",
+            1,
+            "brown amber"
+        ]
+    ],
+    "val": [],
+    "test": [
+        [
+            "test/black/0001.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0002.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0003.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0004.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0005.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0006.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0007.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0008.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0009.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0010.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0011.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0012.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0013.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0014.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0015.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0016.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0017.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0018.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0019.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0020.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0021.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0022.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0023.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0024.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0025.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0026.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0027.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0028.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0029.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0030.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0031.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0032.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0033.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0034.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0035.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0036.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0037.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0038.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0039.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0040.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0041.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0042.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0043.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0044.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0045.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0046.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0047.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0048.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0049.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0050.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0051.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0052.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0053.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0054.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0055.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0056.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0057.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0058.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0059.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0060.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0061.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0062.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0063.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0064.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0065.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0066.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0067.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0068.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0069.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0070.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0071.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0072.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0073.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0074.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0075.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0076.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0077.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0078.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0079.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0080.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0081.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0082.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0083.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0084.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0085.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0086.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0087.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0088.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0089.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0090.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0091.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0092.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0093.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0094.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0095.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0096.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0097.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0098.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0099.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0100.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0101.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0102.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0103.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/black/0104.bmp",
+            0,
+            "black dark"
+        ],
+        [
+            "test/brown/0001.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0002.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0003.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0004.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0005.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0006.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0007.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0008.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0009.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0010.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0011.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0012.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0013.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0014.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0015.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0016.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0017.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0018.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0019.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0020.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0021.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0022.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0023.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0024.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0025.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0026.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0027.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0028.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0029.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0030.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0031.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0032.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0033.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0034.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0035.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0036.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0037.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0038.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0039.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0040.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0041.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0042.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0043.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0044.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0045.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0046.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0047.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0048.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0049.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0050.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0051.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0052.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0053.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0054.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0055.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0056.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0057.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0058.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0059.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0060.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0061.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0062.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0063.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0064.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0065.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0066.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0067.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0068.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0069.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0070.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0071.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0072.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0073.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0074.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0075.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0076.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0077.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0078.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0079.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0080.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0081.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0082.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0083.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0084.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0085.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0086.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0087.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0088.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0089.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0090.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0091.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0092.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0093.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0094.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0095.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0096.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0097.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0098.bmp",
+            1,
+            "brown amber"
+        ],
+        [
+            "test/brown/0099.bmp",
+            1,
+            "brown amber"
+        ]
+    ]
+}

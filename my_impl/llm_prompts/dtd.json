@@ -1,0 +1,327 @@
+{
+  "banded": [
+    "The banded pattern forms distinct horizontal stripes across the fabric's rectangular shape.",
+    "The banded surface shows alternating light and dark brown stripes with a smooth texture.",
+    "Fine-grained banded details reveal thin, precise lines running parallel along the material.",
+    "Viewed from above, the banded design spans the entire width of the circular object.",
+    "The banded stripes are clearly defined, distinguishing it from the more chaotic marbled pattern nearby."
+  ],
+  "blotchy": [
+    "The blotchy pattern forms an irregular, amorphous shape with no clear boundaries, resembling random splotches scattered across the surface.",
+    "The blotchy surface is covered in uneven, splotchy markings with inconsistent shades of brown, creating a textured, mottled appearance.",
+    "Discernible within the blotchy texture are small, concentrated areas of darker pigmentation, forming unique, irregularly shaped spots.",
+    "Viewed from a close-up perspective, the blotchy texture dominates the foreground, with no clear background context, emphasizing the chaotic, uneven pattern.",
+    "The blotchy design is distinguished by its lack of uniformity, with random, undefined patches that set it apart from more organized, repetitive patterns."
+  ],
+  "braided": [
+    "The braided strands form a rope-like structure with intertwined loops and knots.",
+    "The braided fabric shows a pattern of three distinct threads twisted together, creating a textured surface.",
+    "The braided leather bracelet displays a series of small, tightly woven sections with a glossy finish.",
+    "From a close-up view, the braided hair appears as a single plait with a smooth, uniform appearance.",
+    "The braided cables are distinguishable by their parallel, interwoven strands,\u4e0d\u540c\u4e8e\u7f20\u7ed5\u7684\u7ebf\uff0c\u5b83\u4eec\u662f\u5355\u72ec\u7f16\u7ec7\u7684\u3002"
+  ],
+  "bubbly": [
+    "The bubbly surface is covered in small, rounded protrusions that create a textured, uneven appearance.",
+    "Bubbly exhibits a light, frothy color with tiny, closely packed bubbles giving it a frothy, foamy look.",
+    "The fine-grained local features of bubbly include numerous tiny, bubble-like shapes clustered together.",
+    "Viewed up close, bubbly appears as a mass of overlapping bubbles against a plain background.",
+    "What sets bubbly apart is its distinctive pattern of numerous small, round bubbles densely packed together."
+  ],
+  "bumpy": [
+    "The object has a bumpy surface with irregular protrusions and indentations across its entire form.",
+    "The bumpy texture is characterized by a rough, uneven pattern with no distinct color markings.",
+    "Small, rounded bumps cover the surface, creating a fine-grained, uneven texture.",
+    "From a close-up view, the bumpy texture dominates, with no clear background or context visible.",
+    "The bumpy surface stands out with its uneven, knobby appearance, clearly different from smooth or grooved textures."
+  ],
+  "chequered": [
+    "A square pattern of alternating dark and light squares covers the entire surface, forming a chequered design.",
+    "The chequered texture displays a consistent grid of squares, with each square distinctly separated by clear lines.",
+    "A close-up view of a chequered fabric reveals small, evenly spaced squares in a repeating pattern.",
+    "The chequered pattern is visible on a large board, with each square clearly defined and uniformly sized.",
+    "A chequered surface with squares of equal size and spacing, easily distinguishable from striped or plaid patterns."
+  ],
+  "cobwebbed": [
+    "A cobwebbed corner displays a tangled, three-dimensional web structure with radial symmetry and intersecting strands.",
+    "The cobwebbed surface is greyish-white with subtle brown stains, featuring a fine, intricate mesh texture.",
+    "Discernible in the cobwebbed area are small, dew-covered droplets clinging to delicate, crisscrossing silk threads.",
+    "From a close-up view, the cobwebbed space appears densely woven with thin, glistening filaments against a dark wooden background.",
+    "The cobwebbed pattern uniquely features irregular, expansive webs with sporadic gaps, distinguishing it from uniform textile patterns."
+  ],
+  "cracked": [
+    "A cracked surface with jagged edges forming irregular geometric patterns.",
+    "Cracked material showing a network of fine lines with visible dust in crevices.",
+    "Distinctive cracked appearance with deep fissures and uneven, rough textures.",
+    "Close-up view of a cracked object revealing light and shadow in the fractures.",
+    "Cracked texture with visible separation lines, distinctly different from seamless surfaces."
+  ],
+  "crosshatched": [
+    "The crosshatched pattern forms a dense, interwoven grid of intersecting lines creating a complex, structured silhouette.",
+    "The crosshatched surface displays a uniform, repetitive texture with intersecting diagonal lines, often in muted earth tones.",
+    "Fine, crisscrossing lines in a crosshatched design create a subtle, intricate pattern on the material's surface.",
+    "From a close-up view, the crosshatched texture appears as a network of thin, overlapping lines forming small, diamond-shaped spaces.",
+    "The crosshatched design stands out with its distinct X-shaped intersections, clearly differentiating it from solid or single-directional hatched patterns."
+  ],
+  "crystalline": [
+    "The crystalline structure exhibits a polygonal silhouette with sharp, angular edges and clear, defined facets.",
+    "The crystalline surface displays a transparent texture with internal reflections and a faint, rainbow-like sheen.",
+    "Distinctive crystalline features include small, geometrically arranged planes and tiny, repetitive patterns on the surface.",
+    "A close-up view of the crystalline object shows its intricate, three-dimensional geometry against a plain, dark background.",
+    "The crystalline form is distinguished by its rigid, symmetrical shape and clean, uninterrupted lines,\u4e0d\u540c\u4e8e\u7c7b\u4f3c\u5916\u89c2\u7684\u7c7b\u522b\u3002"
+  ],
+  "dotted": [
+    "A dotted pattern forms a circular silhouette with evenly spaced dots across the surface.",
+    "The dotted design exhibits a mix of blue and white dots on a smooth, contrasting background.",
+    "Small, red dotted marks are scattered across the fabric, creating a fine-grained texture.",
+    "From a close-up view, the dotted elements are clearly visible, each dot distinct and well-defined.",
+    "Dotted contrasts sharply with solid areas, making the individual dots stand out distinctly."
+  ],
+  "fibrous": [
+    "The fibrous material forms a wavy, interconnected network with thin, elongated strands.",
+    "The fibrous surface displays a uniform beige hue with subtle, parallel striations.",
+    "Fine, thread-like fibers cluster together, creating small, distinct knots and tangles.",
+    "From a close-up view, the fibrous texture appears densely packed with tiny, overlapping filaments.",
+    "The fibrous structure is distinguished by its linear, flexible strands,\u4e0d\u540c\u4e8e\u5176\u4ed6\u7c7b\u4f3c\u89c6\u89c9\u7c7b\u522b\u7684\u66f4\u5747\u5300\u6216\u9897\u7c92\u72b6\u7684\u8868\u9762\u3002"
+  ],
+  "flecked": [
+    "The object has an irregular silhouette with a surface covered in small, scattered flecked spots.",
+    "The flecked pattern appears as random, light-colored markings on a darker background.",
+    "Flecked patches are visible on the edges and center, creating a speckled texture.",
+    "From this angle, the scale of the flecks is noticeable, with a background of uniform color.",
+    "The flecked appearance distinguishes it from solid colors, with no clear pattern in the distribution of spots."
+  ],
+  "freckled": [
+    "A freckled surface with small, scattered spots forming an irregular pattern across its expanse.",
+    "Freckled appearance characterized by numerous tiny, light brown speckles densely clustered together.",
+    "Distinct freckled patches with a mix of round and irregularly shaped spots covering the skin.",
+    "Close-up view of a freckled face showing concentrated spots around the nose and cheeks.",
+    "Freckled texture with spots varying in size and density, creating a unique and recognizable pattern."
+  ],
+  "frilly": [
+    "The frilly edges curl outward in a delicate lace-like pattern, creating a scalloped border along the fabric's perimeter.",
+    "The frilly material is predominantly white with subtle off-white variations, displaying a soft, slightly crinkled texture.",
+    "Small, ruffled folds stack upon each other, forming a three-dimensional texture with intricate, overlapping layers.",
+    "A close-up view of the frilly lace against a plain background highlights the fine, detailed ruffles and their light, airy structure.",
+    "The frilly design is distinguished by its loose, wavy ruffles that set it apart from the tighter, more uniform patterns of similar textures."
+  ],
+  "gauzy": [
+    "A gauzy fabric forms a flowing, irregular silhouette with translucent edges.",
+    "The gauzy material displays a soft, sheer texture with subtle, uneven weaves.",
+    "Fine, gauzy threads create delicate, interwoven patterns across the surface.",
+    "A close-up view of gauzy material reveals its light, airy structure against a blurred background.",
+    "Gauzy fabric shows a semi-transparent quality, distinguishing it from denser textiles."
+  ],
+  "grid": [
+    "A grid of evenly spaced horizontal and vertical lines forming a square pattern.",
+    "A grid with thin black lines on a white background, creating a checkerboard texture.",
+    "A grid made up of intersecting blue and red lines, creating a plaid-like surface.",
+    "A close-up view of a grid with thick, parallel lines and a slight shadow effect.",
+    "A grid with dotted lines and small, square cells, distinct from a simple line pattern."
+  ],
+  "grooved": [
+    "The grooved surface exhibits a long, continuous channel running along its length, creating a distinct linear pattern.",
+    "The grooved texture appears as deep, parallel lines etched into the material, with a light color contrast.",
+    "The grooved design is visible in the evenly spaced ridges and valleys that cover the object's entire surface.",
+    "From a close-up view, the grooved pattern dominates the foreground, with the background blurred and out of focus.",
+    "The grooved appearance is characterized by its precise, repetitive lines, clearly differentiating it from the smooth, untextured areas nearby."
+  ],
+  "honeycombed": [
+    "The honeycombed structure forms a repeating pattern of hexagonal cells, creating a grid-like silhouette.",
+    "The honeycombed surface is predominantly golden with brown accents, featuring smooth, glossy hexagonal compartments.",
+    "Fine details of the honeycombed texture show thin, precise walls separating each hexagonal cell, with slight variations in thickness.",
+    "A close-up view of honeycombed reveals the intricate network of hexagons, set against a backdrop of a beehive interior.",
+    "The honeycombed pattern is distinctly hexagonal, differing from similar honeycomb-like textures by its uniform, tightly packed cell arrangement."
+  ],
+  "interlaced": [
+    "The interlaced fibers form a crisscross pattern with thin, overlapping strands creating a woven texture.",
+    "Interlaced threads show a complex weave with alternating light and dark areas, creating a herringbone-like pattern.",
+    "The interlaced design features a network of intersecting lines forming small, irregular diamond shapes across the surface.",
+    "In an interlaced structure, thin, sinuous lines weave over and under each other, forming a dense, intricate mesh.",
+    "The interlaced pattern is distinguished by its layered, overlapping structure, unlike the uniform weave of plain fabrics."
+  ],
+  "knitted": [
+    "The knitted fabric forms a loose, open structure with visible interlocking loops forming its silhouette.",
+    "The knitted item displays a soft, textured surface with varied stitch patterns and a slightly uneven, handmade appearance.",
+    "Small, distinct loops and the occasional yarn-over detail are visible on the knitted garment's edge.",
+    "A knitted sweater is shown from a close-up front view, revealing the intricate weave and the natural drape of the material.",
+    "The knitted texture stands out with its flexible, interlaced yarns, clearly differentiating it from the smoother woven fabric nearby."
+  ],
+  "lacelike": [
+    "The lacelike pattern forms a delicate, intricate web of interwoven threads with open spaces.",
+    "The lacelike design exhibits a pale ivory color with fine, crisscrossed lines and subtle shadows.",
+    "The lacelike texture features tiny, repeated motifs of loops and knots along its edges.",
+    "The lacelike fabric is viewed up close, revealing its detailed structure against a plain background.",
+    "The lacelike appearance is distinguished by its open, airy weave that lets light pass through."
+  ],
+  "lined": [
+    "The lined fabric displays a grid of intersecting lines forming a regular pattern across its surface.",
+    "The lined notebook shows straight, parallel lines extending horizontally from edge to edge.",
+    "The lined wallpaper features thin, evenly spaced lines running vertically, creating a structured texture.",
+    "The lined envelope has bold, black lines marking the area for addressing and stamping.",
+    "The lined paper notebook exhibits ruled lines with consistent spacing, ideal for writing or drawing."
+  ],
+  "marbled": [
+    "The marbled pattern forms a swirling, fluid shape with interwoven light and dark bands.",
+    "Marbled surface displays a mix of brown and white, creating a distinctive veined texture.",
+    "Fine, intricate lines crisscross the marbled area, forming a complex network of patterns.",
+    "From a close-up view, the marbled design covers the entire surface, with no clear edges.",
+    "Marbled differs from striped by having irregular, flowing lines rather than straight, parallel ones."
+  ],
+  "matted": [
+    "The matted fabric forms a dense, irregularly shaped clump with intertwined fibers.",
+    "The matted surface displays a dull, uniform brown color with slight variations in texture.",
+    "Small, tightly knotted areas are visible on the matted material, creating a rough patchwork.",
+    "From a close-up view, the matted texture appears as a compact, flat layer with no clear pattern.",
+    "The matted appearance contrasts sharply with the smooth, adjacent areas, highlighting its coarse, tangled structure."
+  ],
+  "meshed": [
+    "The meshed structure forms an interconnected web of thin, overlapping strands creating a lattice silhouette.",
+    "The meshed fabric displays a uniform silver color with subtle, repetitive patterns of interwoven lines.",
+    "The meshed design features small, diamond-shaped openings and crisscrossing threads forming a fine grid.",
+    "A close-up view of the meshed material shows the intricate network of threads against a blurred background.",
+    "The meshed texture stands out with its open, breathable weave, clearly different from solid, unbroken surfaces."
+  ],
+  "paisley": [
+    "The paisley features a teardrop-shaped motif with swirling, intricate patterns forming its overall silhouette.",
+    "This paisley exhibits a vibrant mix of deep blues and greens with fine, interwoven lines creating a complex surface texture.",
+    "The paisley's discriminative feature is its curved, lobed tip with delicate, feathery extensions radiating from the central form.",
+    "Viewed from a close-up angle, the paisley dominates the scene, set against a plain, neutral background that highlights its detailed design.",
+    "What sets the paisley apart is its asymmetrical, droplet-like shape adorned with whorls and tendrils, distinct from symmetrical floral patterns."
+  ],
+  "perforated": [
+    "The perforated material displays a consistent pattern of small, evenly spaced holes across its surface.",
+    "The perforated surface exhibits a light, almost transparent appearance with a grid-like structure of holes.",
+    "The perforated object shows a series of circular holes that create a lace-like texture on its surface.",
+    "The perforated item is viewed from above, revealing a large, flat area covered in a dense array of tiny holes.",
+    "The perforated texture contrasts sharply with its solid edges, highlighting the distinct pattern of perforations."
+  ],
+  "pitted": [
+    "The pitted surface shows a series of small, circular indentations spread across its flat, oval-shaped expanse.",
+    "The pitted area displays a mottled pattern of light and dark brown tones, with each pit creating a slight shadow.",
+    "Close-up view of pitted texture reveals irregularly spaced depressions with rough, jagged edges.",
+    "A wide shot captures the pitted terrain from above, showing the landscape dotted with numerous shallow craters.",
+    "The pitted appearance contrasts sharply with smooth, unmarked areas nearby, highlighting the texture's distinctive roughness."
+  ],
+  "pleated": [
+    "The fabric forms a series of pleated folds creating a wavy, structured silhouette.",
+    "Pleated material exhibits a repetitive pattern of parallel lines with a smooth, uniform texture.",
+    "Distinctive pleats are visible as narrow, closely spaced vertical grooves along the textile.",
+    "From a close-up view, the pleated surface appears as a dense, intricate network of creases.",
+    "Pleated textures differ from smooth or patterned fabrics by their characteristic accordion-like folds."
+  ],
+  "polka-dotted": [
+    "A fabric with a polka-dotted pattern, featuring small, evenly spaced circular dots across a larger, uniform background shape.",
+    "The polka-dotted design shows a consistent color contrast between the dots and the background, creating a speckled surface texture.",
+    "Discernible are the fine-grained local features of the polka-dotted pattern, with each dot clearly defined and uniformly sized.",
+    "Viewed from a close-up angle, the polka-dotted pattern dominates the visual context, with no other prominent design elements.",
+    "The polka-dotted pattern is easily distinguished by the regularity and uniformity of the dots, setting it apart from more random or varied spotted designs."
+  ],
+  "porous": [
+    "The porous material displays a honeycomb-like structure with uniform hexagonal cells spanning its surface.",
+    "The porous surface is characterized by a mottled gray and white pattern with small, irregularly shaped holes scattered across it.",
+    "Fine, porous edges are visible around the central area, with tiny, closely packed pores creating a textured appearance.",
+    "Viewed from above, the porous object reveals a network of intersecting lines forming a grid of open spaces.",
+    "The porous texture stands out with its deep, pitted surface, easily distinguishable from the smooth, solid background."
+  ],
+  "potholed": [
+    "\"The potholed road surface shows a network of irregular, bowl-shaped depressions scattered across its expanse.\"",
+    "\"The potholed area displays a rough, darkened texture with jagged edges and signs of wear and tear.\"",
+    "\"Small, circular potholes with sharp, raised rims dot the otherwise flat surface of the pavement.\"",
+    "\"From a low-angle view, the potholed street stretches ahead, with deep holes creating shadows in the sun.\"",
+    "\"The potholed concrete slab contrasts sharply with smooth, intact areas, highlighting its rough, cratered appearance.\""
+  ],
+  "scaly": [
+    "The scaly surface forms a flat, irregularly shaped pattern with overlapping scales.",
+    "The scaly texture displays a gradient of earthy tones with darker edges on each scale.",
+    "Small, diamond-shaped scales densely pack together, creating a fine, intricate pattern.",
+    "From a close-up view, the scaly skin appears rough with a mix of light and dark scales.",
+    "The scaly design stands out with its unique arrangement, clearly different from smooth or furry textures."
+  ],
+  "smeared": [
+    "The smeared object has an irregular, elongated shape with blurred edges, resembling a distorted smear across the surface.",
+    "The smeared area displays a blend of muted colors with visible streaks and uneven texture, indicating a smudged appearance.",
+    "Distinctive fine lines and smudged patterns are visible within the smeared region, creating a chaotic yet cohesive visual texture.",
+    "From a close-up view, the smeared substance covers a small area with a glossy surface, contrasting against the dull background.",
+    "The smeared mark is characterized by its diffuse boundaries and mixed color tones, clearly differentiating it from sharp, well-defined marks."
+  ],
+  "spiralled": [
+    "A spiralled object with a continuous, tightly wound helical structure, resembling a coiled spring.",
+    "The spiralled pattern is dark brown with lighter, smooth spirals, creating a striped, textured appearance.",
+    "Fine, spiralled tendrils emanate from the center, each with small, leaf-like appendages.",
+    "From a top-down view, the spiralled design fills the frame, with concentric circles diminishing towards the center.",
+    "The spiralled form is distinguished by its uniform, outward-expanding loops, unlike the chaotic swirls of similar patterns."
+  ],
+  "sprinkled": [
+    "A surface with a sprinkled pattern of small, scattered dots creating a speckled texture across its entirety.",
+    "Sprinkled grains form a random, dense scattering, with a mix of light and dark tones against a uniform background.",
+    "Fine, sprinkled particles densely cover the area, with individual specs barely discernible, creating a granular surface.",
+    "From a close-up view, the sprinkled elements appear as tiny, irregular shapes evenly distributed over the material.",
+    "Sprinkled specks stand out with their distinct, uniform size and spacing, clearly differentiating from blotchy or streaky patterns."
+  ],
+  "stained": [
+    "A fabric with an irregularly shaped stain covering part of its surface, showing a dark patch against lighter background.",
+    "The stained area appears as a blotchy, unevenly spread spot with a distinct color contrast to the surrounding material.",
+    "Fine cracks and a rough texture are visible within the stained region, indicating an aged and weathered appearance.",
+    "From a close-up view, the stained surface shows a concentrated area of discoloration with fuzzy edges blending into the original fabric color.",
+    "The stained pattern stands out due to its unique, organic shape and uneven distribution, clearly differentiating it from clean, uniform textures."
+  ],
+  "stratified": [
+    "The stratified rock formation displays distinct horizontal layers stacked upon each other, creating a segmented appearance.",
+    "The stratified fabric exhibits a series of parallel lines in varying shades of brown, giving it a striped texture.",
+    "In the stratified geological sample, fine-grained sediment layers are visibly separated by thin, darker bands.",
+    "From a close-up view, the stratified wood reveals concentric rings with lighter and darker sections, indicating growth patterns.",
+    "The stratified mineral deposit is distinguished by its layered structure, with each stratum showing slight color variations and distinct boundaries."
+  ],
+  "striped": [
+    "The object has a long, cylindrical shape with distinct horizontal striped patterns running along its length.",
+    "The surface displays a mix of blue and white striped markings with a smooth, uniform texture.",
+    "Fine-grained local features include thin, evenly spaced striped lines that alternate between black and white.",
+    "From a close-up view, the striped pattern dominates the foreground, with a blurred background of similar but less defined stripes.",
+    "The key visual trait is the clear, unambiguous striped pattern that differentiates it from solid-colored or spotted textures."
+  ],
+  "studded": [
+    "The studded pattern forms a dense, irregular mosaic across the surface, with each stud protruding slightly.",
+    "The studded texture appears in a uniform, repetitive layout, with each stud having a dark center and light rim.",
+    "Studded elements are scattered in a random, uneven distribution, creating a bumpy, tactile surface.",
+    "From a close-up view, the studded design covers the entire area, with each stud being small and circular.",
+    "The studded appearance contrasts sharply with smooth areas nearby, making the textured region stand out distinctly."
+  ],
+  "swirly": [
+    "Swirly depicts a pattern of tightly wound, spiraling lines forming a vortex-like shape.",
+    "Swirly shows a gradient of blue to white colors, creating a swirling, turbulent texture.",
+    "Swirly features small, swirling eddies interspersed with larger, more defined spiral shapes.",
+    "Swirly is viewed from above, showing a large, swirling mass with smaller, swirling details.",
+    "Swirly distinguishes itself with continuous, flowing lines that curl and twist, unlike the straight lines of striped patterns."
+  ],
+  "veined": [
+    "a photo of a veined showing its distinctive visual appearance."
+  ],
+  "waffled": [
+    "The waffled surface shows a repeating grid of rounded, interconnected peaks and valleys.",
+    "The waffled texture appears light brown with darker creases, resembling a crumpled paper pattern.",
+    "Distinctive waffled ridges form a honeycomb-like structure with small, uniform cells.",
+    "A close-up view of waffled material reveals a series of parallel lines intersecting at right angles.",
+    "The waffled design is characterized by its deep, regular grooves that set it apart from smooth surfaces."
+  ],
+  "woven": [
+    "The woven fabric displays a rectangular shape with a crisscross pattern of interlaced threads.",
+    "The woven material exhibits a subtle brown hue with a rough, textured surface.",
+    "Close-up of woven reveals tiny knots and variations in thread thickness.",
+    "Woven appears in a large-scale shot, filling the frame with its intricate weave.",
+    "Woven stands out with its linear, intersecting lines, distinct from smooth, non-woven materials."
+  ],
+  "wrinkled": [
+    "The overall shape displays a series of tight, overlapping wrinkles that create a crinkled silhouette.",
+    "Characteristic colors include muted tones with subtle variations, marked by the creased and wrinkled surface texture.",
+    "Discriminative parts showcase fine, intricate wrinkles that form a complex pattern of folds and creases.",
+    "Typically viewed from a close-up angle, the wrinkled material appears in varying scales against a plain background.",
+    "Key visual traits include deep, irregular wrinkles that distinguish it from smoother, more uniform textures."
+  ],
+  "zigzagged": [
+    "A pattern with a zigzagged silhouette forms a continuous, jagged line across the surface.",
+    "The zigzagged design features alternating light and dark stripes, creating a stark contrast.",
+    "Small, zigzagged lines form intricate, repetitive patterns, emphasizing the texture.",
+    "From a close-up view, the zigzagged edges are sharp and well-defined against a plain background.",
+    "The zigzagged motif is distinct, with sharp angles and no curves, setting it apart from wavy patterns."
+  ]
+}

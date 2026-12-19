@@ -1,0 +1,2867 @@
+{
+    "train": [
+        [
+            "test/lape/0001.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0002.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0003.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0004.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0005.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0006.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0007.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0008.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0009.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0010.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0011.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0012.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0013.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0014.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0015.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0016.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0017.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0018.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0019.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0020.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0021.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0022.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0023.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0024.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0025.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0026.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0027.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0028.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0029.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0030.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0031.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0032.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0033.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0034.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0035.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0036.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0037.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0038.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0039.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0040.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0041.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0042.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0043.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0044.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0045.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0046.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0047.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0048.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0049.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0050.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0051.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0052.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0053.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0054.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0055.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0056.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0057.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0058.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0059.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0060.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0061.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0062.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0063.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0064.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0065.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0066.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0067.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0068.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0069.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0070.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0071.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0072.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0073.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0074.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0075.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0076.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0077.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0078.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0079.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0080.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0081.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0082.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0083.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0084.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0085.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0086.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0087.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0088.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0089.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0090.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0091.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0092.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0093.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0094.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0095.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0096.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0097.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0098.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/salem/0001.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0002.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0003.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0004.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0005.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0006.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0007.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0008.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0009.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0010.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0011.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0012.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0013.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0014.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0015.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0016.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0017.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0018.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0019.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0020.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0021.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0022.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0023.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0024.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0025.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0026.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0027.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0028.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0029.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0030.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0031.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0032.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0033.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0034.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0035.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0036.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0037.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0038.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0039.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0040.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0041.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0042.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0043.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0044.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0045.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0046.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0047.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0048.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0049.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0050.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0051.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0052.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0053.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0054.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0055.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0056.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0057.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0058.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0059.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0060.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0061.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0062.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0063.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0064.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0065.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0066.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0067.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0068.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0069.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0070.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0071.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0072.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0073.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0074.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0075.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0076.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0077.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0078.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0079.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0080.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0081.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0082.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0083.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0084.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0085.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0086.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0087.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/zayeat/0001.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0002.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0003.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0004.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0005.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0006.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0007.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0008.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0009.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0010.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0011.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0012.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0013.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0014.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0015.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0016.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0017.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0018.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0019.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0020.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0021.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0022.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0023.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0024.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0025.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0026.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0027.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0028.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0029.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0030.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0031.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0032.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0033.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0034.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0035.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0036.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0037.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0038.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0039.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0040.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0041.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0042.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0043.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0044.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0045.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0046.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0047.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0048.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0049.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0050.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0051.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0052.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0053.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0054.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0055.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0056.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0057.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0058.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0059.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0060.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0061.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0062.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0063.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0064.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0065.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0066.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0067.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0068.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0069.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0070.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0071.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0072.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0073.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0074.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0075.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0076.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0077.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0078.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0079.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0080.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0081.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0082.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0083.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0084.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0085.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0086.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0087.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0088.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0089.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0090.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0091.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0092.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0093.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0094.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0095.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0096.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0097.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0098.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0099.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0100.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0101.bmp",
+            2,
+            "defective waste"
+        ]
+    ],
+    "val": [],
+    "test": [
+        [
+            "test/lape/0001.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0002.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0003.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0004.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0005.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0006.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0007.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0008.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0009.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0010.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0011.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0012.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0013.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0014.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0015.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0016.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0017.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0018.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0019.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0020.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0021.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0022.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0023.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0024.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0025.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0026.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0027.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0028.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0029.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0030.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0031.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0032.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0033.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0034.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0035.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0036.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0037.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0038.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0039.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0040.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0041.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0042.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0043.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0044.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0045.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0046.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0047.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0048.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0049.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0050.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0051.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0052.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0053.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0054.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0055.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0056.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0057.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0058.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0059.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0060.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0061.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0062.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0063.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0064.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0065.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0066.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0067.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0068.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0069.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0070.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0071.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0072.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0073.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0074.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0075.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0076.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0077.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0078.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0079.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0080.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0081.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0082.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0083.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0084.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0085.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0086.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0087.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0088.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0089.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0090.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0091.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0092.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0093.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0094.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0095.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0096.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0097.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/lape/0098.bmp",
+            0,
+            "split kernel"
+        ],
+        [
+            "test/salem/0001.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0002.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0003.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0004.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0005.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0006.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0007.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0008.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0009.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0010.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0011.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0012.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0013.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0014.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0015.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0016.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0017.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0018.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0019.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0020.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0021.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0022.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0023.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0024.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0025.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0026.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0027.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0028.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0029.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0030.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0031.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0032.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0033.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0034.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0035.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0036.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0037.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0038.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0039.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0040.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0041.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0042.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0043.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0044.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0045.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0046.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0047.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0048.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0049.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0050.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0051.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0052.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0053.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0054.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0055.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0056.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0057.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0058.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0059.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0060.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0061.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0062.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0063.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0064.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0065.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0066.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0067.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0068.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0069.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0070.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0071.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0072.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0073.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0074.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0075.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0076.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0077.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0078.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0079.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0080.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0081.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0082.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0083.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0084.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0085.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0086.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/salem/0087.bmp",
+            1,
+            "intact whole"
+        ],
+        [
+            "test/zayeat/0001.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0002.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0003.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0004.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0005.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0006.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0007.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0008.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0009.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0010.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0011.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0012.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0013.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0014.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0015.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0016.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0017.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0018.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0019.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0020.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0021.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0022.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0023.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0024.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0025.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0026.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0027.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0028.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0029.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0030.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0031.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0032.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0033.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0034.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0035.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0036.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0037.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0038.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0039.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0040.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0041.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0042.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0043.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0044.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0045.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0046.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0047.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0048.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0049.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0050.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0051.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0052.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0053.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0054.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0055.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0056.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0057.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0058.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0059.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0060.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0061.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0062.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0063.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0064.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0065.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0066.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0067.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0068.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0069.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0070.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0071.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0072.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0073.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0074.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0075.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0076.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0077.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0078.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0079.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0080.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0081.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0082.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0083.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0084.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0085.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0086.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0087.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0088.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0089.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0090.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0091.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0092.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0093.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0094.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0095.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0096.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0097.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0098.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0099.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0100.bmp",
+            2,
+            "defective waste"
+        ],
+        [
+            "test/zayeat/0101.bmp",
+            2,
+            "defective waste"
+        ]
+    ]
+}

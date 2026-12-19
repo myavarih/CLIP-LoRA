@@ -1,0 +1,71 @@
+\section{Introduction}
+\label{sec:intro}
+
+Pretrained vision--language models (VLMs) such as Contrastive Language--Image Pretraining (CLIP)~\citep{radford2021learning} learn joint visual--semantic representations from web-scale image--text pairs, enabling zero-shot transfer to downstream recognition tasks by matching image features against encoded natural language class descriptions. Despite strong zero-shot generalization on broad natural categories, adapting CLIP to specialized visual domains, such as fine-grained aircraft variants~\citep{maji2013fine}, satellite land-use imagery~\citep{helber2019eurosat}, or surface textures~\citep{cimpoi2014describing}, under strict few-shot constraints remains challenging. Because full fine-tuning of both encoders quickly overfits when only $N \in \{1, 2, 4, 8, 16\}$ labeled examples per class are available, prior work has developed parameter-efficient fine-tuning (PEFT) across three main families: prompt learning~\citep{zhou2022learning, zhou2022conditional, khattak2023maple, khattak2023self}, feature-space adapters~\citep{gao2024clip, zhang2022tip, yu2023task}, and low-rank weight adaptation~\citep{hu2022lora, zanella2024low}.
+
+\citet{zanella2024low} demonstrated that applying Low-Rank Adaptation (LoRA)~\citep{hu2022lora} directly to the attention matrices of both the vision and text encoders (CLIP-LoRA) achieves strong performance across 11 benchmarks using a single fixed set of hyperparameters. However, dual-encoder LoRA exhibits two limitations. First, adapting the text transformer requires running a full forward and backward pass over all $K$ static class prompts through all 12 text blocks at every optimization step; on ViT-B/16 with batch size $32$, this repeated text pass accounts for $5.0\%$ ($K=10$) up to $84.1\%$ ($K=1{,}000$) of per-step transformer multiply-accumulate operations (MACs). Moreover, \citet{zanella2024low} showed that naively dropping text adaptation (vision-only LoRA) degrades average accuracy relative to adapting both encoders. Second, \citet{zanella2024low} observed that unregularized cross-entropy minimization can degrade accuracy below the zero-shot baseline on high-performing datasets such as Food-101~\citep{bossard2014food} (dropping from 86.1\% zero-shot to 82.7\% at 4 shots) and stagnate on Oxford-Pets~\citep{parkhi2012cats}.
+
+In this work, we investigate whether adapting the deep text transformer is necessary when the vision encoder is equipped with low-rank adapters. Rather than proposing new architectural primitives, we formulate a \textbf{computationally asymmetric adaptation framework}, \textbf{Anchored Residual LoRA (\method{})}, that combines three established mechanisms (\Cref{fig:architecture}): (1) low-rank attention adaptation exclusively on the vision tower~\citep{zanella2024low}, (2) direct feature-space class residuals on the text side following TaskRes~\citep{yu2023task}, and (3) a cosine anchoring regularizer relative to frozen zero-shot prototypes following KgCoOp~\citep{yao2023visual}. Our central claim is \emph{computational asymmetry}: deep text-transformer adaptation is unnecessary for competitive few-shot accuracy, because precomputed text embeddings paired with lightweight feature-space residuals eliminate text-encoder backpropagation while retaining text-side adaptability.
+
+By freezing the text transformer and precomputing the zero-shot class embeddings $\mathbf{f}_k^{(0)} \in \mathbb{R}^{512}$ once before training, \method{} removes the text encoder from the training computation graph entirely. To calibrate the classifier without text-transformer backpropagation, we attach a zero-initialized learnable residual vector $\Delta\mathbf{f}_k \in \mathbb{R}^{512}$ to each class prototype and add a soft cosine consistency penalty weighted by $\lambda_{\mathrm{kg}} = 10$. This regularizer introduces a controllable stability--plasticity trade-off: it is motivated by preventing excessive deviation from zero-shot semantics on high-baseline datasets such as Food-101, while permitting angular adjustment to align with LoRA-adapted visual features.
+
+\begin{figure}[t]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[
+    font=\sffamily\small,
+    node distance=0.8cm and 1.2cm,
+    frozen/.style={draw=blue!60!black, fill=blue!8, rounded corners=3pt, minimum height=0.95cm, minimum width=2.8cm, align=center, thick},
+    trainable/.style={draw=red!75!black, fill=red!10, rounded corners=3pt, minimum height=0.95cm, minimum width=2.8cm, align=center, thick},
+    neutral/.style={draw=gray!70!black, fill=gray!10, rounded corners=3pt, minimum height=0.85cm, minimum width=2.2cm, align=center, thick},
+    lossbox/.style={draw=teal!80!black, fill=teal!10, rounded corners=3pt, minimum height=0.9cm, minimum width=3.2cm, align=center, thick},
+    arrow/.style={-{Stealth[length=2.5mm, width=1.8mm]}, thick, draw=black!75},
+    dashedarrow/.style={-{Stealth[length=2.5mm, width=1.8mm]}, thick, dashed, draw=teal!80!black}
+]
+
+% Vision Branch (Top)
+\node[neutral] (img) {Support Image $\mathbf{x}$\\(Crop 0.5--1.0)};
+\node[frozen, right=1.0cm of img, minimum width=3.6cm, minimum height=1.5cm] (vit) {Frozen CLIP Vision\\Transformer ($L=12$)\\ \footnotesize $W_q^{(l)}, W_k^{(l)}, W_v^{(l)}$};
+\node[trainable, above=0.35cm of vit, minimum width=3.6cm, minimum height=0.85cm] (lora) {\textbf{Trainable Vision LoRA}\\ \footnotesize $\Delta W_p^{(l)} = \frac{\alpha}{\sqrt{r}} B_p^{(l)} A_p^{(l)}$ ($r=2$)};
+\node[neutral, right=1.1cm of vit] (vfeat) {Visual Feature\\$\mathbf{v} = \frac{f_\theta(\mathbf{x})}{\|f_\theta(\mathbf{x})\|_2} \in \mathbb{R}^{512}$};
+
+% Text Branch (Bottom)
+\node[neutral, below=2.3cm of img] (prompts) {Class Templates\\$\{t_m(c_k)\}_{m=1}^{M_k}$};
+\node[frozen, minimum width=3.6cm, minimum height=1.2cm] (txtenc) at (vit |- prompts) {Frozen Text Encoder\\(Precomputed \textbf{Once},\\ \textbf{No Backprop})};
+\node[frozen, minimum width=2.8cm] (f0) at (vfeat |- prompts) {Frozen Anchors\\$\mathbf{f}_k^{(0)} \in \mathbb{R}^{512}$};
+\node[trainable, above=0.45cm of f0, minimum width=2.8cm] (deltaf) {\textbf{Class Residuals}\\$\Delta\mathbf{f}_k \in \mathbb{R}^{512}$};
+\coordinate (textmid) at ($(deltaf.east)!0.5!(f0.east)$);
+
+% Losses & Adapted Prototypes (Right)
+\node[lossbox, right=1.1cm of vfeat] (celoss) {\textbf{Cross-Entropy Loss} $\mathcal{L}_{\mathrm{CE}}$\\ \footnotesize $\tau \cdot \mathbf{v}^\top \mathbf{w}_k$};
+\node[neutral, minimum width=2.7cm] (wk) at (celoss |- textmid) {Adapted Prototypes\\$\mathbf{w}_k = \frac{\mathbf{f}_k^{(0)} + \Delta\mathbf{f}_k}{\|\mathbf{f}_k^{(0)} + \Delta\mathbf{f}_k\|_2}$};
+\node[lossbox, right=1.0cm of wk] (kgloss) {\textbf{KgCoOp Anchor} $\lambda_{\mathrm{kg}}\mathcal{L}_{\mathrm{kg}}$\\ \footnotesize $\frac{\lambda_{\mathrm{kg}}}{K}\sum_{k=1}^K (1 - \mathbf{w}_k^\top \mathbf{f}_k^{(0)})$};
+
+% Connections
+\draw[arrow] (img) -- (vit);
+\draw[arrow, draw=red!75!black] (vit.north) ++(-0.8,0) -- ([xshift=-0.8cm]lora.south);
+\draw[arrow, draw=red!75!black] ([xshift=0.8cm]lora.south) -- ([xshift=0.8cm]vit.north);
+\draw[arrow] (vit) -- (vfeat);
+\draw[arrow] (vfeat) -- (celoss);
+
+\draw[arrow, dotted] (prompts) -- (txtenc);
+\draw[arrow, dotted] (txtenc) -- (f0);
+\draw[arrow, draw=red!75!black] (deltaf.east) -- ++(0.6cm,0) |- ([yshift=0.18cm]wk.west);
+\draw[arrow] (f0.east) -- ++(0.6cm,0) |- ([yshift=-0.18cm]wk.west);
+
+\draw[arrow] (wk.north) -- (celoss.south);
+\draw[dashedarrow] (wk.east) -- (kgloss.west);
+\draw[dashedarrow] (f0.south) -- ++(0, -0.35cm) -| (kgloss.south);
+
+\end{tikzpicture}%
+}
+\caption{\textbf{Overview of Anchored Residual LoRA (\method{})}. Unlike CLIP-LoRA \citep{zanella2024low}, which inserts low-rank adapters into both encoders and backpropagates through the text transformer at every step, \method{} adapts \emph{only} the vision transformer via rank-$2$ LoRA on $Q, K, V$ projections (\textcolor{red!75!black}{red}). On the language side, frozen zero-shot template embeddings $\mathbf{f}_k^{(0)}$ are precomputed once before training (\textcolor{blue!60!black}{blue}). A lightweight per-class residual $\Delta\mathbf{f}_k \in \mathbb{R}^{512}$ calibrates the classifier in feature space while a cosine anchoring penalty $\lambda_{\mathrm{kg}}\mathcal{L}_{\mathrm{kg}}$ (\textcolor{teal!80!black}{teal}) regularizes each prototype $\mathbf{w}_k$ toward $\mathbf{f}_k^{(0)}$.}
+\label{fig:architecture}
+\end{figure}
+
+Our contributions are summarized as follows:
+\begin{itemize}
+    \item \textbf{Computationally Asymmetric VLM Adaptation:} We show that replacing text-encoder LoRA with precomputed zero-shot embeddings and feature-space residuals (\method{}) removes $5.0\%$ to $84.1\%$ of per-step transformer MACs across $K \in [10, 1{,}000]$ (zero text backpropagation) while remaining competitive with or exceeding imported CLIP-LoRA point estimates across 11 benchmarks under a $250N$ iteration budget. On dataset-level point estimates, \method{} ranks first by Friedman mean rank across all five shot counts ($\chi^2 \ge 32.90, p \le 2.8\times 10^{-5}$; $10/11$ wins, Wilcoxon $p=0.0020$ and $6/7$ retrospective held-out wins, $p=0.0312$ at 4-shot) while framing large-$K$ regimes ($K \ge 397$) as an explicit compute-vs-accuracy trade-off.
+    \item \textbf{Cosine Anchoring Trade-Off and Food-101 Behavior:} Using a cosine anchoring regularizer ($\lambda_{\mathrm{kg}} = 10$), \method{} narrows the below-zero-shot deficit observed in published CLIP-LoRA on Food-101 ($85.21\%$--$86.08\%$ at 1--4 shots vs.\ $86.10\%$ zero-shot) and surpasses zero-shot from 8 shots onward, while our sensitivity analysis characterizes $\lambda_{\mathrm{kg}}$ as an accuracy trade-off rather than a uniformly beneficial component.
+    \item \textbf{Controlled Component, Crop-Scale, and Sensitivity Analysis:} Across four development datasets (FGVC-Aircraft, DTD, EuroSAT, and Oxford Flowers), we separate vision-only LoRA from adding feature residuals and anchoring, verify performance under the literature $(0.08, 1.0)$ crop range, map sensitivity across $\lambda_{\mathrm{kg}} \in \{0, 2, 5, 10, 15\}$, and explicitly document methodological limits including augmentation confounding, retrospective hyperparameter selection, and unaligned baseline protocols (\Cref{sec:limitations}).
+\end{itemize}

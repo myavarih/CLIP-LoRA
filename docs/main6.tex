@@ -1,0 +1,370 @@
+\documentclass[letterpaper,11pt,leqno]{article}
+\usepackage{paper}
+\usepackage{float}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{geometry}
+\geometry{margin=1in}
+
+\bibliographystyle{paper}
+
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{tabularx}
+\usepackage{colortbl}
+\usepackage{xcolor}
+
+\hypersetup{pdftitle={Report 6: Vision-Language Few-Shot Adaptation Benchmark}}
+
+% Custom colors
+\definecolor{bestgreen}{HTML}{C8E6C9}
+\definecolor{worstred}{HTML}{FFCDD2}
+\definecolor{midyellow}{HTML}{FFF9C4}
+\definecolor{sectionblue}{HTML}{E3F2FD}
+\definecolor{run1blue}{HTML}{4C72B0}
+\definecolor{run6navy}{HTML}{1A237E}
+
+\begin{document}
+
+\title{\textbf{Report 6: Vision-Language Few-Shot Adaptation Benchmark}}
+\author{Mohammad Yavari}
+\date{October 2026 \\[0.5em] \small Repository: \url{https://github.com/myavarih/CLIP-LoRA}}
+
+\begin{titlepage}
+\maketitle
+\end{titlepage}
+
+\tableofcontents
+\newpage
+
+% ============================================================================
+\section{Run 6: Architectural Formulation and Mechanics}
+% ============================================================================
+
+\textbf{Run 6} (\textit{Template Feat-LoRA + kgCoOp Anchor}) is formulated to overcome the trade-off between the semantic rigidity of frozen text embeddings and the vulnerability of continuous prompt optimization to \textit{prompt collapse}.
+
+\subsection{Motivation: Resolving Continuous Prompt Collapse}
+Continuous prompt learning methods (such as CoOp and Infix CoOp in Run~1) optimize continuous context vectors $\mathbf{v} \in \mathbf{R}^{M \times d}$ backpropagating through CLIP's deep 12-layer text transformer. In fine-grained, low-shot regimes ($K=100$ classes with $N=1$ or $2$ shots), unconstrained gradient updates on solitary samples force prompt embeddings into degenerate local minima. The model overfits to 100\% training accuracy while destroying pretrained multimodal alignment, collapsing test accuracy far below the frozen zero-shot baseline (e.g., dropping to 19.86\% on FGVC-Aircraft vs. 24.78\% zero-shot). Conversely, while frozen-text Vision LoRA (Run~2) maintains stability, its class prototypes cannot adapt to domain-specific terminology or shifted visual boundaries.
+
+Run~6 resolves this dichotomy by combining \textbf{Low-Rank Visual Adaptation} with \textbf{Feature-Space Residual Prompting} governed by a \textbf{Knowledge-Guided Consistency Anchor}.
+
+\subsection{Dual Parameter Space Formulation}
+
+\begin{enumerate}
+    \item \textbf{Vision LoRA Adaptation}:
+    Low-rank adapters ($r=2, \alpha=1.0$) are injected into the multi-head self-attention projection weights ($W_q, W_v$) of CLIP's Vision Transformer (ViT-B/16):
+    \begin{equation}
+        W' = W + \Delta W = W + \frac{\alpha}{r} B A, \quad B \in \mathbf{R}^{d_v \times r}, \; A \in \mathbf{R}^{r \times d_v}
+    \end{equation}
+    where $A \sim \mathcal{N}(0, \sigma^2)$ and $B = 0$ at initialization, guaranteeing an exact identity mapping ($\Delta W = 0$) at step zero. Only $A$ and $B$ receive gradients; the backbone weights $W$ remain strictly frozen.
+
+    \item \textbf{Feature-Space Residual Text Classifier}:
+    Rather than optimizing token-level vectors through the text transformer, Run~6 operates directly in the normalized $d$-dimensional output feature space ($d=512$). For each class $k \in \{1, \dots, K\}$, a base feature $\mathbf{f}_k^{(0)}$ is precomputed once from domain-specific handcrafted templates (e.g., \texttt{"a photo of a \{c\}, a type of aircraft."}):
+    \begin{equation}
+        \mathbf{f}_k^{(0)} = \frac{g_{\text{text}}(\text{template}(c_k))}{\|g_{\text{text}}(\text{template}(c_k))\|_2} \in \mathbf{R}^{512}
+    \end{equation}
+    Each class prototype is then parametrized with an additive learnable residual vector $\Delta \mathbf{f}_k$:
+    \begin{equation}
+        \mathbf{w}_k = \frac{\mathbf{f}_k^{(0)} + \Delta \mathbf{f}_k}{\|\mathbf{f}_k^{(0)} + \Delta \mathbf{f}_k\|_2}, \quad \Delta \mathbf{f}_k \in \mathbf{R}^{512}, \quad \Delta \mathbf{f}_k \leftarrow \mathbf{0}
+    \end{equation}
+    This formulation eliminates backpropagation through the text transformer entirely, drastically accelerating training iterations and reducing GPU VRAM footprint while guaranteeing that classification weights start exactly at the zero-shot baseline.
+
+    \item \textbf{Knowledge-Guided Consistency Anchor ($\mathcal{L}_{\mathrm{kg}}$)}:
+    To prevent $\Delta \mathbf{f}_k$ from drifting arbitrarily on scarce few-shot visual samples, a stiff consistency constraint is enforced via the kgCoOp anchor loss:
+    \begin{equation}
+        \mathcal{L}_{\mathrm{total}} = \mathcal{L}_{\mathrm{CE}}(\mathbf{z}, y) + \lambda_{\mathrm{kg}} \mathcal{L}_{\mathrm{kg}}, \quad \text{where} \quad \mathcal{L}_{\mathrm{kg}} = \frac{1}{K} \sum_{k=1}^K \left(1 - \cos(\mathbf{w}_k, \mathbf{f}_k^{(0)})\right)
+    \end{equation}
+    Setting $\lambda_{\mathrm{kg}} = 10.0$ establishes a rigid semantic manifold anchor. The residual $\Delta \mathbf{f}_k$ is confined to subtle, high-precision boundary shifts, ensuring that Vision LoRA absorbs visual domain adaptation while the text space preserves CLIP's foundational semantic topology.
+
+    \item \textbf{Optimization and Conservative Tip-Adapter Augmentation}:
+    Both parameter groups are optimized with matched base learning rates ($\eta_{\text{LoRA}} = 2 \times 10^{-4}, \eta_{\text{prompt}} = 2 \times 10^{-4}$) and decayed jointly via cosine annealing to $\eta_{\min} = 10^{-6}$. Images are preprocessed using \texttt{RandomCropSquarePad} ($\text{scale}=(0.5, 1.0)$), which extracts conservative 50\%--100\% area crops and symmetrically letterboxes them into square canvases, preserving native fuselage and wingspan aspect ratios while injecting translation and scale invariance.
+\end{enumerate}
+
+\newpage
+
+% ============================================================================
+\section{Public Vision-Language Benchmarks}
+% ============================================================================
+
+\subsection{FGVC-Aircraft Aviation Benchmark}
+
+Table~\ref{tab:fgvc_sota_comparison} presents the head-to-head comparison on FGVC-Aircraft ($K=100$) against published literature from Table~3 of Zanella \& Ben Ayed (\textit{arXiv:2405.18541}) and all evaluated laboratory regimes. Figure~\ref{fig:fgvc_sota} illustrates the corresponding few-shot test accuracy trajectories.
+
+\begin{table}[H]
+\centering
+\small
+\setlength{\tabcolsep}{4.5pt}
+\caption{\textbf{Head-to-Head Comparison with Published Literature on FGVC-Aircraft (ViT-B/16)}.}
+\label{tab:fgvc_sota_comparison}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llcccccc}
+\toprule
+\textbf{Method} & \textbf{Venue / Setup} & \textbf{1-shot} & \textbf{2-shot} & \textbf{4-shot} & \textbf{8-shot} & \textbf{16-shot} & \textbf{32-shot} \\
+\midrule
+Zero-Shot CLIP & \textit{ICML '21} & 24.7 & 24.7 & 24.7 & 24.7 & 24.7 & 24.7 \\
+CoOp ($M=4$) & \textit{IJCV '22} & 26.2 & 28.1 & 29.7 & 37.0 & 40.1 & --- \\
+CoOp ($M=16$) & \textit{IJCV '22} & 20.8 & 25.9 & 30.9 & 38.5 & 43.2 & --- \\
+CoCoOp & \textit{CVPR '22} & 28.1 & 29.3 & 30.6 & 32.4 & 33.3 & --- \\
+TIP-Adapter-F & \textit{ECCV '22} & 28.8 & 32.8 & 35.7 & 39.5 & 44.6 & --- \\
+CLIP-Adapter & \textit{IJCV '23} & 25.2 & 27.0 & 27.9 & 30.5 & 34.2 & --- \\
+PLOT++ & \textit{ICLR '23} & 28.6 & 31.1 & 35.3 & 41.4 & 46.7 & --- \\
+KgCoOp & \textit{CVPR '23} & 26.8 & 28.0 & 32.2 & 34.8 & 36.5 & --- \\
+TaskRes & \textit{CVPR '23} & \underline{31.3} & 32.7 & 33.4 & 40.3 & 44.9 & --- \\
+MaPLe & \textit{CVPR '23} & 28.1 & 29.5 & 30.1 & 33.8 & 36.8 & --- \\
+ProGrad & \textit{ICCV '23} & 28.8 & 31.1 & 34.1 & 37.7 & 43.0 & --- \\
+\midrule
+\textbf{CLIP-LoRA (Paper)} & \textit{arXiv:2405.18541} & 30.2 & \underline{33.2} & \underline{37.9} & \underline{45.7} & \underline{54.7} & --- \\
+\midrule
+\textbf{Run 1 (Crop 0.08)} & \textit{This Work} & 19.86 & 27.13 & 34.84 & 42.95 & 54.64 & 65.11 \\
+\textbf{Run 1 (SquarePad)} & \textit{This Work} & 21.23 & 28.58 & 34.86 & 43.13 & 54.18 & 66.35 \\
+\textbf{Run 6 (Pad, $\lambda_{\mathrm{kg}}{=}2$)} & \textit{This Work} & 29.54 & 34.09 & \underline{39.12} & \underline{46.64} & \underline{57.12} & \underline{67.85} \\
+\textbf{Run 6 (Crop 0.08, $\lambda_{\mathrm{kg}}{=}2$)} & \textit{This Work} & 30.47 & \underline{34.27} & 39.06 & 45.84 & 55.88 & 65.43 \\
+\rowcolor{run6navy!15}
+\textbf{Run 6 (Crop 0.5, $\lambda_{\mathrm{kg}}{=}10$)} & \textit{This Work} & \underline{31.13} & \textbf{35.15} & \textbf{39.83} & \textbf{47.50} & \textbf{59.10} & \textbf{69.44} \\
+\midrule
+\textbf{Advantage vs Paper ($\lambda_{\mathrm{kg}}{=}10$)} & & \textbf{+0.93} & \textbf{+1.95} & \textbf{+1.93} & \textbf{+1.80} & \textbf{+4.40} & --- \\
+\bottomrule
+\end{tabular*}
+\vspace{0.3em}
+\raggedright\small \textit{Note: Bold indicates highest score; underline indicates second highest. All methods use OpenAI CLIP ViT-B/16.}
+\end{table}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.92\textwidth]{figures/fig_fgvc_sota.png}
+    \caption{Few-shot test accuracy trajectories across 1 to 32 shots on FGVC-Aircraft comparing literature baselines and evaluated laboratory regimes.}
+    \label{fig:fgvc_sota}
+\end{figure}
+
+\noindent \textbf{Empirical Results}: Zero-shot CLIP accuracy is 24.7\%. Published CLIP-LoRA spans 30.2\% (1-shot) to 54.7\% (16-shot). Run 6 ($\lambda_{\mathrm{kg}}=10.0$, Crop 0.5) achieves 31.13\% at 1-shot (+0.93 pp lead over published CLIP-LoRA), 35.15\% at 2-shot (+1.95 pp), 39.83\% at 4-shot (+1.93 pp), 47.50\% at 8-shot (+1.80 pp), 59.10\% at 16-shot (+4.40 pp), and reaches 69.44\% at 32-shot.
+
+\newpage
+
+\subsection{EuroSAT Remote Sensing Benchmark}
+
+Table~\ref{tab:eurosat_sota_comparison} presents the head-to-head comparison on EuroSAT ($K=10$) against published literature. Figure~\ref{fig:eurosat_sota} shows the corresponding few-shot test accuracy trajectories.
+
+\begin{table}[H]
+\centering
+\small
+\setlength{\tabcolsep}{4.5pt}
+\caption{\textbf{Head-to-Head Comparison with Published Literature on EuroSAT (ViT-B/16)}.}
+\label{tab:eurosat_sota_comparison}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llcccccc}
+\toprule
+\textbf{Method} & \textbf{Venue / Setup} & \textbf{1-shot} & \textbf{2-shot} & \textbf{4-shot} & \textbf{8-shot} & \textbf{16-shot} & \textbf{32-shot} \\
+\midrule
+Zero-Shot CLIP & \textit{ICML '21} & 47.5 & 47.5 & 47.5 & 47.5 & 47.5 & 47.5 \\
+CoOp ($M=4$) & \textit{IJCV '22} & 50.9 & 66.2 & 65.8 & 74.7 & 83.5 & --- \\
+CoOp ($M=16$) & \textit{IJCV '22} & 56.4 & 65.1 & 69.7 & 77.1 & 85.0 & --- \\
+CoCoOp & \textit{CVPR '22} & 55.4 & 61.8 & 61.7 & 69.1 & 73.6 & --- \\
+TIP-Adapter-F & \textit{ECCV '22} & 67.8 & 73.2 & 76.8 & 81.3 & 85.9 & --- \\
+CLIP-Adapter & \textit{IJCV '23} & 49.3 & 51.2 & 51.2 & 61.6 & 71.4 & --- \\
+PLOT++ & \textit{ICLR '23} & 65.4 & 76.8 & 83.2 & 88.4 & \underline{92.0} & --- \\
+KgCoOp & \textit{CVPR '23} & 61.9 & 69.2 & 71.8 & 73.9 & 76.2 & --- \\
+TaskRes & \textit{CVPR '23} & 65.4 & 70.2 & 74.2 & 77.5 & 82.7 & --- \\
+MaPLe & \textit{CVPR '23} & 29.1 & 59.4 & 69.9 & 82.8 & 87.5 & --- \\
+ProGrad & \textit{ICCV '23} & 57.0 & 66.3 & 69.6 & 77.8 & 83.6 & --- \\
+\midrule
+\textbf{CLIP-LoRA (Paper)} & \textit{arXiv:2405.18541} & \underline{72.3} & \underline{82.7} & \underline{84.9} & \underline{89.7} & 92.1 & --- \\
+\midrule
+\rowcolor{run6navy!15}
+\textbf{Run 6 (Ours, $\lambda_{\mathrm{kg}}{=}10$, Crop 0.5)} & \textit{This Work} & \textbf{79.35} & \textbf{82.85} & \textbf{90.03} & \textbf{91.52} & \textbf{93.13} & \textbf{94.84} \\
+\midrule
+\textbf{Advantage vs Paper} & & \textbf{+7.05} & \textbf{+0.15} & \textbf{+5.13} & \textbf{+1.82} & \textbf{+1.03} & --- \\
+\bottomrule
+\end{tabular*}
+\vspace{0.3em}
+\raggedright\small \textit{Note: Bold indicates highest score; underline indicates second highest. Run 6 attains \textbf{94.84\%} at 32-shot.}
+\end{table}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.92\textwidth]{figures/fig_eurosat_sota.png}
+    \caption{Few-shot test accuracy trajectories across 1 to 32 shots on EuroSAT comparing literature baselines and Run 6.}
+    \label{fig:eurosat_sota}
+\end{figure}
+
+\noindent \textbf{Empirical Results}: Zero-shot CLIP accuracy is 47.5\%. Published CLIP-LoRA achieves 72.3\% at 1-shot and 92.1\% at 16-shot. Run 6 ($\lambda_{\mathrm{kg}}=10.0$, Crop 0.5) reaches 79.35\% at 1-shot (+7.05 pp lead over published CLIP-LoRA), 82.85\% at 2-shot (+0.15 pp), 90.03\% at 4-shot (+5.13 pp), 91.52\% at 8-shot (+1.82 pp), 93.13\% at 16-shot (+1.03 pp), and 94.84\% at 32-shot.
+
+\newpage
+
+\subsection{Stanford Cars Transportation Benchmark}
+
+Table~\ref{tab:cars_sota_comparison} presents the head-to-head comparison on Stanford Cars ($K=196$) against published literature and all evaluated laboratory regimes (Report~4 and Report~6). Figure~\ref{fig:cars_sota} illustrates the corresponding few-shot test accuracy trajectories.
+
+\begin{table}[H]
+\centering
+\small
+\setlength{\tabcolsep}{4.5pt}
+\caption{\textbf{Head-to-Head Comparison with Published Literature on Stanford Cars (ViT-B/16)}.}
+\label{tab:cars_sota_comparison}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llcccccc}
+\toprule
+\textbf{Method} & \textbf{Venue / Setup} & \textbf{1-shot} & \textbf{2-shot} & \textbf{4-shot} & \textbf{8-shot} & \textbf{16-shot} & \textbf{32-shot} \\
+\midrule
+Zero-Shot CLIP & \textit{ICML '21} & 65.3 & 65.3 & 65.3 & 65.3 & 65.3 & 65.3 \\
+CoOp ($M=4$) & \textit{IJCV '22} & 67.1 & 70.5 & 73.4 & 76.8 & 79.1 & --- \\
+CoOp ($M=16$) & \textit{IJCV '22} & 67.5 & 70.4 & 74.4 & 79.0 & 82.9 & --- \\
+CoCoOp & \textit{CVPR '22} & 67.6 & 68.4 & 69.5 & 70.4 & 72.3 & --- \\
+TIP-Adapter-F & \textit{ECCV '22} & 67.1 & 70.8 & 74.1 & 78.3 & 82.3 & --- \\
+CLIP-Adapter & \textit{IJCV '23} & 65.7 & 66.6 & 67.5 & 70.7 & 74.0 & --- \\
+PLOT++ & \textit{ICLR '23} & 68.8 & 73.2 & 76.3 & 81.3 & 84.6 & --- \\
+KgCoOp & \textit{CVPR '23} & 66.7 & 68.2 & 69.5 & 72.8 & 74.8 & --- \\
+TaskRes & \textit{CVPR '23} & 68.8 & 72.1 & 76.0 & 79.6 & 83.5 & --- \\
+MaPLe & \textit{CVPR '23} & 67.6 & 68.5 & 70.1 & 71.3 & 74.3 & --- \\
+ProGrad & \textit{ICCV '23} & 68.2 & 72.4 & 75.0 & 78.7 & 82.9 & --- \\
+\midrule
+\textbf{CLIP-LoRA (Paper)} & \textit{arXiv:2405.18541} & 70.1 & \underline{73.2} & 77.4 & 82.1 & \textbf{86.3} & --- \\
+\midrule
+\textbf{Run 1 (Infix CoOp+Ord)} & \textit{Report 4} & 45.85 & 56.93 & 68.95 & 76.85 & 84.35 & 87.68 \\
+\textbf{Run 2 (Plain LoRA)} & \textit{Report 4} & 69.30 & 72.39 & 76.34 & 80.14 & 84.89 & 88.01 \\
+\textbf{Run 3 (CoOp-CSC Dual)} & \textit{Report 4} & 59.31 & 64.85 & 72.35 & 78.82 & 85.50 & 88.50 \\
+\textbf{Run 4 (Plain LoRA+ResCls)} & \textit{Report 4} & 45.74 & 58.91 & 70.05 & 78.13 & 85.33 & 88.82 \\
+\rowcolor{run6navy!15}
+\textbf{Run 6 (Ours, $\lambda_{\mathrm{kg}}{=}10$, Crop 0.5)} & \textit{This Work} & \textbf{70.57} & \textbf{74.48} & \textbf{78.63} & \textbf{82.52} & \underline{86.14} & \textbf{88.93} \\
+\midrule
+\textbf{Advantage vs Paper} & & \textbf{+0.47} & \textbf{+1.28} & \textbf{+1.23} & \textbf{+0.42} & -0.16 & --- \\
+\bottomrule
+\end{tabular*}
+\vspace{0.3em}
+\raggedright\small \textit{Note: Bold indicates highest score; underline indicates second highest. Run 6 attains \textbf{88.93\%} at 32-shot.}
+\end{table}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.92\textwidth]{figures/fig_cars_sota.png}
+    \caption{Few-shot test accuracy trajectories across 1 to 32 shots on Stanford Cars comparing literature baselines and laboratory regimes.}
+    \label{fig:cars_sota}
+\end{figure}
+
+\noindent \textbf{Empirical Results}: Zero-shot CLIP accuracy is 65.3\%. Published CLIP-LoRA scores 70.1\% at 1-shot and 86.3\% at 16-shot. Run 6 ($\lambda_{\mathrm{kg}}=10.0$, Crop 0.5) reaches 70.57\% at 1-shot (+0.47 pp lead over published CLIP-LoRA), 74.48\% at 2-shot (+1.28 pp), 78.63\% at 4-shot (+1.23 pp), 82.52\% at 8-shot (+0.42 pp), 86.14\% at 16-shot, and peaks at 88.93\% at 32-shot.
+
+\newpage
+
+% ============================================================================
+\section{Agricultural Grading Benchmarks}
+% ============================================================================
+
+\subsection{Walnut Quality Grading --- Comparison with Report 4}
+
+Table~\ref{tab:walnut_comparison} compares Run 6 against all paradigms evaluated in Report~4 (Section~2.2) on Walnut Quality Grading ($K=6$). Figure~\ref{fig:walnut_comparison} displays the test accuracy progression across shots.
+
+\begin{table}[H]
+\centering
+\small
+\setlength{\tabcolsep}{2.5pt}
+\caption{\textbf{Walnut Quality Grading Results} ($K=6$). Comparison with Report~4 Section~2.2 Paradigms. Zero-Shot Baseline: \textbf{22.26\%}.}
+\label{tab:walnut_comparison}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{4.4cm} *{6}{>{\centering\arraybackslash}X}}
+\toprule
+\textbf{Paradigm / Run} & \textbf{1-shot} & \textbf{2-shot} & \textbf{4-shot} & \textbf{8-shot} & \textbf{16-shot} & \textbf{32-shot} \\
+\midrule
+Run 1 (Infix CoOp+Ord, Report 4) & $35.28 \pm 0.41$ & $36.64 \pm 1.20$ & $43.05 \pm 0.49$ & $50.08 \pm 0.68$ & $55.21 \pm 0.47$ & $60.37 \pm 0.65$ \\
+Run 2 (Plain LoRA, Report 4) & \cellcolor{bestgreen}\textbf{38.42} $\pm$ 0.75 & \cellcolor{bestgreen}\textbf{41.76} $\pm$ 0.70 & $44.25 \pm 1.69$ & $48.95 \pm 0.62$ & $57.54 \pm 0.41$ & $62.20 \pm 1.50$ \\
+Run 3 (CoOp-CSC Dual, Report 4) & $33.02 \pm 2.98$ & $35.70 \pm 1.71$ & $41.49 \pm 0.82$ & $47.90 \pm 1.40$ & $55.32 \pm 0.94$ & $60.49 \pm 1.23$ \\
+Run 4 (Plain LoRA+ResCls, Report 4) & $34.62 \pm 1.11$ & $36.21 \pm 1.38$ & $42.39 \pm 1.06$ & $49.73 \pm 0.79$ & $54.78 \pm 1.12$ & $60.14 \pm 1.34$ \\
+Run 5 (MLLM Feat-LoRA, Report 4) & $36.17 \pm 1.08$ & $36.60 \pm 0.35$ & \cellcolor{bestgreen}\textbf{44.95} $\pm$ 1.08 & $50.23 \pm 1.26$ & $56.72 \pm 1.05$ & $62.35 \pm 0.71$ \\
+\midrule
+Run 6 (SquarePad, $\lambda_{\mathrm{kg}}{=}10$) & $29.66 \pm 4.43$ & $36.09 \pm 2.68$ & $42.29 \pm 2.35$ & $51.07 \pm 1.54$ & $55.07 \pm 1.75$ & $62.36 \pm 0.50$ \\
+\rowcolor{run6navy!15}
+Run 6 (Crop 0.5, $\lambda_{\mathrm{kg}}{=}10$, Ours) & $31.14 \pm 2.69$ & $36.52 \pm 2.37$ & $43.73 \pm 1.67$ & \cellcolor{bestgreen}\textbf{52.30} $\pm$ 1.64 & \cellcolor{bestgreen}\textbf{57.79} $\pm$ 2.38 & \cellcolor{bestgreen}\textbf{62.61} $\pm$ 2.44 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.92\textwidth]{figures/fig_walnut_comparison.png}
+    \caption{Few-shot test accuracy trajectories across 1 to 32 shots on Walnut Quality Grading comparing Report~4 paradigms and Run 6.}
+    \label{fig:walnut_comparison}
+\end{figure}
+
+\noindent \textbf{Empirical Results}: Zero-shot CLIP accuracy is 22.26\%. In the 1-shot and 2-shot regimes, Run 2 leads with 38.42\% and 41.76\%. At 8 shots, Run 6 (Crop 0.5, $\lambda_{\mathrm{kg}}=10.0$) takes the lead with 52.30\%, reaching 57.79\% at 16 shots and 62.61\% at 32 shots.
+
+\newpage
+
+\subsection{Piarom Date Shape Grading --- Comparison with Report 4}
+
+Table~\ref{tab:piarom_comparison} compares Run 6 against all paradigms evaluated in Report~4 (Section~2.2) on Piarom Date Shape Grading ($K=5$). Figure~\ref{fig:piarom_comparison} displays the test accuracy trajectories.
+
+\begin{table}[H]
+\centering
+\small
+\setlength{\tabcolsep}{2.5pt}
+\caption{\textbf{Piarom Date Shape Grading Results} ($K=5$). Comparison with Report~4 Section~2.2 Paradigms. Zero-Shot Baseline: \textbf{24.91\%}.}
+\label{tab:piarom_comparison}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{4.4cm} *{6}{>{\centering\arraybackslash}X}}
+\toprule
+\textbf{Paradigm / Run} & \textbf{1-shot} & \textbf{2-shot} & \textbf{4-shot} & \textbf{8-shot} & \textbf{16-shot} & \textbf{32-shot} \\
+\midrule
+Run 1 (Infix CoOp+Ord, Report 4) & $30.42 \pm 2.54$ & $41.45 \pm 0.85$ & $48.08 \pm 0.75$ & $58.30 \pm 2.09$ & $67.60 \pm 0.84$ & $69.83 \pm 0.60$ \\
+Run 2 (Plain LoRA, Report 4) & $29.31 \pm 0.47$ & $40.77 \pm 2.45$ & \cellcolor{bestgreen}\textbf{51.49} $\pm$ 1.16 & \cellcolor{bestgreen}\textbf{60.22} $\pm$ 0.67 & $68.15 \pm 1.41$ & $70.32 \pm 0.75$ \\
+Run 3 (CoOp-CSC Dual, Report 4) & $29.43 \pm 4.30$ & $39.90 \pm 3.02$ & $48.27 \pm 0.65$ & $55.51 \pm 1.06$ & $64.87 \pm 3.27$ & $69.52 \pm 1.70$ \\
+Run 4 (Plain LoRA+ResCls, Report 4) & \cellcolor{bestgreen}\textbf{34.88} $\pm$ 2.00 & $41.88 \pm 0.60$ & $50.43 \pm 2.14$ & $57.37 \pm 1.37$ & $66.67 \pm 1.14$ & $69.27 \pm 0.39$ \\
+Run 5 (MLLM Feat-LoRA, Report 4) & $28.93 \pm 1.93$ & $39.34 \pm 0.39$ & $40.46 \pm 0.92$ & $52.23 \pm 0.85$ & \cellcolor{bestgreen}\textbf{69.27} $\pm$ 0.94 & $71.50 \pm 1.91$ \\
+\midrule
+\rowcolor{run6navy!15}
+Run 6 (Crop 0.5, $\lambda_{\mathrm{kg}}{=}10$, Ours) & $34.40 \pm 4.29$ & \cellcolor{bestgreen}\textbf{44.76} $\pm$ 2.63 & $48.84 \pm 4.44$ & \cellcolor{bestgreen}\textbf{61.78} $\pm$ 3.74 & $66.59 \pm 0.18$ & \cellcolor{bestgreen}\textbf{74.96} $\pm$ 1.30 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.92\textwidth]{figures/fig_piarom_comparison.png}
+    \caption{Few-shot test accuracy trajectories across 1 to 32 shots on Piarom Date Shape Grading comparing Report~4 paradigms and Run 6.}
+    \label{fig:piarom_comparison}
+\end{figure}
+
+\noindent \textbf{Empirical Results}: Zero-shot CLIP accuracy is 24.91\%. Run 4 scores highest at 1-shot (34.88\%). Run 6 ($\lambda_{\mathrm{kg}}=10.0$, Crop 0.5) attains highest accuracy at 2-shot (44.76\%), 8-shot (61.78\%), and achieves 74.96\% at 32-shot (+3.46 pp over Run 5).
+
+\newpage
+
+\subsection{Newly Evaluated Agricultural Benchmarks: Peanut, Nokhod, and Lobia Ghermez}
+
+Table~\ref{tab:other_agri_results} compiles the test accuracies for agricultural grading datasets not evaluated in Report~4: Peanut Quality Grading ($K=3$), Nokhod (Chickpeas, $K=3$), and Lobia Ghermez (Red Beans, $K=3$). Figure~\ref{fig:other_agri} illustrates their few-shot trajectories.
+
+\begin{table}[H]
+\centering
+\small
+\setlength{\tabcolsep}{2.0pt}
+\caption{\textbf{Empirical Results on Newly Evaluated Agricultural Benchmarks} ($K=3$ classes per dataset).}
+\label{tab:other_agri_results}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{3.7cm} *{6}{>{\centering\arraybackslash}X}}
+\toprule
+\textbf{Benchmark / Setup} & \textbf{1-shot} & \textbf{2-shot} & \textbf{4-shot} & \textbf{8-shot} & \textbf{16-shot} & \textbf{32-shot} \\
+\midrule
+\multicolumn{7}{l}{\textbf{Peanut Quality Grading} ($K=3$, Badam Zamini. Zero-Shot: \textbf{60.53\%} Pad / \textbf{62.08\%} Crop 0.5)} \\
+\quad Run 1 (SquarePad, s21--23) & $62.78 \pm 10.31$ & $70.95 \pm 5.60$ & \cellcolor{bestgreen}\textbf{81.51} $\pm$ 3.68 & $84.61 \pm 2.59$ & $89.92 \pm 1.72$ & $91.58 \pm 1.14$ \\
+\quad Run 1 (Crop 0.5, s21--23)   & \cellcolor{bestgreen}\textbf{64.90} $\pm$ 14.00 & \cellcolor{bestgreen}\textbf{73.57} $\pm$ 3.44 & $79.93 \pm 5.01$ & $84.22 \pm 4.21$ & $88.52 \pm 1.95$ & $90.88 \pm 0.66$ \\
+\quad Run 2 (Crop 0.5, s31--33)   & $59.60 \pm 2.27$ & $72.98 \pm 6.39$ & $78.10 \pm 6.33$ & $86.39 \pm 2.48$ & $89.64 \pm 1.48$ & $90.18 \pm 1.52$ \\
+\quad Run 6 (SquarePad, s31--33) & $54.77 \pm 6.43$ & $65.24 \pm 7.79$ & $78.83 \pm 3.90$ & $86.39 \pm 1.00$ & \cellcolor{bestgreen}\textbf{90.48} $\pm$ 0.52 & $90.70 \pm 0.66$ \\
+\rowcolor{run6navy!15}
+\quad Run 6 (Crop 0.5, s31--33)   & $58.54 \pm 1.45$ & $70.12 \pm 8.01$ & $79.20 \pm 4.92$ & \cellcolor{bestgreen}\textbf{86.51} $\pm$ 0.72 & \cellcolor{bestgreen}\textbf{90.48} $\pm$ 1.20 & \cellcolor{bestgreen}\textbf{91.75} $\pm$ 1.38 \\
+\midrule
+\multicolumn{7}{l}{\textbf{Nokhod} (Chickpea Quality Grading, $K=3$. Zero-Shot: \textbf{45.44\%})} \\
+\quad Run 2 (Crop 0.5, s31--33) & $54.56 \pm 7.98$ & $67.43 \pm 1.33$ & $74.38 \pm 5.84$ & \cellcolor{bestgreen}\textbf{79.85} $\pm$ 7.67 & $84.33 \pm 2.27$ & $89.30 \pm 0.66$ \\
+\rowcolor{run6navy!15}
+\quad Run 6 (Crop 0.5, $\lambda_{\mathrm{kg}}{=}10$, s31--33) & \cellcolor{bestgreen}\textbf{60.08} $\pm$ 0.86 & \cellcolor{bestgreen}\textbf{69.16} $\pm$ 3.61 & \cellcolor{bestgreen}\textbf{75.42} $\pm$ 2.89 & $79.38 \pm 3.41$ & \cellcolor{bestgreen}\textbf{85.34} $\pm$ 0.90 & \cellcolor{bestgreen}\textbf{89.39} $\pm$ 1.77 \\
+\midrule
+\multicolumn{7}{l}{\textbf{Lobia Ghermez} (Red Bean Quality Grading, $K=3$. Zero-Shot: \textbf{28.34\%})} \\
+\quad Run 2 (Crop 0.5, s31--33) & $48.39 \pm 13.81$ & \cellcolor{bestgreen}\textbf{60.11} $\pm$ 11.63 & $62.81 \pm 5.00$ & $74.80 \pm 4.17$ & $82.59 \pm 0.95$ & $86.69 \pm 1.99$ \\
+\rowcolor{run6navy!15}
+\quad Run 6 (Crop 0.5, $\lambda_{\mathrm{kg}}{=}10$, s31--33) & \cellcolor{bestgreen}\textbf{49.76} $\pm$ 12.07 & $58.66 \pm 7.77$ & \cellcolor{bestgreen}\textbf{65.40} $\pm$ 3.08 & \cellcolor{bestgreen}\textbf{74.95} $\pm$ 3.93 & \cellcolor{bestgreen}\textbf{83.68} $\pm$ 2.15 & \cellcolor{bestgreen}\textbf{86.87} $\pm$ 1.63 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.92\textwidth]{figures/fig_peanut_nokhod_lobia.png}
+    \caption{Few-shot test accuracy trajectories across 1 to 32 shots on Peanut Quality Grading, Nokhod, and Lobia Ghermez.}
+    \label{fig:other_agri}
+\end{figure}
+
+\noindent \textbf{Empirical Results}:
+On Peanut, Run 1 with Crop 0.5 leads at 1-shot (64.90\%) and 2-shot (73.57\%), while Run 6 with Crop 0.5 reaches 86.51\% at 8-shot and peaks at 91.75\% at 32-shot. Plain LoRA (Run 2 with Crop 0.5) delivers competitive adaptation (72.98\% at 2-shot, 86.39\% at 8-shot, 89.64\% at 16-shot, 90.18\% at 32-shot).
+On Nokhod (Chickpea), Run 6 outperforms Plain LoRA in 5 of 6 shot regimes (gaining a +5.52 pp lead at 1-shot and peaking at 89.39\% at 32-shot), while Plain LoRA edges slightly ahead at 8-shot (79.85\%) and reaches 89.30\% at 32-shot.
+On Lobia Ghermez (Red Bean), Run 6 leads across almost all regimes (49.76\% at 1-shot, 65.40\% at 4-shot, and peaking at 86.87\% at 32-shot), while Plain LoRA demonstrates strong low-shot flexibility at 2-shot (60.11\%).
+
+\end{document}

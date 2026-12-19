@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Comparison protocol should make fairness assumptions explicit",
+    "quote": "",
+    "explanation": "Comparative evaluation language was detected. Deep review should verify that baseline tuning, data splits, and reporting conventions are described symmetrically.",
+    "comment_type": "methodology",
+    "severity": "moderate",
+    "confidence": "low",
+    "source_kind": "llm",
+    "source_section": "results",
+    "related_sections": [
+      "results"
+    ],
+    "review_lane": "evaluation_fairness_and_reproducibility",
+    "gate_blocker": false
+  }
+]

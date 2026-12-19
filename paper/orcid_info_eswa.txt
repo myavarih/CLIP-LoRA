@@ -1,0 +1,11 @@
+ORCID Information
+Manuscript Title: Anchored Residual LoRA: Computationally Asymmetric Vision–Language Adaptation for Few-Shot Image Classification
+Journal: Expert Systems with Applications
+1. Mohammad Yavari (Corresponding Author)
+   Affiliation: School of Computer Engineering, Iran University of Science and Technology, Tehran, Iran
+   E-mail: m_yavari84@comp.iust.ac.ir
+   ORCID iD: https://orcid.org/0009-0002-3616-3971
+2. Mohammad Reza Mohammadi
+   Affiliation: School of Computer Engineering, Iran University of Science and Technology, Tehran, Iran
+   E-mail: mrmohammadi@iust.ac.ir
+   ORCID iD: Not provided at initial submission

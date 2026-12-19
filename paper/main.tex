@@ -1,0 +1,81 @@
+\documentclass{article}
+
+\usepackage{arxiv}
+
+\usepackage[utf8]{inputenc} % allow utf-8 input
+\usepackage[T1]{fontenc}    % use 8-bit T1 fonts
+\usepackage{hyperref}       % hyperlinks
+\usepackage{url}            % simple URL typesetting
+\usepackage{booktabs}       % professional-quality tables
+\usepackage{amsfonts}       % blackboard math symbols
+\usepackage{amsmath}        % math environments
+\usepackage{amssymb}        % math symbols
+\usepackage{nicefrac}       % compact symbols for 1/2, etc.
+\usepackage{microtype}      % microtypography
+\usepackage{cleveref}       % smart cross-referencing
+\usepackage{graphicx}
+\usepackage{natbib}
+\usepackage{doi}
+\usepackage{multirow}
+\usepackage{tabularx}
+\usepackage{colortbl}
+\usepackage{xcolor}
+\usepackage{tcolorbox}
+\usepackage{tikz}
+\usetikzlibrary{shapes.geometric, arrows.meta, positioning, calc, fit, backgrounds}
+
+% Placeholder method macro as specified in paper_plan.md
+\newcommand{\method}{ARL}
+
+% Custom colors
+\definecolor{bestgreen}{HTML}{C8E6C9}
+\definecolor{lightgraycell}{HTML}{F5F5F5}
+\definecolor{arlblue}{HTML}{1A237E}
+
+\title{Anchored Residual LoRA: Asymmetric Vision--Language Adaptation for Few-Shot Image Classification}
+
+\date{}
+
+\newif\ifuniqueAffiliation
+\uniqueAffiliationtrue
+
+\ifuniqueAffiliation
+\author{
+  \vspace{-2.5em}
+}
+\fi
+
+\renewcommand{\shorttitle}{\method{}: Asymmetric Vision--Language Adaptation for Few-Shot Image Classification}
+
+\hypersetup{
+hidelinks,
+pdftitle={Anchored Residual LoRA: Asymmetric Vision-Language Adaptation for Few-Shot Image Classification},
+pdfsubject={cs.CV, cs.LG},
+pdfauthor={Anonymous Draft},
+pdfkeywords={Vision-Language Models, CLIP, Low-Rank Adaptation, Few-Shot Learning, Parameter-Efficient Fine-Tuning},
+}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Low-rank adaptation of vision--language models (e.g., CLIP-LoRA) adapts both image and text encoders, repeatedly recomputing and backpropagating through the 12-layer text transformer over static class prompts at every training step while risking prototype drift under low-shot regimes such as Food-101. We propose \textbf{Anchored Residual LoRA (\method{})}, a computationally asymmetric design showing that competitive few-shot accuracy is reachable without deep text-transformer adaptation. \method{} applies rank-$2$ LoRA exclusively to the vision transformer ($Q, K, V$ projections), freezes the text encoder completely, precomputes zero-shot class embeddings once offline, and optimizes lightweight feature-space class residuals ($\Delta\mathbf{F} \in \mathbb{R}^{K\times 512}$) regularized by a cosine anchoring penalty ($\lambda_{\mathrm{kg}}=10$). Across 11 ViT-B/16 benchmarks under a $250N$ iteration budget, \method{} removes $5.0\%$ ($K=10$) to $84.1\%$ ($K=1{,}000$) of per-step transformer MACs while achieving 11-dataset macro accuracies of $73.29\%$--$83.99\%$ ($1$--$16$ shots) and $86.14\%$ ($32$ shots), ranking first across 8 compared methods by Friedman mean rank ($\chi^2 \ge 32.90, p \le 2.8\times 10^{-5}$; $10/11$ wins, Wilcoxon $p=0.0020$ at 4-shot). In a retrospective analysis of the seven datasets not used to select $\lambda_{\mathrm{kg}}$, \method{} differs from imported CLIP-LoRA baselines by $-0.40$ pp at $1$-shot and $+0.43$ to $+1.21$ pp at $2$--$16$ shots ($6/7$ held-out wins at $4$--$8$ shots, $p=0.0312$), while narrowing Food-101's low-shot deficit relative to zero-shot and illustrating a clear accuracy-vs-compute trade-off on ImageNet-1k. We analyze the stability--plasticity trade-off of cosine anchoring, document augmentation and cross-paper comparison caveats, and examine $K$-dependent parameter scaling.
+\end{abstract}
+
+\keywords{Vision--Language Models \and CLIP \and Low-Rank Adaptation \and Few-Shot Classification \and Asymmetric Adaptation}
+
+\input{sec_intro}
+\input{sec_related}
+\input{sec_method}
+\input{sec_experiments}
+\input{sec_limitations}
+\input{sec_conclusion}
+
+\bibliographystyle{unsrtnat}
+\bibliography{references}
+
+\newpage
+\appendix
+\input{sec_appendix}
+
+\end{document}

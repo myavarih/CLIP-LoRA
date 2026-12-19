@@ -1,0 +1,4037 @@
+{
+    "train": [
+        [
+            "test/pofaki/0001.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0002.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0003.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0004.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0005.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0006.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0007.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0008.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0009.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0010.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0011.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0012.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0013.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0014.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0015.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0016.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0017.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0018.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0019.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0020.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0021.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0022.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0023.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0024.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0025.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0026.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0027.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0028.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0029.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0030.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0031.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0032.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0033.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0034.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0035.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0036.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0037.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0038.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0039.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0040.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0041.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0042.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0043.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0044.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0045.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0046.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0047.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0048.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0049.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0050.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0051.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0052.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0053.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0054.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0055.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0056.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0057.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0058.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0059.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0060.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0061.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0062.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0063.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0064.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0065.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0066.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0067.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0068.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0069.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0070.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0071.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0072.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0073.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0074.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0075.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0076.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0077.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0078.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0079.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0080.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0081.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0082.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0083.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0084.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0085.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0086.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0087.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0088.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0089.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0090.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0091.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0092.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0093.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0094.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0095.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0096.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0097.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0098.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0099.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0100.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0101.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0102.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0103.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0104.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0105.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/salem/0001.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0002.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0003.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0004.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0005.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0006.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0007.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0008.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0009.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0010.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0011.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0012.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0013.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0014.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0015.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0016.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0017.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0018.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0019.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0020.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0021.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0022.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0023.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0024.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0025.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0026.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0027.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0028.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0029.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0030.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0031.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0032.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0033.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0034.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0035.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0036.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0037.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0038.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0039.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0040.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0041.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0042.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0043.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0044.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0045.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0046.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0047.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0048.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0049.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0050.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0051.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0052.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0053.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0054.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0055.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0056.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0057.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0058.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0059.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0060.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0061.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0062.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0063.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0064.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0065.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0066.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0067.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0068.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0069.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0070.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0071.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0072.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0073.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0074.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0075.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0076.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0077.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0078.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0079.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0080.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0081.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0082.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0083.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0084.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0085.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0086.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0087.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0088.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0089.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0090.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0091.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0092.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0093.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0094.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0095.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0096.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0097.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0098.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0099.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0100.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0101.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/senzade/0001.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0002.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0003.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0004.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0005.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0006.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0007.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0008.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0009.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0010.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0011.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0012.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0013.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0014.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0015.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0016.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0017.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0018.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0019.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0020.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0021.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0022.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0023.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0024.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0025.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0026.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0027.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0028.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0029.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0030.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0031.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0032.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0033.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0034.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0035.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0036.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0037.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0038.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0039.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0040.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0041.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0042.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0043.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0044.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0045.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0046.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0047.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0048.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0049.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0050.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0051.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0052.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0053.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0054.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0055.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0056.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0057.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0058.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0059.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0060.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0061.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0062.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0063.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0064.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0065.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0066.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0067.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0068.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0069.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0070.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0071.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0072.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0073.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0074.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0075.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0076.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0077.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0078.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0079.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0080.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0081.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0082.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0083.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0084.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0085.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0086.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0087.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0088.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0089.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0090.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0091.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0092.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0093.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0094.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0095.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0096.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0097.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0098.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0099.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0100.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0101.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0102.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0103.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0104.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0105.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0106.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0107.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/siah/0001.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0002.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0003.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0004.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0005.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0006.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0007.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0008.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0009.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0010.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0011.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0012.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0013.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0014.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0015.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0016.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0017.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0018.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0019.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0020.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0021.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0022.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0023.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0024.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0025.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0026.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0027.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0028.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0029.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0030.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0031.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0032.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0033.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0034.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0035.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0036.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0037.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0038.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0039.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0040.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0041.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0042.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0043.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0044.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0045.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0046.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0047.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0048.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0049.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0050.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0051.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0052.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0053.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0054.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0055.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0056.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0057.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0058.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0059.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0060.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0061.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0062.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0063.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0064.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0065.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0066.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0067.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0068.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0069.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0070.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0071.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0072.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0073.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0074.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0075.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0076.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0077.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0078.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0079.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0080.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0081.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0082.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0083.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0084.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0085.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0086.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0087.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0088.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0089.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0090.bmp",
+            3,
+            "black stained defect"
+        ]
+    ],
+    "val": [],
+    "test": [
+        [
+            "test/pofaki/0001.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0002.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0003.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0004.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0005.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0006.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0007.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0008.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0009.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0010.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0011.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0012.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0013.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0014.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0015.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0016.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0017.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0018.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0019.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0020.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0021.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0022.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0023.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0024.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0025.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0026.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0027.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0028.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0029.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0030.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0031.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0032.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0033.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0034.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0035.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0036.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0037.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0038.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0039.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0040.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0041.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0042.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0043.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0044.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0045.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0046.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0047.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0048.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0049.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0050.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0051.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0052.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0053.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0054.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0055.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0056.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0057.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0058.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0059.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0060.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0061.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0062.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0063.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0064.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0065.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0066.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0067.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0068.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0069.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0070.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0071.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0072.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0073.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0074.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0075.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0076.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0077.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0078.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0079.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0080.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0081.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0082.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0083.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0084.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0085.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0086.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0087.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0088.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0089.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0090.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0091.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0092.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0093.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0094.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0095.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0096.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0097.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0098.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0099.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0100.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0101.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0102.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0103.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0104.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/pofaki/0105.bmp",
+            0,
+            "empty puffy shell"
+        ],
+        [
+            "test/salem/0001.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0002.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0003.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0004.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0005.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0006.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0007.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0008.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0009.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0010.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0011.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0012.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0013.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0014.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0015.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0016.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0017.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0018.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0019.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0020.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0021.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0022.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0023.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0024.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0025.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0026.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0027.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0028.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0029.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0030.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0031.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0032.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0033.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0034.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0035.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0036.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0037.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0038.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0039.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0040.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0041.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0042.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0043.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0044.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0045.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0046.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0047.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0048.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0049.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0050.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0051.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0052.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0053.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0054.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0055.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0056.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0057.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0058.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0059.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0060.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0061.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0062.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0063.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0064.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0065.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0066.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0067.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0068.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0069.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0070.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0071.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0072.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0073.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0074.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0075.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0076.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0077.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0078.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0079.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0080.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0081.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0082.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0083.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0084.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0085.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0086.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0087.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0088.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0089.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0090.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0091.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0092.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0093.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0094.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0095.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0096.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0097.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0098.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0099.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0100.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/salem/0101.bmp",
+            1,
+            "healthy sound"
+        ],
+        [
+            "test/senzade/0001.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0002.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0003.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0004.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0005.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0006.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0007.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0008.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0009.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0010.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0011.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0012.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0013.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0014.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0015.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0016.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0017.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0018.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0019.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0020.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0021.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0022.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0023.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0024.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0025.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0026.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0027.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0028.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0029.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0030.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0031.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0032.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0033.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0034.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0035.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0036.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0037.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0038.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0039.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0040.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0041.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0042.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0043.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0044.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0045.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0046.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0047.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0048.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0049.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0050.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0051.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0052.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0053.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0054.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0055.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0056.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0057.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0058.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0059.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0060.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0061.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0062.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0063.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0064.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0065.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0066.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0067.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0068.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0069.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0070.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0071.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0072.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0073.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0074.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0075.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0076.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0077.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0078.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0079.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0080.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0081.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0082.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0083.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0084.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0085.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0086.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0087.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0088.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0089.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0090.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0091.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0092.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0093.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0094.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0095.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0096.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0097.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0098.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0099.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0100.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0101.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0102.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0103.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0104.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0105.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0106.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/senzade/0107.bmp",
+            2,
+            "insect pest damaged"
+        ],
+        [
+            "test/siah/0001.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0002.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0003.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0004.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0005.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0006.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0007.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0008.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0009.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0010.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0011.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0012.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0013.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0014.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0015.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0016.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0017.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0018.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0019.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0020.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0021.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0022.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0023.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0024.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0025.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0026.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0027.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0028.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0029.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0030.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0031.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0032.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0033.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0034.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0035.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0036.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0037.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0038.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0039.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0040.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0041.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0042.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0043.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0044.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0045.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0046.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0047.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0048.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0049.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0050.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0051.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0052.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0053.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0054.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0055.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0056.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0057.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0058.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0059.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0060.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0061.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0062.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0063.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0064.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0065.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0066.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0067.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0068.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0069.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0070.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0071.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0072.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0073.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0074.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0075.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0076.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0077.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0078.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0079.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0080.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0081.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0082.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0083.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0084.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0085.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0086.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0087.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0088.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0089.bmp",
+            3,
+            "black stained defect"
+        ],
+        [
+            "test/siah/0090.bmp",
+            3,
+            "black stained defect"
+        ]
+    ]
+}

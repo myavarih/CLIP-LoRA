@@ -1,0 +1,63 @@
+% Separate Title Page for Expert Systems with Applications (ESWA) double-anonymized submission.
+% Contains all author-identifying metadata withheld from main_eswa.pdf during peer review:
+% full title, author names, affiliations, corresponding author email, CRediT statement,
+% Declaration of Competing Interest, Funding, and Data/Code Availability.
+% Verify exact department name, postal address, ORCID iDs, and funding statement before upload.
+
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{hyperref}
+\usepackage{setspace}
+\usepackage{booktabs}
+
+\hypersetup{
+hidelinks,
+pdftitle={Title Page - Anchored Residual LoRA},
+pdfauthor={Mohammad Yavari, Mohammad Reza Mohammadi},
+pdfsubject={Expert Systems with Applications},
+}
+
+\begin{document}
+\onehalfspacing
+\thispagestyle{empty}
+
+\begin{center}
+{\Large\bfseries Anchored Residual LoRA: Computationally Asymmetric Vision--Language Adaptation for Few-Shot Image Classification}
+
+\vspace{1.2em}
+
+{\large Mohammad Yavari$^{a,*}$, Mohammad Reza Mohammadi$^{a}$}
+
+\vspace{0.8em}
+
+\small
+$^{a}$School of Computer Engineering, Iran University of Science and Technology, Tehran, Iran
+
+\vspace{0.6em}
+
+$^{*}$Corresponding author. \\
+\textit{E-mail addresses:} \texttt{m\_yavari84@comp.iust.ac.ir} (M.~Yavari), \texttt{mrmohammadi@iust.ac.ir} (M.~R.~Mohammadi). \\
+\textit{ORCID iD (M.~Yavari):} \url{https://orcid.org/0009-0002-3616-3971}
+\end{center}
+
+\vspace{1.0em}
+\hrule
+\vspace{1.0em}
+
+\section*{CRediT Authorship Contribution Statement}
+\textbf{Mohammad Yavari:} Conceptualization, Methodology, Software, Validation, Formal analysis, Investigation, Writing -- original draft, Visualization. \\
+\textbf{Mohammad Reza Mohammadi:} Supervision, Writing -- review \& editing, Project administration.
+
+\section*{Declaration of Competing Interest}
+The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.
+
+\section*{Funding}
+This research did not receive any specific grant from funding agencies in the public, commercial, or not-for-profit sectors.
+
+\section*{Data and Code Availability}
+All experiments use publicly available image classification benchmarks (Caltech-101, DTD, EuroSAT, FGVC-Aircraft, Food-101, Oxford-Pets, Stanford Cars, SUN397, ImageNet-1k, Oxford Flowers 102, and UCF-101) with standard few-shot splits and pretrained OpenAI CLIP ViT-B/16 weights. Complete training scripts, exact augmentation configurations, and per-seed evaluation JSON logs will be made available upon acceptance.
+
+\end{document}

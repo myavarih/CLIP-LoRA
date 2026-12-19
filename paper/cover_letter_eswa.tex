@@ -1,0 +1,56 @@
+% Cover Letter for Expert Systems with Applications (ESWA) submission.
+% Concise one-page letter addressed to the Editor-in-Chief following Elsevier & ESWA guidelines.
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[margin=0.78in]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{hyperref}
+\usepackage{amsmath}
+\usepackage{parskip}
+\setlength{\parskip}{5pt}
+
+\pagestyle{empty}
+
+\hypersetup{
+hidelinks,
+pdftitle={Cover Letter - Expert Systems with Applications},
+pdfauthor={Mohammad Yavari, Mohammad Reza Mohammadi},
+pdfsubject={Expert Systems with Applications Submission},
+}
+
+\begin{document}
+
+\noindent November 15, 2026
+
+\vspace{0.5em}
+\noindent To the Editor-in-Chief, \\
+\textit{Expert Systems with Applications} \\
+Elsevier
+
+\vspace{0.5em}
+\noindent\textbf{Subject:} Submission of Manuscript for Peer Review --- \textit{``Anchored Residual LoRA: Computationally Asymmetric Vision--Language Adaptation for Few-Shot Image Classification''}
+
+\vspace{0.4em}
+\noindent Dear Editor-in-Chief,
+
+\noindent Please find enclosed our manuscript entitled \textit{``Anchored Residual LoRA: Computationally Asymmetric Vision--Language Adaptation for Few-Shot Image Classification,''} submitted for consideration as a Research Article in \textit{Expert Systems with Applications}.
+
+\noindent Deploying pretrained vision--language models such as CLIP in practical intelligent visual recognition systems under strict few-shot constraints requires both high sample efficiency and low adaptation overhead. Existing dual-encoder Low-Rank Adaptation (CLIP-LoRA) repeatedly passes all $K$ static class prompts through a 12-layer text transformer at every optimization step and can exhibit prototype drift on strong zero-shot baselines. To address these deployment bottlenecks, we introduce \textbf{Anchored Residual LoRA (ARL)}, a computationally asymmetric adaptation framework that applies rank-2 LoRA exclusively to the vision transformer ($Q, K, V$ projections), freezes the text encoder completely after one-time offline embedding precomputation, and optimizes lightweight feature-space class residuals regularized by a cosine anchoring penalty ($\lambda_{\mathrm{kg}}=10$).
+
+\noindent From an intelligent-systems engineering perspective, ARL eliminates $5.0\%$ ($K=10$) to $84.1\%$ ($K=1{,}000$) of per-step transformer MACs, stores converged task adapters in $216.0\text{ KiB} + 1.0\text{ KiB}$ per class (fp16), incurs zero test-time latency overhead after weight merging, and allows modular addition of new categories without text-encoder backpropagation. Across 11 ViT-B/16 benchmarks spanning specialized applied domains (including satellite land-use imagery in EuroSAT, surface textures in DTD, fine-grained aircraft and vehicles in FGVC-Aircraft and Stanford Cars, complex scenes in SUN397, and human actions in UCF-101 alongside ImageNet-1k) under a $250N$ iteration budget, ARL achieves $73.29\%$--$83.99\%$ ($1$--$16$ shots) and $86.14\%$ ($32$ shots) macro accuracy, ranking first across eight compared methods by Friedman mean rank at every shot count ($\chi^2 \ge 32.90, p \le 2.8\times 10^{-5}$), alongside controlled ablations, practitioner $\lambda_{\mathrm{kg}}$ guidelines, and explicit protocol disclosures. These contributions align directly with the scope of \textit{Expert Systems with Applications} in designing efficient, deployable, and empirically validated intelligent visual systems.
+
+\noindent We confirm that this manuscript is original, has not been published previously, and is not currently under consideration for publication elsewhere. Both authors have read and approved the final manuscript for submission. All required submission components---including the separate Title Page (with full author details, affiliations, institutional e-mail addresses, and CRediT authorship contributions), Highlights, Declaration of Interest statement, and ORCID information---accompany the manuscript in accordance with the journal's Guide for Authors. We have no conflicts of interest to disclose.
+
+\noindent Thank you for your time and consideration. We look forward to your editorial response.
+
+\vspace{0.6em}
+\noindent Sincerely,
+
+\vspace{0.6em}
+\noindent\textbf{Mohammad Yavari} (Corresponding Author) \\
+School of Computer Engineering, Iran University of Science and Technology, Tehran, Iran \\
+E-mail: \texttt{m\_yavari84@comp.iust.ac.ir} \\
+On behalf of co-author Mohammad Reza Mohammadi (\texttt{mrmohammadi@iust.ac.ir})
+
+\end{document}

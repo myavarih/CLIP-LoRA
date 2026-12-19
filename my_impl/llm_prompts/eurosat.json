@@ -1,0 +1,72 @@
+{
+  "annual crop land": [
+    "Annual crop land appears as large, rectangular plots with well-defined edges and uniform patterns.",
+    "Annual crop land displays vibrant green hues with occasional patches of brown, indicating different growth stages.",
+    "Distinct furrows and rows of crops are visible, creating a grid-like texture on the annual crop land.",
+    "From an aerial view, annual crop land covers expansive areas, often surrounded by roads and small buildings.",
+    "Annual crop land is characterized by its seasonal changes in color, distinguishing it from permanent forest or urban areas."
+  ],
+  "forest": [
+    "A forest stretches across the landscape with a dense, interconnected canopy forming a vast, green expanse.",
+    "The forest displays a rich tapestry of deep greens and dappled shadows, with patches of sunlight piercing through the thick foliage.",
+    "Distinctive tree trunks and branches create a complex network of lines and shapes, with leaves forming a fine, intricate texture.",
+    "From above, the forest appears as a sprawling, verdant carpet, interspersed with occasional clearings and winding paths.",
+    "The forest's continuous, undulating green cover distinguishes it from the uniform, open fields or urban sprawl in the surrounding area."
+  ],
+  "brushland or shrubland": [
+    "Brushland or shrubland forms a dense, irregular patchwork of low, bushy vegetation with varied, rounded shapes.",
+    "Brushland or shrubland displays a mix of earthy browns and greens, with occasional lighter patches of exposed soil or lighter foliage.",
+    "Brushland or shrubland features small, scattered shrubs with visible branches and leaves, creating a textured, uneven surface.",
+    "Brushland or shrubland is often viewed from above, showing a large expanse of shrubs with no clear boundaries, blending into the surrounding terrain.",
+    "Brushland or shrubland can be distinguished by its lack of tall trees, presenting a lower, more uniform canopy height compared to forested areas."
+  ],
+  "highway or road": [
+    "A straight highway or road stretches horizontally across the landscape, flanked by parallel white lines and green fields.",
+    "The highway or road shows a smooth, dark asphalt surface with occasional tire marks and faded lane markings.",
+    "A highway or road intersection displays multiple lanes converging, with traffic signs and signals prominently visible.",
+    "From above, a highway or road appears as a narrow, winding ribbon cutting through a mosaic of farmland and forest.",
+    "A highway or road is distinguished by its uniform width and straight, elongated form,\u4e0d\u540c\u4e8e\u5468\u56f4\u7684\u81ea\u7136\u666f\u89c2\u3002"
+  ],
+  "industrial buildings or commercial buildings": [
+    "Industrial buildings or commercial buildings feature large rectangular shapes with flat roofs and multiple windows.",
+    "Industrial buildings or commercial buildings often display dull gray or brown colors with minimal decorative elements.",
+    "Industrial buildings or commercial buildings have visible loading docks and large garage-style doors.",
+    "Industrial buildings or commercial buildings are typically viewed from ground level, showing expansive parking lots and signage.",
+    "Industrial buildings or commercial buildings are distinguished by their lack of residential features like porches or small windows."
+  ],
+  "pasture land": [
+    "\"Pasture land\" appears as a large, rectangular field with a uniform, slightly irregular boundary.",
+    "\"Pasture land\" exhibits a patchy, green and brown color pattern with occasional darker spots from grazing animals.",
+    "\"Pasture land\" shows small, scattered trees and shrubs along its perimeter, with visible livestock dots.",
+    "\"Pasture land\" is viewed from above, showing its vast expanse with a nearby rural road and farm buildings.",
+    "\"Pasture land\" is distinguished by its open, grassy terrain contrasting with adjacent forested or cultivated lands."
+  ],
+  "permanent crop land": [
+    "Permanent crop land appears as large, rectangular plots with uniform, repetitive patterns of rows or circles.",
+    "Permanent crop land displays a rich, deep green color with occasional lighter patches due to varying growth stages.",
+    "Permanent crop land features distinct linear or curved lines where individual plants or trees are spaced evenly.",
+    "Permanent crop land is often viewed from above, showing its organized layout against the backdrop of natural terrain.",
+    "Permanent crop land is distinguished by its orderly, cultivated appearance, unlike the chaotic growth of natural vegetation."
+  ],
+  "residential buildings or homes or apartments": [
+    "Residential buildings or homes or apartments feature rectangular shapes with sloping roofs and multiple windows.",
+    "Residential buildings or homes or apartments often display a mix of brown, white, and gray colors with flat or shingled surfaces.",
+    "Residential buildings or homes or apartments have distinct doorways and window arrangements, often with balconies.",
+    "Residential buildings or homes or apartments are typically viewed from ground level, surrounded by lawns and parked cars.",
+    "Residential buildings or homes or apartments are distinguished by their uniform, structured design compared to irregular natural landscapes."
+  ],
+  "river": [
+    "A river winds through a landscape, forming a long, meandering blue ribbon between green fields.",
+    "The river displays a mix of deep blue and lighter turquoise, with subtle ripples and reflections on its surface.",
+    "Distinctive eddies and small islands are visible within the river, creating varied water patterns and flow.",
+    "From an aerial view, the river appears as a narrow, sinuous line cutting through a patchwork of agricultural land.",
+    "The river's edge is marked by a thin, dark line of trees and vegetation, clearly separating it from the surrounding terrain."
+  ],
+  "lake or sea": [
+    "A lake or sea with a smooth, elongated shape, bordered by a thin strip of land.",
+    "A lake or sea with deep blue waters and a wavy surface texture, reflecting sunlight.",
+    "A lake or sea featuring a small island in the center, surrounded by calm, clear water.",
+    "A bird's-eye view of a lake or sea, partially covered by mist, with distant mountains in the background.",
+    "A lake or sea with a narrow inlet, distinguished by its darker water color compared to the surrounding land."
+  ]
+}

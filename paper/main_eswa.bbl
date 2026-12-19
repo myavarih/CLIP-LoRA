@@ -1,0 +1,252 @@
+\begin{thebibliography}{31}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Bendou et~al.(2025)]{bendou2025proker}
+Yassir Bendou et~al.
+\newblock {ProKeR}: Enhancing few-shot adaptability of vision-language models
+  with progressive knowledge restoration.
+\newblock In \emph{IEEE/CVF Conference on Computer Vision and Pattern
+  Recognition (CVPR)}, pages 25092--25102, 2025.
+
+\bibitem[Bossard et~al.(2014)Bossard, Guillaumin, and
+  Van~Gool]{bossard2014food}
+Lukas Bossard, Matthieu Guillaumin, and Luc Van~Gool.
+\newblock Food-101 -- mining discriminative components with random forests.
+\newblock In \emph{European Conference on Computer Vision (ECCV)}, pages
+  446--461, 2014.
+\newblock \doi{10.1007/978-3-319-10599-4_29}.
+
+\bibitem[Chen et~al.(2023)Chen, Yao, Song, Li, Rao, and Zhang]{chen2023plot}
+Guangyi Chen, Weiran Yao, Xiuyu Song, Xinyue Li, Yongming Rao, and Kun Zhang.
+\newblock {PLOT}: Prompt learning with optimal transport for vision-language
+  models.
+\newblock In \emph{International Conference on Learning Representations
+  (ICLR)}, 2023.
+
+\bibitem[Cimpoi et~al.(2014)Cimpoi, Maji, Kokkinos, Mohamed, and
+  Vedaldi]{cimpoi2014describing}
+Mircea Cimpoi, Subhransu Maji, Iasonas Kokkinos, Sammy Mohamed, and Andrea
+  Vedaldi.
+\newblock Describing textures in the wild.
+\newblock In \emph{IEEE Conference on Computer Vision and Pattern Recognition
+  (CVPR)}, pages 3606--3613, 2014.
+\newblock \doi{10.1109/CVPR.2014.461}.
+
+\bibitem[Deng et~al.(2009)Deng, Dong, Socher, Li, Li, and
+  Fei-Fei]{deng2009imagenet}
+Jia Deng, Wei Dong, Richard Socher, Li-Jia Li, Kai Li, and Li~Fei-Fei.
+\newblock {ImageNet}: A large-scale hierarchical image database.
+\newblock In \emph{IEEE Conference on Computer Vision and Pattern Recognition
+  (CVPR)}, pages 248--255, 2009.
+\newblock \doi{10.1109/CVPR.2009.5206848}.
+
+\bibitem[Deng et~al.(2026)Deng, Zhu, Pang, Yang, Zhang, and
+  Zhang]{deng2026efficiently}
+Jiaxin Deng, Qingcheng Zhu, Junbiao Pang, Linlin Yang, Zhenyu Zhang, and
+  Baochang Zhang.
+\newblock Efficiently seeking flat minima for better generalization in
+  fine-tuning large language models and beyond.
+\newblock In \emph{AAAI Conference on Artificial Intelligence (AAAI)}, 2026.
+
+\bibitem[Farina et~al.(2025)Farina, Mancini, Akata, and
+  Ricci]{farina2025rethinking}
+Matteo Farina, Massimiliano Mancini, Zeynep Akata, and Elisa Ricci.
+\newblock Rethinking few-shot adaptation of vision-language models in two
+  stages.
+\newblock In \emph{IEEE/CVF Conference on Computer Vision and Pattern
+  Recognition (CVPR)}, 2025.
+
+\bibitem[Fei-Fei et~al.(2007)Fei-Fei, Fergus, and Perona]{fei2004learning}
+Li~Fei-Fei, Rob Fergus, and Pietro Perona.
+\newblock Learning generative visual models from few training examples: An
+  incremental {B}ayesian approach tested on 101 object categories.
+\newblock \emph{Computer Vision and Image Understanding}, 106\penalty0
+  (1):\penalty0 59--70, 2007.
+\newblock \doi{10.1016/j.cviu.2005.09.012}.
+
+\bibitem[Gao et~al.(2024)Gao, Geng, Zhang, Ma, Fang, Zhang, Li, and
+  Qiao]{gao2024clip}
+Peng Gao, Shijie Geng, Renrui Zhang, Teli Ma, Rongyao Fang, Yongfeng Zhang,
+  Hongsheng Li, and Yu~Qiao.
+\newblock {CLIP-Adapter}: Better vision-language models with feature adapters.
+\newblock \emph{International Journal of Computer Vision (IJCV)}, 132\penalty0
+  (2):\penalty0 581--595, 2024.
+\newblock \doi{10.1007/s11263-023-01891-x}.
+
+\bibitem[Helber et~al.(2019)Helber, Bischke, Dengel, and
+  Borth]{helber2019eurosat}
+Patrick Helber, Benjamin Bischke, Andreas Dengel, and Damian Borth.
+\newblock {EuroSAT}: A novel dataset and deep learning benchmark for land use
+  and land cover classification.
+\newblock \emph{IEEE Journal of Selected Topics in Applied Earth Observations
+  and Remote Sensing}, 12\penalty0 (7):\penalty0 2217--2226, 2019.
+\newblock \doi{10.1109/JSTARS.2019.2918242}.
+
+\bibitem[Hu et~al.(2022)Hu, Shen, Wallis, Allen-Zhu, Li, Wang, Wang, and
+  Chen]{hu2022lora}
+Edward~J Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean
+  Wang, Lu~Wang, and Weizhu Chen.
+\newblock {LoRA}: Low-rank adaptation of large language models.
+\newblock In \emph{International Conference on Learning Representations
+  (ICLR)}, 2022.
+
+\bibitem[Huang et~al.(2024)Huang, Shakeri, Dolz, Boudiaf, Bahig, and
+  Ben~Ayed]{huang2024lp}
+Yunshi Huang, Fereshteh Shakeri, Jose Dolz, Malik Boudiaf, Hicham Bahig, and
+  Ismail Ben~Ayed.
+\newblock {LP++}: A surprisingly strong linear probe for few-shot {CLIP}.
+\newblock In \emph{IEEE/CVF Conference on Computer Vision and Pattern
+  Recognition (CVPR)}, pages 23773--23782, 2024.
+\newblock \doi{10.1109/CVPR52733.2024.02244}.
+
+\bibitem[Khattak et~al.(2023{\natexlab{a}})Khattak, Rasheed, Maaz, Khan, and
+  Khan]{khattak2023maple}
+Muhammad~Uzair Khattak, Hanoona Rasheed, Muhammad Maaz, Salman Khan, and
+  Fahad~Shahbaz Khan.
+\newblock {MaPLe}: Multi-modal prompt learning.
+\newblock In \emph{IEEE/CVF Conference on Computer Vision and Pattern
+  Recognition (CVPR)}, pages 19113--19122, 2023{\natexlab{a}}.
+\newblock \doi{10.1109/CVPR52729.2023.01832}.
+
+\bibitem[Khattak et~al.(2023{\natexlab{b}})Khattak, Wasim, Naseer, Khan, Yang,
+  and Khan]{khattak2023self}
+Muhammad~Uzair Khattak, Syed~Talal Wasim, Muzammal Naseer, Salman Khan,
+  Ming-Hsuan Yang, and Fahad~Shahbaz Khan.
+\newblock Self-regulating prompts: Foundational model adaptation without
+  forgetting.
+\newblock In \emph{IEEE/CVF International Conference on Computer Vision
+  (ICCV)}, pages 15190--15200, 2023{\natexlab{b}}.
+\newblock \doi{10.1109/ICCV51070.2023.01394}.
+
+\bibitem[Koleilat et~al.(2026)Koleilat, Rivaz, and Xiao]{koleilat2026clip}
+Taha Koleilat, Hassan Rivaz, and Yiming Xiao.
+\newblock {CLIP-SVD}: Efficient and interpretable vision--language adaptation
+  via singular values.
+\newblock \emph{Transactions on Machine Learning Research (TMLR)}, 2026.
+
+\bibitem[Krause et~al.(2013)Krause, Stark, Deng, and Fei-Fei]{krause20133d}
+Jonathan Krause, Michael Stark, Jia Deng, and Li~Fei-Fei.
+\newblock {3D} object representations for fine-grained categorization.
+\newblock In \emph{IEEE International Conference on Computer Vision Workshops
+  (ICCVW)}, pages 554--561, 2013.
+\newblock \doi{10.1109/ICCVW.2013.77}.
+
+\bibitem[Lee et~al.(2025)Lee, Park, Moon, Seong, and Heo]{lee2025auxiliary}
+SuBeen Lee, GilHan Park, WonJun Moon, Hyun~Seok Seong, and Jae-Pil Heo.
+\newblock Auxiliary descriptive knowledge for few-shot adaptation of
+  vision-language models.
+\newblock \emph{arXiv preprint arXiv:2512.17313}, 2025.
+
+\bibitem[Maji et~al.(2013)Maji, Rahtu, Kannala, Blaschko, and
+  Vedaldi]{maji2013fine}
+Subhransu Maji, Esa Rahtu, Juho Kannala, Matthew Blaschko, and Andrea Vedaldi.
+\newblock Fine-grained visual classification of aircraft.
+\newblock Technical Report 1306.5151, arXiv, 2013.
+
+\bibitem[Mrabah et~al.(2025)Mrabah, Richet, Ben~Ayed, and
+  Granger]{mrabah2025sparsity}
+Nairouz Mrabah, Nicolas Richet, Ismail Ben~Ayed, and Eric Granger.
+\newblock Sparsity outperforms low-rank projections in few-shot adaptation.
+\newblock In \emph{IEEE/CVF International Conference on Computer Vision
+  (ICCV)}, 2025.
+
+\bibitem[Nilsback and Zisserman(2008)]{nilsback2008automated}
+Maria-Elena Nilsback and Andrew Zisserman.
+\newblock Automated flower classification over a large number of classes.
+\newblock In \emph{Indian Conference on Computer Vision, Graphics \& Image
+  Processing}, pages 722--729, 2008.
+\newblock \doi{10.1109/ICVGIP.2008.47}.
+
+\bibitem[Parkhi et~al.(2012)Parkhi, Vedaldi, Zisserman, and
+  Jawahar]{parkhi2012cats}
+Omkar~M Parkhi, Andrea Vedaldi, Andrew Zisserman, and CV~Jawahar.
+\newblock Cats and dogs.
+\newblock In \emph{IEEE Conference on Computer Vision and Pattern Recognition
+  (CVPR)}, pages 3498--3505, 2012.
+\newblock \doi{10.1109/CVPR.2012.6248092}.
+
+\bibitem[Radford et~al.(2021)Radford, Kim, Hallacy, Ramesh, Goh, Agarwal,
+  Sastry, Askell, Mishkin, Clark, Krueger, and Sutskever]{radford2021learning}
+Alec Radford, Jong~Wook Kim, Chris Hallacy, Aditya Ramesh, Gabriel Goh,
+  Sandhini Agarwal, Girish Sastry, Amanda Askell, Pamela Mishkin, Jack Clark,
+  Gretchen Krueger, and Ilya Sutskever.
+\newblock Learning transferable visual models from natural language
+  supervision.
+\newblock In \emph{International Conference on Machine Learning (ICML)}, pages
+  8748--8763. PMLR, 2021.
+
+\bibitem[Soomro et~al.(2012)Soomro, Zamir, and Shah]{soomro2012ucf101}
+Khurram Soomro, Amir~Roshan Zamir, and Mubarak Shah.
+\newblock {UCF101}: A dataset of 101 human actions classes from videos in the
+  wild.
+\newblock Technical Report CRCV-TR-12-01, Center for Research in Computer
+  Vision, University of Central Florida, 2012.
+
+\bibitem[Xiao et~al.(2010)Xiao, Hays, Ehinger, Oliva, and
+  Torralba]{xiao2010sun}
+Jianxiong Xiao, James Hays, Krista~A Ehinger, Aude Oliva, and Antonio Torralba.
+\newblock {SUN} database: Large-scale scene recognition from abbey to zoo.
+\newblock In \emph{IEEE Conference on Computer Vision and Pattern Recognition
+  (CVPR)}, pages 3485--3492, 2010.
+\newblock \doi{10.1109/CVPR.2010.5539970}.
+
+\bibitem[Yao et~al.(2023)Yao, Zhang, and Xu]{yao2023visual}
+Hantao Yao, Rui Zhang, and Changsheng Xu.
+\newblock Visual-language prompt tuning with knowledge-guided context
+  optimization.
+\newblock In \emph{IEEE/CVF Conference on Computer Vision and Pattern
+  Recognition (CVPR)}, pages 6757--6767, 2023.
+\newblock \doi{10.1109/CVPR52729.2023.00653}.
+
+\bibitem[Yu et~al.(2023)Yu, Lu, Jin, Chen, and Wang]{yu2023task}
+Tao Yu, Zhihe Lu, Xin Jin, Zhibo Chen, and Xinchao Wang.
+\newblock Task residual for tuning vision-language models.
+\newblock In \emph{IEEE/CVF Conference on Computer Vision and Pattern
+  Recognition (CVPR)}, pages 10899--10909, 2023.
+\newblock \doi{10.1109/CVPR52729.2023.01049}.
+
+\bibitem[Zanella and Ben~Ayed(2024)]{zanella2024low}
+Maxime Zanella and Ismail Ben~Ayed.
+\newblock Low-rank few-shot adaptation of vision-language models.
+\newblock In \emph{IEEE/CVF Conference on Computer Vision and Pattern
+  Recognition Workshops (CVPRW)}, pages 1593--1603, 2024.
+\newblock \doi{10.1109/CVPRW63382.2024.00166}.
+
+\bibitem[Zhang et~al.(2022)Zhang, Zhang, Fang, Gao, Li, Dai, Qiao, and
+  Li]{zhang2022tip}
+Renrui Zhang, Wei Zhang, Rongyao Fang, Peng Gao, Kunchang Li, Jifeng Dai,
+  Yu~Qiao, and Hongsheng Li.
+\newblock {Tip-Adapter}: Training-free adaption of {CLIP} for few-shot
+  classification.
+\newblock In \emph{European Conference on Computer Vision (ECCV)}, pages
+  493--510. Springer, 2022.
+\newblock \doi{10.1007/978-3-031-19833-5_29}.
+
+\bibitem[Zhou et~al.(2022{\natexlab{a}})Zhou, Yang, Loy, and
+  Liu]{zhou2022conditional}
+Kaiyang Zhou, Jingkang Yang, Chen~Change Loy, and Ziwei Liu.
+\newblock Conditional prompt learning for vision-language models.
+\newblock In \emph{IEEE/CVF Conference on Computer Vision and Pattern
+  Recognition (CVPR)}, pages 16816--16825, 2022{\natexlab{a}}.
+\newblock \doi{10.1109/CVPR52688.2022.01631}.
+
+\bibitem[Zhou et~al.(2022{\natexlab{b}})Zhou, Yang, Loy, and
+  Liu]{zhou2022learning}
+Kaiyang Zhou, Jingkang Yang, Chen~Change Loy, and Ziwei Liu.
+\newblock Learning to prompt for vision-language models.
+\newblock \emph{International Journal of Computer Vision (IJCV)}, 130\penalty0
+  (9):\penalty0 2337--2348, 2022{\natexlab{b}}.
+\newblock \doi{10.1007/s11263-022-01653-1}.
+
+\bibitem[Zhu et~al.(2023)Zhu, Niu, Han, Wu, and Zhang]{zhu2023prompt}
+Beier Zhu, Yulei Niu, Yucheng Han, Yue Wu, and Hanwang Zhang.
+\newblock Prompt-aligned gradient for prompt tuning.
+\newblock In \emph{IEEE/CVF International Conference on Computer Vision
+  (ICCV)}, pages 15659--15669, 2023.
+\newblock \doi{10.1109/ICCV51070.2023.01435}.
+
+\end{thebibliography}

@@ -1,0 +1,259 @@
+\section{Full 11-Dataset Results and Retrospective Visual Summary}
+\label{app:full_tables}
+
+\Cref{tab:master_benchmark} reports the full per-dataset comparison of \method{} against zero-shot CLIP and seven imported few-shot adaptation baselines across all 11 benchmarks from 1 to 16 shots, along with 32-shot scaling results for \method{}. \Cref{fig:teaser_gains} visualizes the per-dataset differences between \method{} and imported CLIP-LoRA point estimates; as noted in \Cref{sec:setup}, these cross-paper differences reflect combined architectural, augmentation, and protocol differences, and the four development datasets (FGVC-Aircraft, DTD, EuroSAT, Flowers102) were used to select $\lambda_{\mathrm{kg}}=10$.
+
+\begin{table*}[t!]
+\caption{\textbf{Full few-shot top-1 test accuracy (\%) across 11 public benchmarks on ViT-B/16}. Baseline numbers are imported from Table~3 of \citet{zanella2024low} (unaligned seeds and augmentations). \method{} reports the 3-seed mean (seeds 31, 32, 33; $\dagger$ denotes single-seed evaluation on 32-shot ImageNet-1k). \textbf{10-DS Mean} averages over the 10 specialized datasets; \textbf{11-DS Mean} includes ImageNet-1k. Highest point estimates per shot are in \textbf{bold} and second-highest are \underline{underlined}.}
+\label{tab:master_benchmark}
+\centering
+\resizebox{\textwidth}{!}{
+\begin{tabular}{llccccccccccccc}
+\toprule
+\textbf{Shots} & \textbf{Method} & \textbf{Caltech} & \textbf{DTD} & \textbf{EuroSAT} & \textbf{Aircraft} & \textbf{Food} & \textbf{Pets} & \textbf{Cars} & \textbf{SUN} & \textbf{ImageNet} & \textbf{Flowers} & \textbf{UCF} & \textbf{10-DS Mean} & \textbf{11-DS Mean} \\
+\midrule
+\multirow{1}{*}{\textbf{0}} & \textbf{CLIP (Zero-Shot)} \citep{radford2021learning} & 92.9 & 43.6 & 47.5 & 24.7 & 86.1 & 89.1 & 65.3 & 62.6 & 66.7 & 71.4 & 66.7 & 64.99 & 65.15 \\
+\midrule
+\midrule
+\multirow{9}{*}{\textbf{1}} 
+& CoOp ($M=4$) \citep{zhou2022learning} & 93.2 & 50.1 & 50.9 & 26.2 & 82.6 & 90.3 & 67.1 & 67.3 & 68.0 & 72.7 & 70.7 & 67.11 & 67.19 \\
+& TIP-Adapter-F \citep{zhang2022tip} & 94.0 & 51.6 & 67.8 & 28.8 & \underline{85.8} & 90.6 & 67.1 & 67.2 & 69.4 & \underline{83.8} & 73.4 & 71.01 & 70.86 \\
+& PLOT++ \citep{chen2023plot} & \textbf{94.3} & \underline{54.6} & 65.4 & 28.6 & \textbf{86.2} & \underline{91.9} & 68.8 & 66.8 & 66.5 & 80.5 & 74.3 & 71.14 & 70.72 \\
+& TaskRes \citep{yu2023task} & 93.6 & 53.8 & 65.4 & \textbf{31.3} & 84.6 & 90.2 & 68.8 & 68.1 & 69.6 & 81.7 & 71.7 & 70.92 & 70.80 \\
+& MaPLe \citep{khattak2023maple} & 93.6 & 50.0 & 29.1 & 28.1 & 85.4 & 91.4 & 67.6 & 69.3 & \underline{69.7} & 74.9 & 71.1 & 66.05 & 66.38 \\
+& ProGrad \citep{zhu2023prompt} & 93.5 & 52.8 & 57.0 & 28.8 & 84.9 & 91.4 & 68.2 & 67.0 & 67.0 & 80.9 & 73.3 & 69.78 & 69.53 \\
+& CLIP-LoRA \citep{zanella2024low} & 93.7 & 54.3 & \underline{72.3} & 30.2 & 84.3 & \textbf{92.3} & \underline{70.1} & \textbf{70.4} & \textbf{70.4} & 83.2 & \textbf{76.3} & \underline{72.71} & \underline{72.50} \\
+\rowcolor{bestgreen!50}
+& \textbf{\method{} (Ours)} & \underline{94.23} & \textbf{55.99} & \textbf{79.35} & \underline{31.13} & 85.21 & 91.02 & \textbf{70.57} & \underline{69.36} & 69.05 & \textbf{85.03} & \underline{75.28} & \textbf{73.72} & \textbf{73.29} \\
+& \textit{$\Delta$ vs.\ imported CLIP-LoRA} & +0.53 & +1.69 & +7.05 & +0.93 & +0.91 & -1.28 & +0.47 & -1.04 & -1.35 & +1.83 & -1.02 & +1.01 & +0.79 \\
+\midrule
+\midrule
+\multirow{9}{*}{\textbf{2}} 
+& CoOp ($M=4$) \citep{zhou2022learning} & 93.0 & 53.7 & 66.2 & 28.1 & 82.6 & 89.9 & 70.5 & 68.0 & 68.7 & 80.9 & 73.5 & 70.64 & 70.46 \\
+& TIP-Adapter-F \citep{zhang2022tip} & 93.9 & 57.8 & 73.2 & 32.8 & 86.0 & 91.6 & 70.8 & 68.6 & 70.0 & \underline{90.1} & 76.2 & 74.10 & 73.73 \\
+& PLOT++ \citep{chen2023plot} & 94.7 & 56.7 & 76.8 & 31.1 & \underline{86.3} & \textbf{92.3} & \underline{73.2} & 68.1 & 68.3 & 89.8 & 76.8 & 74.58 & 74.01 \\
+& TaskRes \citep{yu2023task} & 94.3 & 55.6 & 70.2 & 32.7 & 85.6 & 90.7 & 72.1 & 70.5 & \underline{70.2} & 84.4 & 75.2 & 73.13 & 72.86 \\
+& MaPLe \citep{khattak2023maple} & \underline{94.9} & 50.6 & 59.4 & 29.5 & \textbf{86.5} & 91.8 & 68.5 & 70.7 & 70.0 & 79.8 & 74.0 & 70.57 & 70.52 \\
+& ProGrad \citep{zhu2023prompt} & 93.6 & 56.0 & 66.3 & 31.1 & 84.8 & 91.5 & 72.4 & 69.0 & 69.1 & 87.5 & 75.6 & 72.78 & 72.45 \\
+& CLIP-LoRA \citep{zanella2024low} & 94.6 & \underline{59.9} & \underline{82.7} & \underline{33.2} & 83.2 & 91.3 & \underline{73.2} & \underline{71.3} & \textbf{70.8} & 89.8 & \textbf{80.0} & \underline{75.92} & \underline{75.45} \\
+\rowcolor{bestgreen!50}
+& \textbf{\method{} (Ours)} & \textbf{95.04} & \textbf{62.88} & \textbf{82.85} & \textbf{35.15} & 85.79 & \underline{92.17} & \textbf{74.48} & \textbf{71.74} & 70.09 & \textbf{90.84} & \underline{78.09} & \textbf{76.90} & \textbf{76.28} \\
+& \textit{$\Delta$ vs.\ imported CLIP-LoRA} & +0.44 & +2.98 & +0.15 & +1.95 & +2.59 & +0.87 & +1.28 & +0.44 & -0.71 & +1.04 & -1.91 & +0.98 & +0.83 \\
+\midrule
+\midrule
+\multirow{9}{*}{\textbf{4}} 
+& CoOp ($M=4$) \citep{zhou2022learning} & 94.5 & 58.5 & 65.8 & 29.7 & 83.5 & 92.3 & 73.4 & 70.6 & 69.7 & 86.6 & 78.1 & 73.30 & 72.97 \\
+& TIP-Adapter-F \citep{zhang2022tip} & 94.8 & 59.8 & 76.8 & 35.7 & \underline{86.5} & 91.9 & 74.1 & 70.8 & 70.7 & 92.1 & 78.1 & 76.06 & 75.57 \\
+& PLOT++ \citep{chen2023plot} & 95.1 & 62.4 & 83.2 & 35.3 & \underline{86.5} & 92.6 & 76.3 & 71.7 & 70.4 & 92.9 & 79.8 & 77.58 & 76.93 \\
+& TaskRes \citep{yu2023task} & 95.0 & 60.1 & 74.2 & 33.4 & 86.0 & 91.9 & 76.0 & 72.7 & 71.0 & 85.0 & 76.2 & 75.05 & 74.68 \\
+& MaPLe \citep{khattak2023maple} & 95.0 & 59.0 & 69.9 & 30.1 & \textbf{86.7} & \textbf{93.3} & 70.1 & 71.4 & 70.6 & 84.9 & 77.1 & 73.75 & 73.46 \\
+& ProGrad \citep{zhu2023prompt} & 94.4 & 59.7 & 69.6 & 34.1 & 85.4 & 92.1 & 75.0 & 71.7 & 70.2 & 91.1 & 77.9 & 75.10 & 74.65 \\
+& CLIP-LoRA \citep{zanella2024low} & \underline{95.2} & \underline{63.8} & \underline{84.9} & \underline{37.9} & 82.7 & 91.0 & \underline{77.4} & \underline{72.8} & \textbf{71.4} & \underline{93.7} & \underline{81.1} & \underline{78.05} & \underline{77.45} \\
+\rowcolor{bestgreen!50}
+& \textbf{\method{} (Ours)} & \textbf{95.85} & \textbf{66.47} & \textbf{90.03} & \textbf{39.83} & 86.08 & \underline{93.07} & \textbf{78.63} & \textbf{73.63} & \underline{71.13} & \textbf{94.05} & \textbf{81.72} & \textbf{79.94} & \textbf{79.13} \\
+& \textit{$\Delta$ vs.\ imported CLIP-LoRA} & +0.65 & +2.67 & +5.13 & +1.93 & +3.38 & +2.07 & +1.23 & +0.83 & -0.27 & +0.35 & +0.62 & +1.89 & +1.69 \\
+\midrule
+\midrule
+\multirow{9}{*}{\textbf{8}} 
+& CoOp ($M=4$) \citep{zhou2022learning} & 94.7 & 63.7 & 74.7 & 37.0 & 83.3 & 92.1 & 76.8 & 72.4 & 70.8 & 95.0 & 79.8 & 76.95 & 76.39 \\
+& TIP-Adapter-F \citep{zhang2022tip} & 95.2 & 66.7 & 81.3 & 39.5 & \underline{86.9} & 91.8 & 78.3 & 73.5 & 71.7 & 94.3 & 82.0 & 78.95 & 78.29 \\
+& PLOT++ \citep{chen2023plot} & 95.5 & 66.5 & 88.4 & 41.4 & 86.6 & 93.0 & 81.3 & 73.9 & 71.3 & 95.4 & 82.8 & 80.48 & 79.65 \\
+& TaskRes \citep{yu2023task} & 95.3 & 66.7 & 77.5 & 40.3 & 86.4 & 92.0 & 79.6 & 74.6 & \textbf{72.3} & 96.0 & 81.6 & 79.00 & 78.39 \\
+& MaPLe \citep{khattak2023maple} & 95.1 & 63.0 & 82.8 & 33.8 & \textbf{87.2} & \underline{93.1} & 71.3 & 73.2 & 71.3 & 90.5 & 79.5 & 76.95 & 76.44 \\
+& ProGrad \citep{zhu2023prompt} & 94.8 & 63.9 & 77.8 & 37.7 & 86.1 & 92.2 & 78.7 & 73.0 & 71.3 & 95.0 & 80.5 & 77.97 & 77.36 \\
+& CLIP-LoRA \citep{zanella2024low} & \underline{95.6} & \underline{67.5} & \underline{89.7} & \underline{45.7} & 83.1 & 91.7 & \underline{82.1} & \underline{74.7} & \textbf{72.3} & \textbf{96.3} & \underline{84.1} & \underline{81.05} & \underline{80.25} \\
+\rowcolor{bestgreen!50}
+& \textbf{\method{} (Ours)} & \textbf{96.27} & \textbf{70.49} & \textbf{91.52} & \textbf{47.50} & 86.24 & \textbf{93.32} & \textbf{82.52} & \textbf{74.93} & 72.24 & \underline{96.10} & \textbf{84.62} & \textbf{82.35} & \textbf{81.43} \\
+& \textit{$\Delta$ vs.\ imported CLIP-LoRA} & +0.67 & +2.99 & +1.82 & +1.80 & +3.14 & +1.62 & +0.42 & +0.23 & -0.06 & -0.20 & +0.52 & +1.30 & +1.18 \\
+\midrule
+\midrule
+\multirow{9}{*}{\textbf{16}} 
+& CoOp ($M=4$) \citep{zhou2022learning} & 95.5 & 69.2 & 83.5 & 40.1 & 85.1 & 92.4 & 79.1 & 74.6 & 71.5 & 96.4 & 81.9 & 79.78 & 79.03 \\
+& TIP-Adapter-F \citep{zhang2022tip} & 95.7 & 70.8 & 85.9 & 44.6 & 86.8 & 92.6 & 82.3 & 76.0 & \underline{73.4} & 96.2 & 83.9 & 81.48 & 80.75 \\
+& PLOT++ \citep{chen2023plot} & 96.0 & 71.4 & 92.0 & 46.7 & \underline{87.1} & \underline{93.6} & 84.6 & 76.0 & 72.6 & \underline{97.6} & 85.3 & 83.03 & 82.08 \\
+& TaskRes \citep{yu2023task} & 95.8 & 71.5 & 82.7 & 44.9 & 86.9 & 92.4 & 83.5 & \underline{76.1} & 73.0 & 97.5 & 84.0 & 81.53 & 80.75 \\
+& MaPLe \citep{khattak2023maple} & 95.4 & 68.4 & 87.5 & 36.8 & \textbf{87.4} & 93.2 & 74.3 & 74.5 & 71.9 & 94.2 & 81.4 & 79.31 & 78.64 \\
+& ProGrad \citep{zhu2023prompt} & 95.9 & 68.8 & 83.6 & 43.0 & 85.8 & 92.8 & 82.9 & 75.1 & 72.1 & 96.6 & 82.7 & 80.72 & 79.94 \\
+& CLIP-LoRA \citep{zanella2024low} & \underline{96.4} & \underline{72.0} & \underline{92.1} & \underline{54.7} & 84.2 & 92.4 & \textbf{86.3} & \underline{76.1} & \textbf{73.6} & \textbf{98.0} & \underline{86.7} & \underline{83.89} & \underline{82.95} \\
+\rowcolor{bestgreen!50}
+& \textbf{\method{} (Ours)} & \textbf{96.69} & \textbf{74.00} & \textbf{93.13} & \textbf{59.10} & 86.58 & \textbf{93.84} & \underline{86.14} & \textbf{76.83} & 73.31 & 97.43 & \textbf{86.84} & \textbf{85.06} & \textbf{83.99} \\
+& \textit{$\Delta$ vs.\ imported CLIP-LoRA} & +0.29 & +2.00 & +1.03 & +4.40 & +2.38 & +1.44 & -0.16 & +0.73 & -0.29 & -0.57 & +0.14 & +1.17 & +1.03 \\
+\midrule
+\midrule
+\rowcolor{arlblue!10}
+\textbf{32} & \textbf{\method{} (Ours)} & \textbf{97.34} & \textbf{75.89} & \textbf{94.84} & \textbf{69.44} & \textbf{86.58} & \textbf{94.72} & \textbf{88.93} & \textbf{78.45} & \textbf{74.83}$^\dagger$ & \textbf{98.24} & \textbf{88.25} & \textbf{87.27} & \textbf{86.14} \\
+\bottomrule
+\end{tabular}}
+\end{table*}
+
+\begin{figure}[t!]
+    \centering
+    \includegraphics[width=0.98\textwidth]{figures/fig_macro_gains_bar.pdf}
+    \caption{\textbf{Retrospective cross-paper per-dataset accuracy differences (percentage points) between \method{} and imported CLIP-LoRA~\citep{zanella2024low}} across all 11 standard benchmarks on ViT-B/16 at 1-shot (purple), 4-shot (teal), and 16-shot (navy). Differences reflect combined architectural, augmentation, and protocol differences; FGVC-Aircraft, DTD, EuroSAT, and Flowers102 served as development datasets for selecting $\lambda_{\mathrm{kg}}=10$.}
+    \label{fig:teaser_gains}
+\end{figure}
+
+\section{Cross-Paper Contextual Comparison with Contemporary PEFT Methods}
+\label{app:competitors}
+
+\Cref{tab:competitors_2025_2026} and \Cref{fig:competitor_comparison} present imported macro-average accuracies from contemporary 2025--2026 parameter-efficient CLIP adaptation studies alongside \method{}: CLIP-SVD \citep{koleilat2026clip}, Sparse Optimization (SO) \citep{mrabah2025sparsity}, 2SFS \citep{farina2025rethinking}, ADK \citep{lee2025auxiliary}, and FMLoRA/EFMLoRA \citep{deng2026efficiently}. Because these baselines are imported from separate publications with differing support splits, augmentations, codebases, and model-selection rules, they serve strictly as cross-paper context rather than controlled matched comparisons.
+
+\begin{table}[h!]
+\centering
+\caption{\textbf{Cross-paper contextual comparison with contemporary 2025--2026 PEFT and few-shot schemes} on ViT-B/16 (imported literature point estimates vs.\ \method{} 3-seed means). Top block: 11-dataset macro-average test accuracy (\%). Bottom block: 5-dataset macro average (\%, EuroSAT, Oxford-Pets, Flowers 102, Caltech-101, DTD) reported by \citet{deng2026efficiently}.}
+\label{tab:competitors_2025_2026}
+\resizebox{\columnwidth}{!}{
+\begin{tabular}{llccccc}
+\toprule
+\textbf{Setting} & \textbf{Method} & \textbf{1-shot} & \textbf{2-shot} & \textbf{4-shot} & \textbf{8-shot} & \textbf{16-shot} \\
+\midrule
+\multirow{6}{*}{\textbf{11-Dataset Mean}}
+& CLIP-LoRA \citep{zanella2024low} & 72.50 & 75.45 & 77.45 & 80.25 & 82.95 \\
+& CLIP-SVD \citep{koleilat2026clip} & 73.20 & 76.06 & 78.18 & 80.55 & 82.97 \\
+& Sparse Optimization (SO) \citep{mrabah2025sparsity} & \underline{73.80} & \underline{76.60} & 78.90 & --- & --- \\
+& 2SFS (LoRA) \citep{farina2025rethinking} & 73.40 & 76.10 & 78.50 & 80.70 & 83.60 \\
+& ADK (CLIP-LoRA + LLM) \citep{lee2025auxiliary} & \textbf{73.90} & \textbf{76.90} & \textbf{79.40} & \textbf{81.80} & \textbf{84.00} \\
+\rowcolor{bestgreen!50}
+& \textbf{\method{} (Ours, No Text BP)} & 73.29 & 76.28 & \underline{79.13} & \underline{81.43} & \underline{83.99} \\
+\midrule
+\multirow{4}{*}{\textbf{5-Dataset Mean}\footnotemark}
+& CLIP-LoRA \citep{zanella2024low} & 79.16 & --- & 85.72 & --- & 90.18 \\
+& FMLoRA (2$\times$ BP) \citep{deng2026efficiently} & 79.52 & --- & \underline{87.86} & --- & \underline{90.66} \\
+& EFMLoRA (1$\times$ BP) \citep{deng2026efficiently} & \underline{80.12} & --- & 86.66 & --- & 89.94 \\
+\rowcolor{bestgreen!50}
+& \textbf{\method{} (Ours, No Text BP)} & \textbf{81.12} & \textbf{84.34} & \textbf{87.89} & \textbf{90.08} & \textbf{91.02} \\
+\bottomrule
+\end{tabular}}
+\end{table}
+\footnotetext{Evaluated on the 5 benchmarks reported by \citet{deng2026efficiently}: EuroSAT, Oxford-Pets, Oxford Flowers 102, Caltech-101, and DTD (three of which are in our development group).}
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.98\textwidth]{figures/fig_competitor_comparison.pdf}
+    \caption{\textbf{Cross-paper contextual comparison with 2025--2026 PEFT methods on ViT-B/16}. (a) 11-dataset macro-average accuracy across 1 to 16 shots against imported CLIP-LoRA \citep{zanella2024low}, CLIP-SVD \citep{koleilat2026clip}, Sparse Optimization (SO) \citep{mrabah2025sparsity}, 2SFS \citep{farina2025rethinking}, and ADK \citep{lee2025auxiliary}. (b) 5-dataset benchmark suite comparing \method{} against imported FMLoRA and EFMLoRA \citep{deng2026efficiently}.}
+    \label{fig:competitor_comparison}
+\end{figure}
+
+\section{Per-Dataset Accuracy with Standard Deviations and 32-Shot Scaling}
+\label{app:std_tables}
+
+\Cref{tab:app_full_std} reports the complete per-dataset top-1 test accuracy ($\text{mean} \pm \sigma$, where $\sigma$ is the sample standard deviation across seeds 31, 32, and 33) alongside the mean wall-clock training time (in seconds) for \method{} across all 11 public benchmarks from 1 to 32 shots. As noted in \Cref{sec:setup}, each seed draws an independent $N$-shot support subset per class from the training split and evaluates on the full official test split, so $\sigma$ reflects both support-set sampling variance and optimization variance.
+
+\begin{table}[h!]
+\caption{\textbf{Full per-dataset top-1 test accuracy ($\text{mean} \pm \sigma$ in \%) and mean training time (seconds) for \method{}} across seeds 31, 32, and 33 on ViT-B/16 ($250N$ iterations, batch size 32, $\lambda_{\mathrm{kg}}=10$, Crop 0.5). The Zero-Shot column lists the published baseline from Table~3 of \citet{zanella2024low} for direct alignment with \Cref{tab:master_benchmark} (our local single-template zero-shot evaluation yields virtually identical macro means of $65.18\%$ on 10-DS and $65.32\%$ on 11-DS). $\dagger$ denotes single-seed evaluation (seed 31) on 32-shot ImageNet-1k.}
+\label{tab:app_full_std}
+\centering
+\resizebox{\textwidth}{!}{
+\begin{tabular}{lccccccc}
+\toprule
+\textbf{Dataset} ($K$) & \textbf{Zero-Shot} & \textbf{1-shot} & \textbf{2-shot} & \textbf{4-shot} & \textbf{8-shot} & \textbf{16-shot} & \textbf{32-shot} \\
+\midrule
+\textbf{Caltech-101} ($100$) & 92.90 & $94.23 \pm 0.30$ (105s) & $95.04 \pm 0.61$ (197s) & $95.85 \pm 0.50$ (366s) & $96.27 \pm 0.35$ (697s) & $96.69 \pm 0.13$ (1327s) & $97.34 \pm 0.10$ (2592s) \\
+\textbf{DTD} ($47$) & 43.60 & $55.99 \pm 1.91$ (143s) & $62.88 \pm 1.09$ (288s) & $66.47 \pm 2.45$ (464s) & $70.49 \pm 0.74$ (779s) & $74.00 \pm 0.37$ (1398s) & $75.89 \pm 0.16$ (2693s) \\
+\textbf{EuroSAT} ($10$) & 47.50 & $79.35 \pm 4.65$ (151s) & $82.85 \pm 1.97$ (408s) & $90.03 \pm 0.92$ (589s) & $91.52 \pm 0.41$ (1106s) & $93.13 \pm 0.10$ (2124s) & $94.84 \pm 0.90$ (3746s) \\
+\textbf{FGVC-Aircraft} ($100$) & 24.70 & $31.13 \pm 0.45$ (169s) & $35.15 \pm 0.36$ (339s) & $39.83 \pm 0.12$ (588s) & $47.50 \pm 0.83$ (1007s) & $59.10 \pm 0.41$ (1810s) & $69.44 \pm 0.06$ (3382s) \\
+\textbf{Food-101} ($101$) & 86.10 & $85.21 \pm 0.39$ (123s) & $85.79 \pm 0.24$ (229s) & $86.08 \pm 0.22$ (419s) & $86.24 \pm 0.30$ (756s) & $86.58 \pm 0.23$ (1468s) & $86.58 \pm 0.02$ (2893s) \\
+\textbf{Oxford-Pets} ($37$) & 89.10 & $91.02 \pm 0.62$ (145s) & $92.17 \pm 0.69$ (271s) & $93.07 \pm 0.65$ (508s) & $93.32 \pm 0.30$ (808s) & $93.84 \pm 0.21$ (1479s) & $94.72 \pm 0.14$ (2791s) \\
+\textbf{Stanford Cars} ($196$) & 65.30 & $70.57 \pm 0.33$ (132s) & $74.48 \pm 0.46$ (245s) & $78.63 \pm 0.29$ (419s) & $82.52 \pm 0.56$ (762s) & $86.14 \pm 0.33$ (1416s) & $88.93 \pm 0.22$ (2707s) \\
+\textbf{SUN397} ($397$) & 62.60 & $69.36 \pm 0.51$ (173s) & $71.74 \pm 0.21$ (311s) & $73.63 \pm 0.13$ (563s) & $74.93 \pm 0.11$ (1106s) & $76.83 \pm 0.08$ (2260s) & $78.45 \pm 0.04$ (4398s) \\
+\textbf{ImageNet-1k} ($1{,}000$) & 66.70 & $69.05 \pm 0.12$ (90s) & $70.09 \pm 0.14$ (174s) & $71.13 \pm 0.15$ (342s) & $72.24 \pm 0.07$ (677s) & $73.31 \pm 0.14$ (1347s) & $74.83^\dagger$ (2505s) \\
+\textbf{Flowers102} ($102$) & 71.40 & $85.03 \pm 1.12$ (118s) & $90.84 \pm 0.84$ (220s) & $94.05 \pm 0.28$ (396s) & $96.10 \pm 0.14$ (715s) & $97.43 \pm 0.28$ (1381s) & $98.24 \pm 0.15$ (2672s) \\
+\textbf{UCF-101} ($101$) & 66.70 & $75.28 \pm 0.60$ (110s) & $78.09 \pm 0.96$ (212s) & $81.72 \pm 0.19$ (392s) & $84.62 \pm 0.03$ (715s) & $86.84 \pm 0.19$ (1388s) & $88.25 \pm 0.73$ (2732s) \\
+\midrule
+\rowcolor{bestgreen!35}
+\textbf{10-DS Macro Mean} & 64.99 & \textbf{73.72} (137s) & \textbf{76.90} (272s) & \textbf{79.94} (470s) & \textbf{82.35} (845s) & \textbf{85.06} (1605s) & \textbf{87.27} (3061s) \\
+\rowcolor{bestgreen!55}
+\textbf{11-DS Macro Mean} & 65.15 & \textbf{73.29} (133s) & \textbf{76.28} (263s) & \textbf{79.13} (459s) & \textbf{81.43} (830s) & \textbf{83.99} (1582s) & \textbf{86.14} (3010s) \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\section{Complete Ablation Tables with Standard Deviations}
+\label{app:ablation_std}
+
+\Cref{tab:app_ablation_std} provides the full $\text{mean} \pm \sigma$ (3 seeds: 31, 32, 33) across all 23 ablation folders summarized in \Cref{sec:ablations}.
+
+\begin{table}[h!]
+\caption{\textbf{Complete ablation results ($\text{mean} \pm \sigma$ in \%) across seeds 31, 32, and 33 on ViT-B/16} for component progression, crop-scale control, and $\lambda_{\mathrm{kg}}$ sensitivity on the four development datasets.}
+\label{tab:app_ablation_std}
+\centering
+\resizebox{\textwidth}{!}{
+\begin{tabular}{llccccc}
+\toprule
+\textbf{Dataset} & \textbf{Ablation Variant} & \textbf{1-shot} & \textbf{2-shot} & \textbf{4-shot} & \textbf{8-shot} & \textbf{16-shot} \\
+\midrule
+\multirow{7}{*}{\textbf{FGVC-Aircraft}}
+& Vision-LoRA Only (Crop 0.5, Frozen ZS Text) & $27.84 \pm 0.81$ & $31.92 \pm 0.33$ & $35.93 \pm 0.49$ & $41.91 \pm 0.70$ & $48.44 \pm 0.20$ \\
+& \method{} (Crop 0.08, $\lambda_{\mathrm{kg}} = 10.0$) & $30.66 \pm 0.24$ & $33.99 \pm 0.60$ & $37.20 \pm 0.81$ & $45.12 \pm 0.31$ & $55.70 \pm 0.12$ \\
+& \method{} (Crop 0.5, $\lambda_{\mathrm{kg}} = 0.0$) & $31.12 \pm 0.53$ & $35.37 \pm 0.39$ & $39.76 \pm 0.68$ & $47.51 \pm 0.56$ & $58.24 \pm 0.06$ \\
+& \method{} (Crop 0.5, $\lambda_{\mathrm{kg}} = 2.0$) & $31.13 \pm 0.52$ & $35.41 \pm 0.35$ & $39.71 \pm 0.69$ & $47.51 \pm 0.49$ & $58.48 \pm 0.30$ \\
+& \method{} (Crop 0.5, $\lambda_{\mathrm{kg}} = 5.0$) & $31.09 \pm 0.50$ & $35.34 \pm 0.50$ & $39.71 \pm 0.77$ & $47.52 \pm 0.53$ & $58.47 \pm 0.40$ \\
+& \textbf{\method{} (Crop 0.5, $\lambda_{\mathrm{kg}} = 10.0$, Default)} & $31.13 \pm 0.45$ & $35.15 \pm 0.36$ & $39.83 \pm 0.12$ & $47.50 \pm 0.83$ & $59.10 \pm 0.41$ \\
+& \method{} (Crop 0.5, $\lambda_{\mathrm{kg}} = 15.0$) & $31.19 \pm 0.42$ & $35.31 \pm 0.62$ & $39.79 \pm 0.72$ & $47.48 \pm 0.21$ & $58.66 \pm 0.99$ \\
+\midrule
+\multirow{7}{*}{\textbf{DTD}}
+& Vision-LoRA Only (Crop 0.5, Frozen ZS Text) & $48.21 \pm 0.45$ & $54.51 \pm 0.85$ & $59.04 \pm 0.41$ & $65.92 \pm 1.72$ & $70.43 \pm 0.62$ \\
+& \method{} (Crop 0.08, $\lambda_{\mathrm{kg}} = 10.0$) & $55.73 \pm 1.68$ & $62.47 \pm 0.81$ & $65.37 \pm 1.98$ & $70.06 \pm 0.80$ & $73.84 \pm 0.15$ \\
+& \method{} (Crop 0.5, $\lambda_{\mathrm{kg}} = 0.0$) & $56.09 \pm 1.54$ & $63.14 \pm 1.16$ & $67.00 \pm 1.53$ & $71.18 \pm 1.07$ & $75.71 \pm 0.33$ \\
+& \method{} (Crop 0.5, $\lambda_{\mathrm{kg}} = 2.0$) & $56.11 \pm 1.66$ & $63.10 \pm 0.99$ & $67.02 \pm 2.00$ & $71.34 \pm 1.18$ & $75.59 \pm 0.33$ \\
+& \method{} (Crop 0.5, $\lambda_{\mathrm{kg}} = 5.0$) & $56.03 \pm 1.76$ & $62.83 \pm 1.08$ & $66.94 \pm 2.40$ & $70.92 \pm 0.99$ & $74.72 \pm 0.39$ \\
+& \textbf{\method{} (Crop 0.5, $\lambda_{\mathrm{kg}} = 10.0$, Default)} & $55.99 \pm 1.91$ & $62.88 \pm 1.09$ & $66.47 \pm 2.45$ & $70.49 \pm 0.74$ & $74.00 \pm 0.37$ \\
+& \method{} (Crop 0.5, $\lambda_{\mathrm{kg}} = 15.0$) & $56.05 \pm 1.99$ & $62.81 \pm 0.98$ & $65.92 \pm 2.27$ & $70.09 \pm 0.58$ & $74.00 \pm 0.37$ \\
+\midrule
+\multirow{6}{*}{\textbf{EuroSAT}}
+& \method{} (Crop 0.08, $\lambda_{\mathrm{kg}} = 10.0$) & $79.41 \pm 3.04$ & $80.42 \pm 3.44$ & $88.70 \pm 1.16$ & $90.21 \pm 0.81$ & $92.00 \pm 0.19$ \\
+& \method{} (Crop 0.5, $\lambda_{\mathrm{kg}} = 0.0$) & $79.28 \pm 5.01$ & $81.74 \pm 2.20$ & $90.15 \pm 0.78$ & $91.00 \pm 0.53$ & $93.10 \pm 0.55$ \\
+& \method{} (Crop 0.5, $\lambda_{\mathrm{kg}} = 2.0$) & $79.29 \pm 4.97$ & $81.99 \pm 2.13$ & $90.11 \pm 0.77$ & $91.30 \pm 0.34$ & $93.62 \pm 0.15$ \\
+& \method{} (Crop 0.5, $\lambda_{\mathrm{kg}} = 5.0$) & $79.29 \pm 4.89$ & $82.31 \pm 2.16$ & $90.02 \pm 0.73$ & $91.47 \pm 0.39$ & $93.48 \pm 0.14$ \\
+& \textbf{\method{} (Crop 0.5, $\lambda_{\mathrm{kg}} = 10.0$, Default)} & $79.35 \pm 4.65$ & $82.85 \pm 1.97$ & $90.03 \pm 0.92$ & $91.52 \pm 0.41$ & $93.13 \pm 0.10$ \\
+& \method{} (Crop 0.5, $\lambda_{\mathrm{kg}} = 15.0$) & $79.44 \pm 4.49$ & $83.19 \pm 1.94$ & $89.84 \pm 0.91$ & $91.56 \pm 0.34$ & $93.12 \pm 0.35$ \\
+\midrule
+\multirow{7}{*}{\textbf{Oxford Flowers}}
+& Vision-LoRA Only (Crop 0.5, Frozen ZS Text) & $73.04 \pm 1.00$ & $79.62 \pm 1.52$ & $86.83 \pm 0.20$ & $92.68 \pm 0.14$ & $96.10 \pm 0.32$ \\
+& \method{} (Crop 0.08, $\lambda_{\mathrm{kg}} = 10.0$) & $84.72 \pm 1.25$ & $91.07 \pm 0.94$ & $94.34 \pm 0.24$ & $96.63 \pm 0.43$ & $98.09 \pm 0.25$ \\
+& \method{} (Crop 0.5, $\lambda_{\mathrm{kg}} = 0.0$) & $85.22 \pm 1.02$ & $91.35 \pm 0.63$ & $94.68 \pm 0.28$ & $97.27 \pm 0.17$ & $98.32 \pm 0.21$ \\
+& \method{} (Crop 0.5, $\lambda_{\mathrm{kg}} = 2.0$) & $85.21 \pm 1.01$ & $91.15 \pm 0.64$ & $94.63 \pm 0.33$ & $97.06 \pm 0.37$ & $98.20 \pm 0.18$ \\
+& \method{} (Crop 0.5, $\lambda_{\mathrm{kg}} = 5.0$) & $85.13 \pm 1.11$ & $91.00 \pm 0.80$ & $94.42 \pm 0.23$ & $96.78 \pm 0.26$ & $97.75 \pm 0.32$ \\
+& \textbf{\method{} (Crop 0.5, $\lambda_{\mathrm{kg}} = 10.0$, Default)} & $85.03 \pm 1.12$ & $90.84 \pm 0.84$ & $94.05 \pm 0.28$ & $96.10 \pm 0.14$ & $97.43 \pm 0.28$ \\
+& \method{} (Crop 0.5, $\lambda_{\mathrm{kg}} = 15.0$) & $84.95 \pm 1.12$ & $90.53 \pm 0.93$ & $93.69 \pm 0.42$ & $95.83 \pm 0.02$ & $97.20 \pm 0.15$ \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\section{Hyperparameter, Augmentation, and Orientation Policy Summary}
+\label{app:hparams}
+
+\Cref{tab:app_hparams} summarizes the exact architecture, optimization, and data augmentation settings verified in our codebase (\texttt{my\_impl/run\_utils.py}, \texttt{my\_impl/main.py}, and \texttt{my\_impl/train\_coop.py}) and used across all 11 benchmarks.
+
+\begin{table}[h!]
+\caption{\textbf{Complete configuration and augmentation specification for \method{}}.}
+\label{tab:app_hparams}
+\centering
+\resizebox{\textwidth}{!}{
+\begin{tabular}{ll}
+\toprule
+\textbf{Component / Hyperparameter} & \textbf{Verified Value / Policy} \\
+\midrule
+Backbone & OpenAI CLIP ViT-B/16 ($D=512$, vision width $d_v=768$, text width $d_t=512$) \\
+Vision LoRA Targets & Query, Key, Value ($W_q, W_k, W_v$) across all $L=12$ vision blocks (\texttt{--encoder vision}) \\
+Vision LoRA Rank \& Scaling & $r = 2$, $\alpha = 1.0$, scaling factor $\alpha / \sqrt{r} = 1/\sqrt{2}$, LoRA dropout $p_{\mathrm{drop}} = 0.25$ \\
+Text Encoder & Frozen, precomputed once before training (\textbf{0 backward passes}) \\
+Text Feature Residuals & $\Delta\mathbf{F} \in \mathbb{R}^{K \times 512}$, initialized to $\mathbf{0}$, $\mathbf{w}_k = \operatorname{Normalize}(\mathbf{f}_k^{(0)} + \Delta\mathbf{f}_k)$ \\
+Cosine Anchor Weight & $\lambda_{\mathrm{kg}} = 10.0$ (selected on 4 dev datasets: FGVC, DTD, EuroSAT, Flowers; fixed for all 11) \\
+Logit Scale $\tau$ & Fixed to $\tau = 100.0$ \\
+Optimizer & AdamW ($\beta_1 = 0.9, \beta_2 = 0.999$), weight decay $10^{-2}$ on both LoRA and $\Delta\mathbf{F}$ \\
+Learning Rate \& Schedule & $\eta_0 = 2 \times 10^{-4}$ for both LoRA and $\Delta\mathbf{F}$, cosine annealing to $\eta_{\min} = 10^{-6}$ \\
+Training Budget & $\text{total\_iters} = 250 \times N$ ($N = \text{shots}$), batch size $32$ (same iteration budget as CLIP-LoRA) \\
+Model Selection & Final checkpoint at iteration $250N$ (\texttt{VALIDATION=False}, no test-time selection or TTA) \\
+\midrule
+Spatial Cropping (Train) & \texttt{RandomCropSquarePad} to $224\times 224$ (bicubic), scale range $(0.5, 1.0)$ \\
+Horizontal Flip (Train) & \texttt{RandomHorizontalFlip(p=0.5)} on all 11 datasets \\
+Vertical Flip Policy (Train) & \texttt{RandomVerticalFlip(p=0.5)} enabled by default; \textbf{disabled} (\texttt{--no-vflip}) for oriented \\
+& vehicle benchmarks (\textbf{FGVC-Aircraft} and \textbf{Stanford Cars}) \\
+Photometric Jitter (Train) & \texttt{ColorJitter(brightness=0.1, contrast=0.1, saturation=0.1, hue=0.05)} \\
+Additive Sensor Noise (Train) & \texttt{AddGaussianNoise(std=0.015, p=0.5)} + \texttt{AddSaltAndPepperNoise(amount=0.005, p=0.5)} \\
+Affine Translation (Train) & Disabled in crop mode (\texttt{shift\_px} only active when \texttt{resize\_mode != 'crop'}) \\
+Evaluation Preprocessing (Test) & Standard CLIP resize ($224$) + center crop ($224\times 224$) + CLIP RGB normalization \\
+\bottomrule
+\end{tabular}}
+\end{table}

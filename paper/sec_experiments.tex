@@ -1,0 +1,289 @@
+\section{Experiments}
+\label{sec:experiments}
+
+\subsection{Experimental Setup}
+\label{sec:setup}
+
+\paragraph{Datasets, Few-Shot Protocol, and Development/Held-Out Partition.}
+We evaluate \method{} across the 11 standard public vision--language classification benchmarks established by CoOp \citep{zhou2022learning} and used by CLIP-LoRA \citep{zanella2024low}: ImageNet-1k \citep{deng2009imagenet} ($K=1{,}000$), Caltech-101 \citep{fei2004learning} ($K=100$), Oxford-Pets \citep{parkhi2012cats} ($K=37$), Stanford Cars \citep{krause20133d} ($K=196$), Oxford Flowers 102 \citep{nilsback2008automated} ($K=102$), Food-101 \citep{bossard2014food} ($K=101$), FGVC-Aircraft \citep{maji2013fine} ($K=100$), SUN397 \citep{xiao2010sun} ($K=397$), DTD \citep{cimpoi2014describing} ($K=47$), EuroSAT \citep{helber2019eurosat} ($K=10$), and UCF-101 \citep{soomro2012ucf101} ($K=101$). Following standard protocol, we evaluate across $N \in \{1, 2, 4, 8, 16\}$ shots per class and additionally report 32-shot scaling results. All results for \method{} are averaged over 3 random seeds ($\{31, 32, 33\}$; 32-shot ImageNet-1k is evaluated on seed 31 and marked with $\dagger$). Each seed draws an independent $N$-shot support subset per class from the official CoOp training splits and evaluates on the full official test split, so reported standard deviations ($\pm \sigma$) reflect both support-subset sampling variance and optimization variance.
+
+Because $\lambda_{\mathrm{kg}} = 10.0$ was chosen by inspecting test accuracy on four datasets during development (FGVC-Aircraft, DTD, EuroSAT, and Oxford Flowers), we designate those four benchmarks as \textbf{development datasets} and report the remaining seven benchmarks (Caltech-101, Food-101, Oxford-Pets, Stanford Cars, SUN397, ImageNet-1k, and UCF-101) separately as a \textbf{retrospective exploratory held-out analysis}. Note that this 4/7 partition is a retrospective grouping of existing runs rather than a prospectively locked validation-selected protocol.
+
+\paragraph{Implementation and Hyperparameters.}
+All experiments use OpenAI's pretrained CLIP ViT-B/16 backbone~\citep{radford2021learning} and the hand-crafted prompt templates from \citet{zanella2024low}. Architecture and optimization hyperparameters are fixed across all 11 datasets: LoRA rank $r=2$, scaling $\alpha=1.0$, LoRA dropout $0.25$ on $Q, K, V$ projections across all 12 vision transformer blocks, and AdamW ($\beta_1=0.9, \beta_2=0.999$, weight decay $10^{-2}$) with an initial learning rate of $2\times 10^{-4}$ for both vision LoRA and the zero-initialized residuals $\Delta\mathbf{F} \in \mathbb{R}^{K\times 512}$. Both parameter groups follow a cosine annealing schedule to $\eta_{\min}=10^{-6}$ over $250 \times N$ iterations with batch size $32$, matching the iteration budget and batch size of CLIP-LoRA~\citep{zanella2024low}. The cosine anchor weight is fixed to $\lambda_{\mathrm{kg}} = 10.0$. Evaluation uses the final checkpoint at iteration $250N$ with no validation-based early stopping (\texttt{VALIDATION=False}) and no test-time augmentation.
+
+\paragraph{Data Augmentation Pipeline and Confounding Caveat.}
+During training, images are processed with \texttt{RandomCropSquarePad} to $224\times 224$ using bicubic interpolation and a crop area scale range of $(0.5, 1.0)$, followed by random horizontal flip ($p=0.5$), random vertical flip ($p=0.5$, enabled for natural/unoriented benchmarks and disabled for oriented vehicle benchmarks FGVC-Aircraft and Stanford Cars), \texttt{ColorJitter} (brightness, contrast, saturation $=0.1$, hue $=0.05$), additive Gaussian noise ($\sigma=0.015, p=0.5$), and salt-and-pepper impulse noise ($0.5\%$ pixels, $p=0.5$). Test images use standard CLIP center-cropped $224\times 224$ preprocessing. Full settings appear in \Cref{app:hparams}. Crucially, because this pipeline differs from published CLIP-LoRA in crop lower bound ($0.5$ vs.\ $0.08$), conditional vertical flipping, color jitter, and sensor noise, and because our \texttt{Crop 0.08} ablation retains those additional photometric and flip transforms, cross-paper differences against imported baselines reflect the combined effect of adaptation architecture, augmentation bundle, and codebase differences rather than architecture alone.
+
+\paragraph{Imported Baselines and Statistical Reporting.}
+Published baseline numbers (CoOp, TIP-Adapter-F, PLOT++, TaskRes, MaPLe, ProGrad, CLIP-LoRA, and contemporary 2025--2026 methods) are imported directly from prior literature (Table~3 of \citet{zanella2024low} and their original papers) rather than reproduced under matched random seeds, support subsets, augmentations, or model-selection rules. Consequently, paired per-seed tests against imported baselines are not possible. Instead, we conduct non-parametric tests over \textbf{dataset-level point estimates} across the $11$ benchmarks (two-sided Wilcoxon signed-rank tests against imported CLIP-LoRA on all $11$ datasets and the $7$ held-out datasets, plus an $8$-method Friedman test with post-hoc Nemenyi Critical Difference analysis; see \Cref{tab:stats_summary} and \Cref{fig:critical_diff}), noting that these dataset-level tests remain subject to cross-paper protocol differences. For descriptive context on \method{}'s own 3-seed stability, the 11-dataset macro averages have approximate 95\% $t$-interval half-widths ($\mathrm{df}=2$) of $\pm 0.73$, $\pm 0.57$, $\pm 0.31$, $\pm 0.14$, and $\pm 0.15$ percentage points at 1, 2, 4, 8, and 16 shots, respectively; these intervals describe 3-seed dispersion for \method{} alone and exclude baseline uncertainty.
+
+\subsection{Main Results Across 11 Public Benchmarks}
+\label{sec:main_results}
+
+\Cref{tab:main_summary} summarizes \method{} alongside zero-shot CLIP and key imported baselines across the full 11-dataset mean, the 4 development datasets, the 7 retrospective held-out datasets, and the two drift-motivating datasets (Food-101 and Oxford-Pets). Complete per-dataset results for all 11 benchmarks and 8 baselines are provided in \Cref{app:full_tables} (\Cref{tab:master_benchmark} and \Cref{fig:teaser_gains}), per-dataset standard deviations in \Cref{app:std_tables} (\Cref{tab:app_full_std}), and per-dataset scaling trajectories in \Cref{fig:public_11_grid}.
+
+\begin{table*}[t!]
+\caption{\textbf{Summary of top-1 test accuracy (\%) on ViT-B/16 across aggregate splits and drift-motivating benchmarks}. Baseline values are imported from Table~3 of \citet{zanella2024low} (unaligned seeds/augmentations). \method{} reports 3-seed means (seeds 31--33; $\dagger$ single-seed 32-shot ImageNet-1k). \textbf{4-Dev} averages FGVC-Aircraft, DTD, EuroSAT, and Flowers102 (used to select $\lambda_{\mathrm{kg}}=10$). \textbf{7-Held-Out} averages the remaining 7 benchmarks as a retrospective exploratory split. Brackets on 11-DS Mean show descriptive 3-seed 95\% $t$-interval half-widths for \method{} only.}
+\label{tab:main_summary}
+\centering
+\resizebox{\textwidth}{!}{
+\begin{tabular}{llccccc}
+\toprule
+\textbf{Shots} & \textbf{Method} & \textbf{11-DS Mean} & \textbf{4-Dev Mean} & \textbf{7-Held-Out Mean} & \textbf{Food-101} & \textbf{Oxford-Pets} \\
+\midrule
+\textbf{0} & CLIP (Zero-Shot) \citep{radford2021learning} & 65.15 & 46.80 & 75.63 & 86.10 & 89.10 \\
+\midrule
+\multirow{6}{*}{\textbf{1}}
+& TIP-Adapter-F \citep{zhang2022tip} & 70.86 & 58.00 & 78.21 & 85.8 & 90.6 \\
+& PLOT++ \citep{chen2023plot} & 70.72 & 57.28 & 78.40 & \textbf{86.2} & 91.9 \\
+& TaskRes \citep{yu2023task} & 70.80 & 58.05 & 78.09 & 84.6 & 90.2 \\
+& CLIP-LoRA \citep{zanella2024low} & 72.50 & 60.00 & \textbf{79.64} & 84.3 & \textbf{92.3} \\
+\rowcolor{bestgreen!50}
+& \textbf{\method{} (Ours)} & \textbf{73.29} {\scriptsize ($\pm 0.73$)} & \textbf{62.88} & 79.25 & 85.21 & 91.02 \\
+& \textit{$\Delta$ vs.\ imported CLIP-LoRA} & +0.79 & +2.88 & -0.40 & +0.91 & -1.28 \\
+\midrule
+\multirow{6}{*}{\textbf{2}}
+& TIP-Adapter-F \citep{zhang2022tip} & 73.73 & 63.47 & 79.59 & 86.0 & 91.6 \\
+& PLOT++ \citep{chen2023plot} & 74.01 & 63.60 & 79.96 & \textbf{86.3} & \textbf{92.3} \\
+& TaskRes \citep{yu2023task} & 72.86 & 60.73 & 79.80 & 85.6 & 90.7 \\
+& CLIP-LoRA \citep{zanella2024low} & 75.45 & 66.40 & 80.63 & 83.2 & 91.3 \\
+\rowcolor{bestgreen!50}
+& \textbf{\method{} (Ours)} & \textbf{76.28} {\scriptsize ($\pm 0.57$)} & \textbf{67.93} & \textbf{81.06} & 85.79 & 92.17 \\
+& \textit{$\Delta$ vs.\ imported CLIP-LoRA} & +0.83 & +1.53 & +0.43 & +2.59 & +0.87 \\
+\midrule
+\multirow{6}{*}{\textbf{4}}
+& TIP-Adapter-F \citep{zhang2022tip} & 75.57 & 66.10 & 80.99 & \textbf{86.5} & 91.9 \\
+& PLOT++ \citep{chen2023plot} & 76.93 & 68.45 & 81.77 & \textbf{86.5} & 92.6 \\
+& TaskRes \citep{yu2023task} & 74.68 & 63.17 & 81.26 & 86.0 & 91.9 \\
+& CLIP-LoRA \citep{zanella2024low} & 77.45 & 70.08 & 81.66 & 82.7 & 91.0 \\
+\rowcolor{bestgreen!50}
+& \textbf{\method{} (Ours)} & \textbf{79.13} {\scriptsize ($\pm 0.31$)} & \textbf{72.59} & \textbf{82.87} & 86.08 & \textbf{93.07} \\
+& \textit{$\Delta$ vs.\ imported CLIP-LoRA} & +1.69 & +2.52 & +1.21 & +3.38 & +2.07 \\
+\midrule
+\multirow{6}{*}{\textbf{8}}
+& TIP-Adapter-F \citep{zhang2022tip} & 78.29 & 70.45 & 82.77 & \textbf{86.9} & 91.8 \\
+& PLOT++ \citep{chen2023plot} & 79.65 & 72.92 & 83.49 & 86.6 & 93.0 \\
+& TaskRes \citep{yu2023task} & 78.39 & 70.12 & 83.11 & 86.4 & 92.0 \\
+& CLIP-LoRA \citep{zanella2024low} & 80.25 & 74.80 & 83.37 & 83.1 & 91.7 \\
+\rowcolor{bestgreen!50}
+& \textbf{\method{} (Ours)} & \textbf{81.43} {\scriptsize ($\pm 0.14$)} & \textbf{76.40} & \textbf{84.31} & 86.24 & \textbf{93.32} \\
+& \textit{$\Delta$ vs.\ imported CLIP-LoRA} & +1.18 & +1.60 & +0.93 & +3.14 & +1.62 \\
+\midrule
+\multirow{6}{*}{\textbf{16}}
+& TIP-Adapter-F \citep{zhang2022tip} & 80.75 & 74.38 & 84.39 & 86.8 & 92.6 \\
+& PLOT++ \citep{chen2023plot} & 82.08 & 76.92 & 85.03 & \textbf{87.1} & 93.6 \\
+& TaskRes \citep{yu2023task} & 80.75 & 74.15 & 84.53 & 86.9 & 92.4 \\
+& CLIP-LoRA \citep{zanella2024low} & 82.95 & 79.20 & 85.10 & 84.2 & 92.4 \\
+\rowcolor{bestgreen!50}
+& \textbf{\method{} (Ours)} & \textbf{83.99} {\scriptsize ($\pm 0.15$)} & \textbf{80.91} & \textbf{85.75} & 86.58 & \textbf{93.84} \\
+& \textit{$\Delta$ vs.\ imported CLIP-LoRA} & +1.03 & +1.71 & +0.65 & +2.38 & +1.44 \\
+\midrule
+\rowcolor{arlblue!10}
+\textbf{32} & \textbf{\method{} (Ours)} & \textbf{86.14}$^\dagger$ & \textbf{84.60} & \textbf{87.01}$^\dagger$ & \textbf{86.58} & \textbf{94.72} \\
+\bottomrule
+\end{tabular}}
+\end{table*}
+
+\paragraph{Aggregate Performance and Retrospective Held-Out Analysis.}
+Across all 11 datasets, \method{} achieves macro-average accuracies of $73.29\%$, $76.28\%$, $79.13\%$, $81.43\%$, and $83.99\%$ at 1, 2, 4, 8, and 16 shots, scaling to $86.14\%$ at 32 shots. Relative to imported CLIP-LoRA point estimates ($72.50\%$--$82.95\%$), these overall averages are higher by $+0.79$ to $+1.69$ pp. However, separating the 4 development datasets from the 7 held-out datasets reveals an important distinction. On the 4 development datasets used to choose $\lambda_{\mathrm{kg}}=10$, \method{} exceeds imported CLIP-LoRA by $+1.53$ to $+2.88$ pp across 1--16 shots. On the 7 retrospective held-out datasets, \method{} trails imported CLIP-LoRA at 1-shot ($79.25\%$ vs.\ $79.64\%$, $-0.40$ pp) before moving ahead at 2 shots ($+0.43$ pp), 4 shots ($+1.21$ pp), 8 shots ($+0.93$ pp), and 16 shots ($+0.65$ pp). Thus, while \method{} remains competitive without text-encoder backpropagation, it does not uniformly outperform imported CLIP-LoRA at 1-shot on the held-out subset, notably trailing on 1-shot Oxford-Pets ($-1.28$ pp), SUN397 ($-1.04$ pp), ImageNet-1k ($-1.35$ pp), and UCF-101 ($-1.02$ pp) (\Cref{tab:master_benchmark}). Comparing against imported TaskRes \citep{yu2023task} (unanchored feature residuals on a frozen vision encoder) shows higher accuracy for \method{} at all shot counts (+2.49 to +4.45 pp on the 11-dataset mean), consistent with the benefit of adapting vision-transformer attention weights.
+
+\begin{figure}[t!]
+    \centering
+    \includegraphics[width=0.92\textwidth]{figures/fig_public_11_grid.pdf}
+    \caption{\textbf{Accuracy scaling trajectories across all 11 datasets and the 11-dataset macro mean on ViT-B/16}. Solid navy curves show \method{} from 1 to 32 shots (shaded bands denote $\pm 1\sigma$ across seeds 31, 32, and 33; 32-shot ImageNet-1k is single-seed $\dagger$). Dashed green curves show imported CLIP-LoRA~\citep{zanella2024low}, orange dotted curves show imported TIP-Adapter-F~\citep{zhang2022tip}, and red horizontal dotted lines mark zero-shot CLIP.}
+    \label{fig:public_11_grid}
+\end{figure}
+
+\begin{table}[t!]
+\centering
+\caption{\textbf{Dataset-level non-parametric statistical analysis over point estimates} across the 11 benchmarks and 8 compared methods (\Cref{tab:master_benchmark}). Win/loss counts and two-sided Wilcoxon $p$-values compare \method{} against imported CLIP-LoRA on all 11 datasets and on the 7 held-out datasets; Friedman $\chi^2$ and mean ranks ($\text{1 = best}$) cover all 8 methods ($p < 3\times 10^{-5}$ at every shot count). Because baselines are imported point estimates, results reflect dataset-level rank consistency rather than paired same-seed superiority.}
+\label{tab:stats_summary}
+\small
+\resizebox{0.96\textwidth}{!}{
+\begin{tabular}{ccccccc}
+\toprule
+\textbf{Shots} & \textbf{11-DS Wins} & \textbf{Wilcoxon $p$ (11-DS)} & \textbf{7-Held-Out Wins} & \textbf{Wilcoxon $p$ (7-HO)} & \textbf{Friedman $\chi^2$ ($p$-val)} & \textbf{Mean Rank (\method{} / CLIP-LoRA)} \\
+\midrule
+\textbf{1}  & 7 / 11  & 0.5771 & 3 / 7 & 0.2188 & 32.90 ($2.76\times 10^{-5}$) & \textbf{2.36} / 2.55 \\
+\textbf{2}  & 9 / 11  & 0.0674 & 5 / 7 & 0.4688 & 40.81 ($8.79\times 10^{-7}$) & \textbf{1.64} / 3.00 \\
+\textbf{4}  & 10 / 11 & \textbf{0.0020} & 6 / 7 & \textbf{0.0312} & 39.61 ($1.50\times 10^{-6}$) & \textbf{1.45} / 3.00 \\
+\textbf{8}  & 9 / 11  & \textbf{0.0049} & 6 / 7 & \textbf{0.0312} & 40.56 ($9.81\times 10^{-7}$) & \textbf{1.64} / 2.95 \\
+\textbf{16} & 8 / 11  & \textbf{0.0449} & 5 / 7 & 0.1719 & 41.54 ($6.37\times 10^{-7}$) & \textbf{1.91} / 2.77 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{figure}[t!]
+    \centering
+    \includegraphics[width=0.98\textwidth]{figures/fig_critical_difference.pdf}
+    \caption{\textbf{Nemenyi critical difference diagrams across all 8 methods on 11 benchmarks} at 1-shot, 4-shot, and 16-shot ($\alpha = 0.05$, $\mathrm{CD} = 3.17$, computed over dataset-level point estimates). Lower ranks (right) are better; horizontal bars connect groups whose mean rank differences fall below $\mathrm{CD}$. \method{} holds the lowest mean rank across all shot counts and separates significantly ($p < 0.05$) from TIP-Adapter-F, TaskRes, MaPLe, ProGrad, and CoOp at 4-shot.}
+    \label{fig:critical_diff}
+\end{figure}
+
+\paragraph{Dataset-Level Non-Parametric Tests.}
+\Cref{tab:stats_summary} and \Cref{fig:critical_diff} quantify consistency across datasets without requiring unrecorded per-seed baseline splits. Across all five shot counts, a Friedman test rejects equal performance across the 8 methods in \Cref{tab:master_benchmark} ($\chi^2 \in [32.90, 41.54]$, $p \le 2.76\times 10^{-5}$), and \method{} achieves the best mean rank in every regime ($1.45$--$2.36$ vs.\ $2.55$--$3.00$ for imported CLIP-LoRA). Paired dataset-level Wilcoxon signed-rank tests distinguish three regimes: (i) at 1-shot, \method{} ties imported CLIP-LoRA ($7/11$ wins, $p=0.5771$; $3/7$ held-out wins, $p=0.2188$); (ii) at 4-shot and 8-shot, \method{} attains significant dataset-level wins across both the full suite ($10/11$, $p=0.0020$ and $9/11$, $p=0.0049$) and the retrospective held-out subset ($6/7$, $p=0.0312$ at both shots); and (iii) at 16-shot, full-suite wins remain significant ($8/11$, $p=0.0449$) while the smaller 7-dataset held-out subset is inconclusive ($5/7$, $p=0.1719$). Under Nemenyi's family-wise correction ($\mathrm{CD}=3.17$ at $\alpha=0.05$), \method{} separates significantly from TaskRes, TIP-Adapter-F, MaPLe, ProGrad, and CoOp at 4-shot, while remaining within one critical difference of CLIP-LoRA and PLOT++.
+
+\paragraph{Food-101 and Oxford-Pets Behavior.}
+Zero-shot CLIP already achieves $86.10\%$ on Food-101 and $89.10\%$ on Oxford-Pets (\Cref{fig:public_11_grid}). Imported CLIP-LoRA drops below zero-shot on Food-101 across all shots ($84.3\%, 83.2\%, 82.7\%, 83.1\%, 84.2\%$ at 1--16 shots). With $\lambda_{\mathrm{kg}}=10$, \method{} achieves $85.21\%$, $85.79\%$, and $86.08\%$ at 1, 2, and 4 shots: it \emph{does not eliminate} below-zero-shot degradation in the 1--4 shot regime, but narrows the gap to zero-shot relative to imported CLIP-LoRA ($+0.91$ to $+3.38$ pp) and surpasses zero-shot from 8 shots onward ($86.24\%$ at 8-shot, $86.58\%$ at 16- and 32-shot). On Oxford-Pets, \method{} trails imported CLIP-LoRA at 1-shot ($91.02\%$ vs.\ $92.3\%$) and exceeds it at 2--16 shots ($92.17\%$--$93.84\%$). Because Food-101 and Oxford-Pets were not included in our $\lambda_{\mathrm{kg}}$ ablation, the degree to which this behavior stems from the cosine anchor versus the augmentation bundle remains untested.
+
+\paragraph{Large-Vocabulary Accuracy-vs-Compute Trade-Off.}
+Comparing \Cref{tab:master_benchmark} with our analytic compute breakdown (\Cref{tab:efficiency}) reveals a coherent pattern at large $K$: the benchmarks where \method{} consistently trails imported CLIP-LoRA---ImageNet-1k ($K=1{,}000$: $-1.35$ pp at 1-shot, narrowing to $-0.06$ and $-0.29$ pp at 8--16 shots) and 1-shot SUN397 ($K=397$: $-1.04$ pp)---are precisely those where re-encoding all class prompts dominates dual-tower training compute ($84.1\%$ and $67.8\%$ of per-step transformer MACs, respectively). Rather than indicating a uniform Pareto improvement across every class count, ImageNet-1k exemplifies an explicit accuracy-vs-compute trade-off: forfeiting $0.06$--$1.35$ pp relative to imported dual-tower CLIP-LoRA avoids roughly $84\%$ of per-step model MACs.
+
+\subsection{Cross-Paper Contextual Comparison with Contemporary PEFT Schemes}
+\label{sec:competitors}
+
+To situate \method{} within recent 2025--2026 CLIP adaptation literature, \Cref{app:competitors} (\Cref{tab:competitors_2025_2026} and \Cref{fig:competitor_comparison}) compiles a cross-paper contextual comparison against imported macro averages from CLIP-SVD \citep{koleilat2026clip}, Sparse Optimization (SO) \citep{mrabah2025sparsity}, 2SFS \citep{farina2025rethinking}, ADK \citep{lee2025auxiliary}, and FMLoRA/EFMLoRA \citep{deng2026efficiently}. Across the 11-dataset macro average, imported point estimates place \method{} ($73.29\%$ at 1-shot, $79.13\%$ at 4-shot, $83.99\%$ at 16-shot) in the same competitive band as 2SFS ($73.40\%, 78.50\%, 83.60\%$), CLIP-SVD ($73.20\%, 78.18\%, 82.97\%$), and LLM-augmented ADK ($73.90\%, 79.40\%, 84.00\%$), while on the 5-dataset subset evaluated by \citet{deng2026efficiently} (EuroSAT, Oxford-Pets, Flowers102, Caltech-101, DTD), \method{} obtains $81.12\%$, $87.89\%$, and $91.02\%$ at 1, 4, and 16 shots alongside imported FMLoRA ($79.52\%, 87.86\%, 90.66\%$). Because each external method uses its own support splits, augmentation pipeline, codebase, and selection protocol without matched variance estimates, these cross-paper comparisons provide contextual positioning rather than causal or statistical superiority claims.
+
+\subsection{Ablation Studies on the Four Development Datasets}
+\label{sec:ablations}
+
+We conduct 23 ablation experiments (each across 5 shot counts $\times$ 3 seeds $= 15$ runs) on the four development datasets: FGVC-Aircraft (fine-grained rigid objects), DTD (textures), EuroSAT (satellite imagery), and Oxford Flowers 102 (fine-grained flora).
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Component progression and crop-scale control across the 4 development datasets} (3-seed mean top-1 accuracy \% on ViT-B/16; full $\pm\sigma$ in \Cref{app:ablation_std}). \emph{Note on configuration:} Imported CLIP-LoRA \citep{zanella2024low} adapts both towers under Crop 0.08 without our color/noise/vertical-flip transforms. Our \emph{Vision-LoRA Only} row (\texttt{--encoder vision}, Crop 0.5) keeps the zero-shot text classifier frozen ($\Delta\mathbf{f}_k = \mathbf{0}$), forming a matched 3-step progression under Crop 0.5: Vision-LoRA Only $\to$ +\thinspace Residual ($\lambda_{\mathrm{kg}}=0$) $\to$ +\thinspace Anchor ($\lambda_{\mathrm{kg}}=10$). \method{} (Crop 0.08, $\lambda_{\mathrm{kg}}=10$) matches the literature crop lower bound while retaining ARL's remaining augmentations.}
+\label{tab:ablation_decoupling}
+\resizebox{\textwidth}{!}{
+\begin{tabular}{llccccccccc}
+\toprule
+\textbf{Dataset} & \textbf{Configuration} & \textbf{Towers} & \textbf{Crop} & \textbf{Res.\ $\Delta\mathbf{f}$} & $\lambda_{\mathrm{kg}}$ & \textbf{1-shot} & \textbf{2-shot} & \textbf{4-shot} & \textbf{8-shot} & \textbf{16-shot} \\
+\midrule
+\multirow{5}{*}{\textbf{FGVC-Aircraft}}
+& CLIP-LoRA (Lit.) \citep{zanella2024low} & Vis+Txt & 0.08 & No & --- & 30.20 & 33.20 & 37.90 & 45.70 & 54.70 \\
+& \method{} (Crop 0.08) & Vis & 0.08 & Yes & 10.0 & 30.66 & 33.99 & 37.20 & 45.12 & 55.70 \\
+\cmidrule(lr){2-11}
+& Vision-LoRA Only (Frozen ZS Text) & Vis & 0.50 & No & --- & 27.84 & 31.92 & 35.93 & 41.91 & 48.44 \\
+& \method{} w/o Anchor (TaskRes+LoRA) & Vis & 0.50 & Yes & 0.0 & 31.12 & \textbf{35.37} & 39.76 & \textbf{47.51} & 58.24 \\
+\rowcolor{bestgreen!50}
+& \textbf{\method{} (Full)} & Vis & 0.50 & Yes & 10.0 & \textbf{31.13} & 35.15 & \textbf{39.83} & 47.50 & \textbf{59.10} \\
+\midrule
+\multirow{5}{*}{\textbf{DTD}}
+& CLIP-LoRA (Lit.) \citep{zanella2024low} & Vis+Txt & 0.08 & No & --- & 54.30 & 59.90 & 63.80 & 67.50 & 72.00 \\
+& \method{} (Crop 0.08) & Vis & 0.08 & Yes & 10.0 & 55.73 & 62.47 & 65.37 & 70.06 & 73.84 \\
+\cmidrule(lr){2-11}
+& Vision-LoRA Only (Frozen ZS Text) & Vis & 0.50 & No & --- & 48.21 & 54.51 & 59.04 & 65.92 & 70.43 \\
+& \method{} w/o Anchor (TaskRes+LoRA) & Vis & 0.50 & Yes & 0.0 & \textbf{56.09} & \textbf{63.14} & \textbf{67.00} & \textbf{71.18} & \textbf{75.71} \\
+\rowcolor{bestgreen!50}
+& \textbf{\method{} (Full)} & Vis & 0.50 & Yes & 10.0 & 55.99 & 62.88 & 66.47 & 70.49 & 74.00 \\
+\midrule
+\multirow{4}{*}{\textbf{EuroSAT}}
+& CLIP-LoRA (Lit.) \citep{zanella2024low} & Vis+Txt & 0.08 & No & --- & 72.30 & 82.70 & 84.90 & 89.70 & 92.10 \\
+& \method{} (Crop 0.08) & Vis & 0.08 & Yes & 10.0 & \textbf{79.41} & 80.42 & 88.70 & 90.21 & 92.00 \\
+\cmidrule(lr){2-11}
+& Vision-LoRA Only (Frozen ZS Text)$^\ddagger$ & Vis & 0.50 & No & --- & --- & --- & --- & --- & --- \\
+& \method{} w/o Anchor (TaskRes+LoRA) & Vis & 0.50 & Yes & 0.0 & 79.28 & 81.74 & \textbf{90.15} & 91.00 & 93.10 \\
+\rowcolor{bestgreen!50}
+& \textbf{\method{} (Full)} & Vis & 0.50 & Yes & 10.0 & 79.35 & \textbf{82.85} & 90.03 & \textbf{91.52} & \textbf{93.13} \\
+\midrule
+\multirow{5}{*}{\textbf{Oxford Flowers}}
+& CLIP-LoRA (Lit.) \citep{zanella2024low} & Vis+Txt & 0.08 & No & --- & 83.20 & 89.80 & 93.70 & 96.30 & 98.00 \\
+& \method{} (Crop 0.08) & Vis & 0.08 & Yes & 10.0 & 84.72 & 91.07 & 94.34 & 96.63 & 98.09 \\
+\cmidrule(lr){2-11}
+& Vision-LoRA Only (Frozen ZS Text) & Vis & 0.50 & No & --- & 73.04 & 79.62 & 86.83 & 92.68 & 96.10 \\
+& \method{} w/o Anchor (TaskRes+LoRA) & Vis & 0.50 & Yes & 0.0 & \textbf{85.22} & \textbf{91.35} & \textbf{94.68} & \textbf{97.27} & \textbf{98.32} \\
+\rowcolor{bestgreen!50}
+& \textbf{\method{} (Full)} & Vis & 0.50 & Yes & 10.0 & 85.03 & 90.84 & 94.05 & 96.10 & 97.43 \\
+\bottomrule
+\multicolumn{11}{l}{\footnotesize $^\ddagger$EuroSAT Vision-LoRA Only was not evaluated in the ablation sweep (23/24 configurations completed).}
+\end{tabular}}
+\end{table}
+
+\paragraph{(a) Partial Component Ablation: Computational Asymmetry.}
+The bottom three rows of each block in \Cref{tab:ablation_decoupling} (visualized in \Cref{fig:ablation_decoupling}) trace a matched component progression under identical \texttt{Crop 0.5} augmentation:
+\begin{enumerate}
+    \item \emph{Vision-LoRA Only (frozen zero-shot text prototypes $\mathbf{f}_k^{(0)}$):} Adapting only the vision encoder while keeping the text classifier completely fixed underperforms substantially ($48.44\%$ on 16-shot FGVC-Aircraft, $70.43\%$ on 16-shot DTD, $73.04\%$ on 1-shot Flowers), consistent with \citet{zanella2024low}'s own encoder ablation showing vision-only LoRA trailing dual-tower LoRA on average ($70.0\%$ vs.\ $71.4\%$ on 4-shot ImageNet with $Q,K,V$). Thus, text-side adaptation remains necessary to realign classifier boundaries.
+    \item \emph{Adding Feature-Space Residuals ($\lambda_{\mathrm{kg}}=0$, TaskRes+LoRA):} Introducing the learnable $K\times 512$ residual $\Delta\mathbf{f}_k$ recovers large accuracy gains over Vision-LoRA Only: $+9.80$ pp on 16-shot FGVC-Aircraft ($48.44\% \to 58.24\%$), $+5.28$ pp on 16-shot DTD ($70.43\% \to 75.71\%$), and $+12.18$ pp on 1-shot Flowers ($73.04\% \to 85.22\%$). Together, steps 1 and 2 support our \emph{computational asymmetry} claim: deep text-transformer backpropagation is unnecessary, whereas lightweight output-space text adaptation is crucial.
+    \item \emph{Adding the Cosine Anchor ($\lambda_{\mathrm{kg}}=10$, Full \method{}):} Across the four tested datasets, adding $\lambda_{\mathrm{kg}}=10$ acts as a task-dependent trade-off rather than a uniform improvement: it modestly raises 16-shot FGVC-Aircraft ($58.24\% \to 59.10\%$, $+0.86$ pp) and 2-shot EuroSAT ($81.74\% \to 82.85\%$, $+1.11$ pp), while lowering 16-shot DTD ($75.71\% \to 74.00\%$, $-1.71$ pp) and 16-shot Flowers ($98.32\% \to 97.43\%$, $-0.89$ pp).
+\end{enumerate}
+
+\paragraph{(b) Crop-Scale Control (Crop 0.08 vs.\ Crop 0.5).}
+The top two rows of each block in \Cref{tab:ablation_decoupling} evaluate \method{} under the literature crop lower bound $(0.08, 1.0)$. Under Crop 0.08, \method{} remains competitive with or above imported CLIP-LoRA on 16-shot FGVC-Aircraft ($55.70\%$ vs.\ $54.70\%$), 16-shot DTD ($73.84\%$ vs.\ $72.00\%$), 1-shot EuroSAT ($79.41\%$ vs.\ $72.30\%$), and 1-shot Flowers ($84.72\%$ vs.\ $83.20\%$), though slightly lower on 4--8 shot FGVC-Aircraft and 2-shot EuroSAT. Raising the crop lower bound to $0.5$ provides an additional $+3.40$ pp on 16-shot FGVC-Aircraft ($55.70\% \to 59.10\%$), consistent with preserving diagnostic aircraft structures. Importantly, because the Crop 0.08 ablation still retains \method{}'s vertical-flip (for non-vehicle tasks), color jitter, and Gaussian/impulse noise transforms, this comparison isolates crop scale rather than the complete augmentation bundle.
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=0.80\textwidth]{figures/fig_ablation_decoupling.pdf}
+    \caption{\textbf{Component progression and crop-scale control across the 4 development datasets} (3-seed mean top-1 accuracy \%). Under \texttt{Crop 0.08} (blue dash-dot), \method{} matches the literature crop lower bound while retaining ARL's other augmentations (imported CLIP-LoRA shown as gray dotted). Under \texttt{Crop 0.5}, adding feature-space residuals ($\lambda_{\mathrm{kg}}=0$, purple dashed) yields large gains over Vision-LoRA Only (orange dashed), while $\lambda_{\mathrm{kg}}=10$ (red solid) trades off small amounts of accuracy on DTD and Flowers.}
+    \label{fig:ablation_decoupling}
+\end{figure}
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Sensitivity to the cosine anchor weight $\lambda_{\mathrm{kg}} \in \{0.0, 2.0, 5.0, 10.0, 15.0\}$ on the 4 development datasets} (3-seed mean top-1 accuracy \% on ViT-B/16 under Crop 0.5; full $\pm\sigma$ in \Cref{app:ablation_std}). Note that Food-101 and Oxford-Pets are absent from this ablation.}
+\label{tab:ablation_lambda}
+\footnotesize
+\begin{tabularx}{\textwidth}{ll *{5}{>{\centering\arraybackslash}X}}
+\toprule
+\textbf{Dataset} & \textbf{Anchor Weight $\lambda_{\mathrm{kg}}$} & \textbf{1-shot} & \textbf{2-shot} & \textbf{4-shot} & \textbf{8-shot} & \textbf{16-shot} \\
+\midrule
+\multirow{5}{*}{\textbf{FGVC-Aircraft}}
+& $\lambda_{\mathrm{kg}} = 0.0$ (No Anchor) & 31.12 & 35.37 & 39.76 & 47.51 & 58.24 \\
+& $\lambda_{\mathrm{kg}} = 2.0$ & 31.13 & \textbf{35.41} & 39.71 & 47.51 & 58.48 \\
+& $\lambda_{\mathrm{kg}} = 5.0$ & 31.09 & 35.34 & 39.71 & \textbf{47.52} & 58.47 \\
+\rowcolor{bestgreen!50}
+& \textbf{$\lambda_{\mathrm{kg}} = 10.0$ (Default)} & 31.13 & 35.15 & \textbf{39.83} & 47.50 & \textbf{59.10} \\
+& $\lambda_{\mathrm{kg}} = 15.0$ & \textbf{31.19} & 35.31 & 39.79 & 47.48 & 58.66 \\
+\midrule
+\multirow{5}{*}{\textbf{DTD}}
+& $\lambda_{\mathrm{kg}} = 0.0$ (No Anchor) & 56.09 & \textbf{63.14} & 67.00 & 71.18 & \textbf{75.71} \\
+& $\lambda_{\mathrm{kg}} = 2.0$ & \textbf{56.11} & 63.10 & \textbf{67.02} & \textbf{71.34} & 75.59 \\
+& $\lambda_{\mathrm{kg}} = 5.0$ & 56.03 & 62.83 & 66.94 & 70.92 & 74.72 \\
+\rowcolor{bestgreen!50}
+& \textbf{$\lambda_{\mathrm{kg}} = 10.0$ (Default)} & 55.99 & 62.88 & 66.47 & 70.49 & 74.00 \\
+& $\lambda_{\mathrm{kg}} = 15.0$ & 56.05 & 62.81 & 65.92 & 70.09 & 74.00 \\
+\midrule
+\multirow{5}{*}{\textbf{EuroSAT}}
+& $\lambda_{\mathrm{kg}} = 0.0$ (No Anchor) & 79.28 & 81.74 & \textbf{90.15} & 91.00 & 93.10 \\
+& $\lambda_{\mathrm{kg}} = 2.0$ & 79.29 & 81.99 & 90.11 & 91.30 & \textbf{93.62} \\
+& $\lambda_{\mathrm{kg}} = 5.0$ & 79.29 & 82.31 & 90.02 & 91.47 & 93.48 \\
+\rowcolor{bestgreen!50}
+& \textbf{$\lambda_{\mathrm{kg}} = 10.0$ (Default)} & 79.35 & 82.85 & 90.03 & 91.52 & 93.13 \\
+& $\lambda_{\mathrm{kg}} = 15.0$ & \textbf{79.44} & \textbf{83.19} & 89.84 & \textbf{91.56} & 93.12 \\
+\midrule
+\multirow{5}{*}{\textbf{Oxford Flowers}}
+& $\lambda_{\mathrm{kg}} = 0.0$ (No Anchor) & \textbf{85.22} & \textbf{91.35} & \textbf{94.68} & \textbf{97.27} & \textbf{98.32} \\
+& $\lambda_{\mathrm{kg}} = 2.0$ & 85.21 & 91.15 & 94.63 & 97.06 & 98.20 \\
+& $\lambda_{\mathrm{kg}} = 5.0$ & 85.13 & 91.00 & 94.42 & 96.78 & 97.75 \\
+\rowcolor{bestgreen!50}
+& \textbf{$\lambda_{\mathrm{kg}} = 10.0$ (Default)} & 85.03 & 90.84 & 94.05 & 96.10 & 97.43 \\
+& $\lambda_{\mathrm{kg}} = 15.0$ & 84.95 & 90.53 & 93.69 & 95.83 & 97.20 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=0.92\textwidth]{figures/fig_ablation_lambda_sensitivity.pdf}
+    \caption{\textbf{Sensitivity landscape of the cosine anchor weight $\lambda_{\mathrm{kg}} \in \{0, 2, 5, 10, 15\}$} at 1-shot (blue), 4-shot (green), and 16-shot (red) across the four development datasets.}
+    \label{fig:ablation_lambda}
+\end{figure}
+
+\paragraph{(c) Anchor Regularization as a Stability--Plasticity Trade-Off and Selection Guideline.}
+\Cref{tab:ablation_lambda} and \Cref{fig:ablation_lambda} evaluate $\lambda_{\mathrm{kg}} \in \{0.0, 2.0, 5.0, 10.0, 15.0\}$ across the four development datasets. Overall, accuracy varies smoothly across the range, and $\lambda_{\mathrm{kg}} = 10.0$ is \emph{not} uniformly superior to $\lambda_{\mathrm{kg}} = 0.0$: on DTD and Oxford Flowers, unanchored or lightly anchored residuals ($\lambda_{\mathrm{kg}} \in \{0, 2\}$) consistently achieve the highest accuracy across 4--16 shots, whereas $\lambda_{\mathrm{kg}} = 10$ trades off $0.53$--$1.71$ pp at 4--16 shots. Conversely, $\lambda_{\mathrm{kg}} \in [10, 15]$ yields small gains on 16-shot FGVC-Aircraft and 2-shot EuroSAT. Crucially, the datasets where prototype drift is the strongest motivation for anchoring---Food-101 and Oxford-Pets---are absent from this ablation, so the cosine anchor should be viewed as a controllable regularization trade-off rather than a decisively validated universal component. As a practical heuristic extrapolated from these development regimes, practitioners can set $\lambda_{\mathrm{kg}} \in [10, 15]$ when zero-shot priors are already strong or under extreme domain-shift/low-shot risk (e.g., EuroSAT 1--2 shots, FGVC-Aircraft), use light or zero anchoring ($\lambda_{\mathrm{kg}} \in [0, 2]$) when classes are well-separated at $\ge 8$ shots (DTD, Flowers), and keep $\lambda_{\mathrm{kg}} = 10$ as a balanced single-hyperparameter default.
+
+\subsection{Computational Structure, Analytic MACs, and Training-Time Observations}
+\label{sec:efficiency}
+
+\Cref{tab:efficiency} summarizes the trainable parameter scaling, analytic per-step transformer MAC savings (\Cref{sec:cost}), and observed wall-clock training times of \method{} alongside dual-encoder CLIP-LoRA \citep{zanella2024low}. CLIP-LoRA adapts $Q, K, V$ ($r=2$) in both the 12-layer vision transformer ($110{,}592$ parameters) and the 12-layer text transformer ($73{,}728$ parameters), totaling $184{,}320$ trainable parameters regardless of $K$ while executing a forward and backward pass through all 12 text blocks over all $K$ class prompts at every iteration ($2.98K\text{ GMACs}$ forward alongside $562.0\text{ GMACs}$ vision forward at batch size $32$). \method{} replaces the $73{,}728$ text LoRA parameters with $512K$ feature-space residual parameters and removes the entire text-encoder forward/backward term ($5.0\%$ to $84.1\%$ of per-step model MACs across $K \in [10, 1{,}000]$). As a result, trainable parameter count depends directly on $K$: \method{} uses fewer trainable parameters than CLIP-LoRA for $K < 144$ ($-11.7\%$ to $-37.2\%$ across 8 of the 11 datasets), but uses \emph{more} trainable parameters for larger label spaces such as Stanford Cars ($210.9\text{K}$), SUN397 ($313.9\text{K}$), and ImageNet-1k ($622.6\text{K}$, $3.38\times$ CLIP-LoRA). Across the 11 datasets, the observed wall-clock training time of \method{} (including data loading and online augmentations) averages $2.2$ minutes at 1-shot ($250$ iterations) and $26.3$ minutes at 16-shot ($4{,}000$ iterations); because matched CLIP-LoRA timings and GPU memory were not measured in the same environment, we report these runtimes descriptively alongside the analytic MAC analysis without claiming a measured wall-clock speedup.
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Parameter scaling, analytic per-step MAC reduction, and descriptive training times on ViT-B/16 ($r=2$, $Q,K,V$)}. Analytic text/vision forward MAC ratios compare $2.98K\text{ GMACs}$ ($K$ text prompts, 77 tokens) against $562.0\text{ GMACs}$ (batch size 32 images, 197 tokens); because backward compute scales proportionally for both towers, \emph{MACs Removed} gives the share of per-step transformer MACs eliminated by freezing/precomputing the text tower. Wall-clock training times for \method{} are averaged across seeds 31--33 from our run logs ($250N$ iterations, batch 32, including data loading and augmentations); matched CLIP-LoRA timings were not measured (---).}
+\label{tab:efficiency}
+\resizebox{\textwidth}{!}{
+\begin{tabular}{lccccccccc}
+\toprule
+\textbf{Method / Dataset Group} & \textbf{Vision LoRA} & \textbf{Text Side} & \textbf{Total Trainable} & \textbf{Text Backprop} & \textbf{Text / Vis} & \textbf{MACs} & \multicolumn{3}{c}{\textbf{Mean Train Time (\method{})}} \\
+\cmidrule(lr){8-10}
+& \textbf{Params} & \textbf{Params} & \textbf{Params} & \textbf{Per Step} & \textbf{MACs} & \textbf{Removed} & \textbf{1-shot} & \textbf{4-shot} & \textbf{16-shot} \\
+\midrule
+CLIP-LoRA~\citep{zanella2024low} (All $K$) & $110{,}592$ & $73{,}728$ (LoRA) & $184{,}320$ & Yes (Every Step) & $0.05\text{--}5.30\times$ & $0\%$ & --- & --- & --- \\
+\midrule
+\method{}: EuroSAT ($K=10$) & $110{,}592$ & $5{,}120$ ($\Delta\mathbf{F}$) & $115{,}712$ ($-37.2\%$) & \textbf{No (0 Steps)} & $0.05\times$ & \textbf{5.0\%} & 2.5m & 9.8m & 35.4m \\
+\method{}: Pets / DTD ($K=37\text{--}47$) & $110{,}592$ & $18.9\text{K}\text{--}24.1\text{K}$ & $129.5\text{K}\text{--}134.7\text{K}$ & \textbf{No (0 Steps)} & $0.20\text{--}0.25\times$ & \textbf{16.4--19.9\%} & 2.4m & 8.1m & 24.0m \\
+\method{}: $K \approx 100$ (5 Datasets) & $110{,}592$ & $51.2\text{K}\text{--}52.2\text{K}$ & $161.8\text{K}\text{--}162.8\text{K}$ & \textbf{No (0 Steps)} & $0.53\text{--}0.54\times$ & \textbf{34.6--35.1\%} & 2.1m & 7.2m & 24.6m \\
+\method{}: Cars / SUN ($K=196\text{--}397$) & $110{,}592$ & $100.4\text{K}\text{--}203.3\text{K}$ & $210.9\text{K}\text{--}313.9\text{K}$ & \textbf{No (0 Steps)} & $1.04\text{--}2.11\times$ & \textbf{51.0--67.8\%} & 2.5m & 8.2m & 30.6m \\
+\method{}: ImageNet-1k ($K=1{,}000$) & $110{,}592$ & $512{,}000$ ($\Delta\mathbf{F}$) & $622{,}592$ ($+237.8\%$) & \textbf{No (0 Steps)} & $5.30\times$ & \textbf{84.1\%} & 1.5m & 5.7m & 22.5m \\
+\bottomrule
+\end{tabular}}
+\end{table}

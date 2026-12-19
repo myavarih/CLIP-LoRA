@@ -1,0 +1,90 @@
+% Dedicated Expert Systems with Applications (ESWA) anonymized manuscript build.
+% NOTE: elsarticle.cls is not installed in the local TeX Live environment, so this file uses
+% a clean single-column article layout with continuous line numbering and 1.5x line spacing
+% matching Elsevier ESWA double-anonymized peer-review conventions, and compiles directly to
+% main_eswa.pdf. Highlights, Title Page (with authors, affiliations, CRediT, and Competing
+% Interests), and Declaration of Interest are separated into standalone files per ESWA policy.
+% On Overleaf / Editorial Manager (where elsarticle.cls is available), replace the
+% documentclass + geometry + lineno/setspace block below with:
+%   \documentclass[review,12pt]{elsarticle}
+%   \journal{Expert Systems with Applications}
+
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{booktabs}
+\usepackage{amsfonts}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{nicefrac}
+\usepackage{microtype}
+\usepackage{cleveref}
+\usepackage{graphicx}
+\usepackage{natbib}
+\setcitestyle{authoryear,round,semicolon}
+\usepackage{doi}
+\usepackage{multirow}
+\usepackage{tabularx}
+\usepackage{colortbl}
+\usepackage{xcolor}
+\usepackage{tcolorbox}
+\usepackage{setspace}
+\usepackage[mathlines]{lineno}
+\usepackage{tikz}
+\usetikzlibrary{shapes.geometric, arrows.meta, positioning, calc, fit, backgrounds}
+
+\newcommand{\method}{ARL}
+
+\definecolor{bestgreen}{HTML}{C8E6C9}
+\definecolor{lightgraycell}{HTML}{F5F5F5}
+\definecolor{arlblue}{HTML}{1A237E}
+
+\hypersetup{
+hidelinks,
+pdftitle={Anchored Residual LoRA: Computationally Asymmetric Vision-Language Adaptation for Few-Shot Image Classification},
+pdfauthor={},
+pdfsubject={Expert Systems with Applications},
+pdfkeywords={Vision-Language Models, CLIP, Low-Rank Adaptation, Few-Shot Classification, Expert Systems, Asymmetric Adaptation},
+}
+
+\begin{document}
+\onehalfspacing
+
+\begin{center}
+{\LARGE\bfseries Anchored Residual LoRA: Computationally Asymmetric Vision--Language Adaptation for Few-Shot Image Classification}
+\end{center}
+\vspace{1.0em}
+
+\begin{abstract}
+Few-shot adaptation of vision--language models such as CLIP is increasingly used in specialized visual recognition systems, yet standard dual-encoder Low-Rank Adaptation (CLIP-LoRA) repeatedly passes all $K$ static class prompts through a 12-layer text transformer at every iteration while risking prototype drift under scarce labels. We present \textbf{Anchored Residual LoRA (\method{})}, a computationally asymmetric adaptation architecture designed for efficient deployment. \method{} injects rank-$2$ LoRA exclusively into the vision transformer ($Q, K, V$ projections), freezes the text encoder completely after one-time offline embedding precomputation, and optimizes lightweight feature-space class residuals ($\Delta\mathbf{F} \in \mathbb{R}^{K\times 512}$) regularized by a cosine anchoring penalty ($\lambda_{\mathrm{kg}}=10$). Analytically, removing in-loop text encoding eliminates $5.0\%$ ($K=10$) to $84.1\%$ ($K=1{,}000$) of per-step transformer MACs, while producing compact per-task adapter checkpoints ($216.0\text{ KiB} + 1.0\text{ KiB}$ per class in fp16) with zero test-time latency overhead after weight merging. Across 11 ViT-B/16 benchmarks under a $250N$ iteration budget, \method{} achieves 11-dataset macro accuracies of $73.29\%$--$83.99\%$ ($1$--$16$ shots) and $86.14\%$ ($32$ shots), ranking first across 8 compared methods by Friedman mean rank at all shot counts ($\chi^2 \ge 32.90, p \le 2.8\times 10^{-5}$; $10/11$ wins, Wilcoxon $p=0.0020$ and $6/7$ retrospective held-out wins, $p=0.0312$ at 4-shot). On Food-101, \method{} narrows the low-shot deficit relative to zero-shot CLIP ($85.21\%$--$86.08\%$ vs.\ $86.10\%$) and surpasses zero-shot from 8 shots onward, while ImageNet-1k illustrates a direct accuracy-vs-compute trade-off ($-0.06$ to $-1.35$ pp while avoiding $84.1\%$ of per-step model MACs). We provide practitioner guidelines for $\lambda_{\mathrm{kg}}$ selection, controlled component/crop ablations, and transparent protocol disclosures.
+\end{abstract}
+
+\noindent\textbf{Keywords:} Vision--Language Models; CLIP; Low-Rank Adaptation; Few-Shot Image Classification; Parameter-Efficient Fine-Tuning; Intelligent Visual Systems
+
+\vspace{0.5em}
+\hrule
+\vspace{0.8em}
+
+\linenumbers
+\input{sec_intro}
+\input{sec_related}
+\input{sec_method}
+\input{sec_experiments}
+\input{sec_eswa_practical}
+\input{sec_limitations}
+\input{sec_conclusion}
+\input{sec_eswa_declarations}
+
+% On Overleaf/Editorial Manager with elsarticle, use \bibliographystyle{model5-names}
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\newpage
+\appendix
+\input{sec_appendix}
+
+\end{document}

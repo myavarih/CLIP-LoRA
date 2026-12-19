@@ -1,0 +1,26 @@
+November 15, 2026
+
+To the Editor-in-Chief,
+Expert Systems with Applications
+Elsevier
+
+Subject: Submission of Manuscript for Peer Review — "Anchored Residual LoRA: Computationally Asymmetric Vision–Language Adaptation for Few-Shot Image Classification"
+
+Dear Editor-in-Chief,
+
+Please find enclosed our manuscript entitled "Anchored Residual LoRA: Computationally Asymmetric Vision–Language Adaptation for Few-Shot Image Classification," submitted for consideration as a Research Article in Expert Systems with Applications.
+
+Deploying pretrained vision–language models such as CLIP in practical intelligent visual recognition systems under strict few-shot constraints requires both high sample efficiency and low adaptation overhead. Existing dual-encoder Low-Rank Adaptation (CLIP-LoRA) repeatedly passes all K static class prompts through a 12-layer text transformer at every optimization step and can exhibit prototype drift on strong zero-shot baselines. To address these deployment bottlenecks, we introduce Anchored Residual LoRA (ARL), a computationally asymmetric adaptation framework that applies rank-2 LoRA exclusively to the vision transformer (Q, K, V projections), freezes the text encoder completely after one-time offline embedding precomputation, and optimizes lightweight feature-space class residuals regularized by a cosine anchoring penalty (lambda_kg = 10).
+
+From an intelligent-systems engineering perspective, ARL eliminates 5.0% (K = 10) to 84.1% (K = 1,000) of per-step transformer MACs, stores converged task adapters in 216.0 KiB + 1.0 KiB per class (fp16), incurs zero test-time latency overhead after weight merging, and allows modular addition of new categories without text-encoder backpropagation. Across 11 ViT-B/16 benchmarks spanning specialized applied domains (including satellite land-use imagery in EuroSAT, surface textures in DTD, fine-grained aircraft and vehicles in FGVC-Aircraft and Stanford Cars, complex scenes in SUN397, and human actions in UCF-101 alongside ImageNet-1k) under a 250N iteration budget, ARL achieves 73.29%–83.99% (1–16 shots) and 86.14% (32 shots) macro accuracy, ranking first across eight compared methods by Friedman mean rank at every shot count (chi^2 >= 32.90, p <= 2.8e-5), alongside controlled ablations, practitioner lambda_kg guidelines, and explicit protocol disclosures. These contributions align directly with the scope of Expert Systems with Applications in designing efficient, deployable, and empirically validated intelligent visual systems.
+
+We confirm that this manuscript is original, has not been published previously, and is not currently under consideration for publication elsewhere. Both authors have read and approved the final manuscript for submission. All required submission components—including the separate Title Page (with full author details, affiliations, institutional e-mail addresses, and CRediT authorship contributions), Highlights, Declaration of Interest statement, and ORCID information—accompany the manuscript in accordance with the journal's Guide for Authors. We have no conflicts of interest to disclose.
+
+Thank you for your time and consideration. We look forward to your editorial response.
+
+Sincerely,
+
+Mohammad Yavari (Corresponding Author)
+School of Computer Engineering, Iran University of Science and Technology, Tehran, Iran
+E-mail: m_yavari84@comp.iust.ac.ir
+On behalf of co-author Mohammad Reza Mohammadi (mrmohammadi@iust.ac.ir)

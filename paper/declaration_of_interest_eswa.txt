@@ -1,0 +1,10 @@
+Declaration of Interest Statement
+Manuscript Title: Anchored Residual LoRA: Computationally Asymmetric Vision–Language Adaptation for Few-Shot Image Classification
+Journal: Expert Systems with Applications
+Authors: Mohammad Yavari (m_yavari84@comp.iust.ac.ir), Mohammad Reza Mohammadi (mrmohammadi@iust.ac.ir)
+Declaration of Competing Interests
+☒ The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.
+☐ The authors declare the following financial interests/personal relationships which may be considered as potential competing interests: None.
+Corresponding Author: Mohammad Yavari
+Affiliation: School of Computer Engineering, Iran University of Science and Technology, Tehran, Iran
+Date: November 15, 2026

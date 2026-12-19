@@ -1,0 +1,1837 @@
+{
+    "train": [
+        [
+            "test/degree1/0001.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0002.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0003.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0004.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0005.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0006.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0007.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0008.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0009.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0010.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0011.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0012.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0013.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0014.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0015.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0016.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0017.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0018.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0019.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0020.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0021.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0022.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0023.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0024.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0025.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0026.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0027.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0028.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0029.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0030.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0031.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0032.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0033.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0034.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0035.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0036.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0037.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0038.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0039.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0040.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0041.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0042.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0043.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0044.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0045.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0046.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0047.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0048.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0049.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0050.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0051.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0052.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0053.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0054.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0055.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0056.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0057.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0058.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0059.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0060.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0061.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0062.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0063.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0064.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0065.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0066.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0067.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0068.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0069.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0070.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0071.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0072.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0073.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0074.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0075.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0076.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0077.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0078.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0079.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0080.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0081.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0082.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0083.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0084.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0085.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0086.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0087.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0088.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0089.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0090.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0091.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0092.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0093.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0094.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0095.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0096.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0097.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0098.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0099.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0100.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0101.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0102.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0103.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0104.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0105.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree2/0001.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0002.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0003.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0004.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0005.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0006.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0007.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0008.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0009.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0010.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0011.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0012.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0013.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0014.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0015.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0016.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0017.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0018.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0019.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0020.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0021.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0022.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0023.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0024.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0025.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0026.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0027.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0028.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0029.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0030.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0031.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0032.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0033.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0034.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0035.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0036.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0037.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0038.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0039.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0040.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0041.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0042.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0043.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0044.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0045.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0046.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0047.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0048.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0049.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0050.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0051.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0052.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0053.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0054.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0055.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0056.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0057.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0058.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0059.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0060.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0061.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0062.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0063.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0064.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0065.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0066.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0067.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0068.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0069.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0070.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0071.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0072.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0073.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0074.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0075.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0076.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0077.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0078.bmp",
+            1,
+            "grade 2 standard"
+        ]
+    ],
+    "val": [],
+    "test": [
+        [
+            "test/degree1/0001.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0002.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0003.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0004.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0005.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0006.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0007.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0008.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0009.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0010.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0011.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0012.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0013.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0014.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0015.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0016.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0017.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0018.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0019.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0020.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0021.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0022.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0023.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0024.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0025.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0026.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0027.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0028.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0029.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0030.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0031.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0032.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0033.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0034.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0035.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0036.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0037.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0038.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0039.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0040.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0041.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0042.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0043.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0044.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0045.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0046.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0047.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0048.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0049.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0050.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0051.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0052.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0053.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0054.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0055.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0056.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0057.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0058.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0059.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0060.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0061.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0062.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0063.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0064.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0065.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0066.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0067.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0068.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0069.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0070.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0071.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0072.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0073.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0074.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0075.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0076.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0077.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0078.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0079.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0080.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0081.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0082.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0083.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0084.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0085.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0086.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0087.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0088.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0089.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0090.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0091.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0092.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0093.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0094.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0095.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0096.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0097.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0098.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0099.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0100.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0101.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0102.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0103.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0104.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree1/0105.bmp",
+            0,
+            "grade 1 premium"
+        ],
+        [
+            "test/degree2/0001.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0002.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0003.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0004.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0005.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0006.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0007.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0008.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0009.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0010.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0011.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0012.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0013.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0014.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0015.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0016.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0017.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0018.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0019.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0020.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0021.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0022.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0023.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0024.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0025.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0026.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0027.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0028.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0029.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0030.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0031.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0032.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0033.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0034.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0035.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0036.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0037.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0038.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0039.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0040.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0041.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0042.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0043.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0044.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0045.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0046.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0047.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0048.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0049.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0050.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0051.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0052.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0053.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0054.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0055.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0056.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0057.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0058.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0059.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0060.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0061.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0062.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0063.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0064.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0065.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0066.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0067.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0068.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0069.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0070.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0071.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0072.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0073.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0074.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0075.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0076.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0077.bmp",
+            1,
+            "grade 2 standard"
+        ],
+        [
+            "test/degree2/0078.bmp",
+            1,
+            "grade 2 standard"
+        ]
+    ]
+}

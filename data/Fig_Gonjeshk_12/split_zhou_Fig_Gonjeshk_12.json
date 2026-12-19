@@ -1,0 +1,2657 @@
+{
+    "train": [
+        [
+            "test/gonjeshk/0001.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0002.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0003.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0004.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0005.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0006.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0007.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0008.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0009.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0010.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0011.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0012.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0013.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0014.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0015.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0016.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0017.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0018.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0019.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0020.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0021.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0022.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0023.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0024.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0025.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0026.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0027.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0028.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0029.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0030.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0031.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0032.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0033.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0034.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0035.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0036.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0037.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0038.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0039.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0040.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0041.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0042.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0043.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0044.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0045.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0046.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0047.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0048.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0049.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0050.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0051.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0052.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0053.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0054.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0055.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0056.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0057.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0058.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0059.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0060.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0061.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0062.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0063.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0064.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0065.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0066.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0067.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0068.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0069.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0070.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0071.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0072.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0073.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0074.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0075.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0076.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0077.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0078.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0079.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0080.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0081.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0082.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0083.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0084.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0085.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0086.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0087.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0088.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0089.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0090.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0091.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0092.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0093.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0094.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0095.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0096.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0097.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0098.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0099.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0100.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0101.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0102.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0103.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0104.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0105.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0106.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0107.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0108.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0109.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0110.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0111.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0112.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0113.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0114.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0115.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0116.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0117.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0118.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0119.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0120.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0121.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0122.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0123.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0124.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0125.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0126.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0127.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0128.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0129.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0130.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0131.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0132.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0133.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0134.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0135.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/salem/0001.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0002.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0003.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0004.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0005.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0006.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0007.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0008.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0009.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0010.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0011.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0012.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0013.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0014.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0015.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0016.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0017.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0018.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0019.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0020.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0021.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0022.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0023.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0024.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0025.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0026.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0027.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0028.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0029.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0030.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0031.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0032.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0033.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0034.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0035.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0036.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0037.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0038.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0039.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0040.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0041.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0042.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0043.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0044.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0045.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0046.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0047.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0048.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0049.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0050.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0051.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0052.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0053.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0054.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0055.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0056.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0057.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0058.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0059.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0060.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0061.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0062.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0063.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0064.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0065.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0066.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0067.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0068.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0069.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0070.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0071.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0072.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0073.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0074.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0075.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0076.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0077.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0078.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0079.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0080.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0081.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0082.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0083.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0084.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0085.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0086.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0087.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0088.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0089.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0090.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0091.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0092.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0093.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0094.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0095.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0096.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0097.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0098.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0099.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0100.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0101.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0102.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0103.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0104.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0105.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0106.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0107.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0108.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0109.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0110.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0111.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0112.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0113.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0114.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0115.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0116.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0117.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0118.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0119.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0120.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0121.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0122.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0123.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0124.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0125.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0126.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0127.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0128.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0129.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0130.bmp",
+            1,
+            "healthy intact"
+        ]
+    ],
+    "val": [],
+    "test": [
+        [
+            "test/gonjeshk/0001.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0002.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0003.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0004.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0005.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0006.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0007.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0008.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0009.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0010.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0011.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0012.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0013.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0014.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0015.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0016.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0017.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0018.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0019.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0020.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0021.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0022.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0023.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0024.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0025.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0026.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0027.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0028.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0029.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0030.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0031.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0032.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0033.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0034.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0035.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0036.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0037.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0038.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0039.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0040.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0041.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0042.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0043.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0044.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0045.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0046.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0047.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0048.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0049.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0050.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0051.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0052.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0053.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0054.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0055.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0056.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0057.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0058.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0059.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0060.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0061.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0062.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0063.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0064.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0065.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0066.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0067.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0068.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0069.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0070.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0071.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0072.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0073.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0074.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0075.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0076.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0077.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0078.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0079.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0080.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0081.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0082.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0083.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0084.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0085.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0086.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0087.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0088.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0089.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0090.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0091.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0092.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0093.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0094.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0095.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0096.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0097.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0098.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0099.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0100.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0101.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0102.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0103.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0104.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0105.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0106.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0107.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0108.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0109.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0110.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0111.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0112.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0113.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0114.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0115.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0116.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0117.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0118.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0119.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0120.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0121.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0122.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0123.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0124.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0125.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0126.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0127.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0128.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0129.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0130.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0131.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0132.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0133.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0134.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/gonjeshk/0135.bmp",
+            0,
+            "bird-damaged"
+        ],
+        [
+            "test/salem/0001.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0002.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0003.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0004.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0005.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0006.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0007.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0008.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0009.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0010.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0011.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0012.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0013.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0014.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0015.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0016.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0017.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0018.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0019.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0020.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0021.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0022.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0023.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0024.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0025.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0026.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0027.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0028.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0029.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0030.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0031.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0032.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0033.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0034.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0035.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0036.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0037.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0038.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0039.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0040.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0041.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0042.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0043.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0044.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0045.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0046.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0047.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0048.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0049.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0050.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0051.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0052.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0053.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0054.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0055.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0056.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0057.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0058.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0059.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0060.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0061.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0062.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0063.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0064.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0065.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0066.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0067.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0068.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0069.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0070.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0071.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0072.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0073.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0074.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0075.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0076.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0077.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0078.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0079.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0080.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0081.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0082.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0083.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0084.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0085.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0086.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0087.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0088.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0089.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0090.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0091.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0092.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0093.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0094.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0095.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0096.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0097.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0098.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0099.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0100.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0101.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0102.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0103.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0104.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0105.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0106.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0107.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0108.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0109.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0110.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0111.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0112.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0113.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0114.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0115.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0116.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0117.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0118.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0119.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0120.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0121.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0122.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0123.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0124.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0125.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0126.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0127.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0128.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0129.bmp",
+            1,
+            "healthy intact"
+        ],
+        [
+            "test/salem/0130.bmp",
+            1,
+            "healthy intact"
+        ]
+    ]
+}
